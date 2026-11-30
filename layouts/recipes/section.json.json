@@ -8,6 +8,8 @@
   {
     "rads": {{ (dict "model" $rads.model "scoreDisplay" $rads.scoreDisplay "label" $rads.label "notification" $rads.notification "approved" $rads.approved "evaluated" $rads.evaluated "household" $rads.household) | jsonify }},
     "title": {{ $p.Title | jsonify }},
+    "subtitle": {{ ($p.Params.subtitle | default "") | jsonify }},
+    "socialPhoto": {{ ($p.Params.socialPhoto | default false) | jsonify }},
     "permalink": {{ $p.RelPermalink | jsonify }},
     "description": {{ (or $p.Params.summary $p.Params.description "") | jsonify }},
     "category": {{ ($p.Params.category | default "Other") | jsonify }},
