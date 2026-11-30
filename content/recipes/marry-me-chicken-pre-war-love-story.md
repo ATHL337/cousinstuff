@@ -15,6 +15,7 @@ tags:
   - Birthday
   - Legacy Recipe
 image: "/img/recipes/marry-me-chicken-pre-war-love-story.jpg"
+socialPhoto: true
 images:
   - "/img/recipes/marry-me-chicken-pre-war-love-story.jpg"
 servings: 6

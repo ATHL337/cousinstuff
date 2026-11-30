@@ -27,8 +27,14 @@ jobs:
           hugo-version: "0.125.7"
           extended: true
 
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install --disable-pip-version-check -r scripts/social-preview-requirements.txt
       - name: Build
         run: hugo --minify
+      - name: Generate social previews
+        run: python scripts/social_previews.py --public public
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3

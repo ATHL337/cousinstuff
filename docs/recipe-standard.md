@@ -36,10 +36,15 @@ CousinStuff is a practical family cookbook with a Fallout-inspired visual identi
 - Print output prioritizes quantities and directions over decorative imagery.
 - Light/dark and Vault-Tec/Pip-Boy modes should preserve contrast, keyboard focus and mobile usability.
 
+## UX design
+
+Apply the [CousinStuff design principles](design-principles.md) to every material UX change. Social links follow the [Social Preview Standard](social-preview-standard.md).
+
 ## Asset rules
 - `image` points to a real file under `static/img/recipes/`.
 - `images` references a real social image under `static/img/og/recipes/` or reuses the verified hero file. Broken paths are replaced by an existing default placeholder, never an invented hero.
 - Separate family memories from public food photography.
+- An explicitly verified authentic hero may opt in to generated social cards with `socialPhoto: true`; the publishing build replaces social image tags only, never the hero or recipe schema.
 
 ## Rollout and verification
 1. Before publishing: verify metadata, file paths, unique slugs, and that non-Vault content never displays `VT-??`.
@@ -56,7 +61,7 @@ CousinStuff is a practical family cookbook with a Fallout-inspired visual identi
 
 ## RADS v2 (November 2026)
 
-Family approval is approved / evaluated × 100, with equal representation. Store explicit counts and household size in `data/rads_approval.yaml`. The full-house notification "[ Everyone liked that ]" requires unanimous approval and evaluation of the entire household. Partial panels display their actual participation. No evaluation is Unscored; zero approvals with a positive evaluated count is a real zero. Record clean-plate enthusiasm in notes only, never infer counts from preference or pressure diners to finish.
+RADS stands for Recipe Advancement & Deployment Score. RADS v2 is specifically family approval: approved / evaluated × 100, with equal representation. Store explicit counts and household size in `data/rads_approval.yaml`. The full-house notification "[ Everyone liked that ]" requires unanimous approval and evaluation of the entire household. Partial panels display their actual participation. No evaluation is Unscored; zero approvals with a positive evaluated count is a real zero. Record clean-plate enthusiasm in notes only, never infer counts from preference or pressure diners to finish.
 
 The original `data/rads_votes.yaml`, `data/rads_config.yaml` and historical scoring algorithm remain available as legacy records. Do not convert or mix them with approval percentages. A new explicit evaluation supersedes the legacy display without erasing its data. Registry slots remain independent.
 

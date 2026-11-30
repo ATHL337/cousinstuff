@@ -9,7 +9,7 @@
   {{- else if eq $r.model "legacy" -}}{{- $legacy = $legacy | append $row -}}
   {{- else -}}{{- $unscored = $unscored | append $row -}}{{- end -}}
 {{- end -}}
-<p>RADS measures the share of evaluated family members who enjoyed a recipe. Every person counts equally. Historical weighted scores are listed separately, not compared with approval percentages.</p>
+<p>RADS (Recipe Advancement &amp; Deployment Score) measures the share of evaluated family members who enjoyed a recipe. Every person counts equally. Historical weighted scores are listed separately, not compared with approval percentages.</p>
 <div class="rads-leaderboard">
   <h2 class="rads-row--section">Family approval (RADS v2)</h2>
   {{- range sort $approved "score" "desc" }}

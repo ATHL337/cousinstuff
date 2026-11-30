@@ -13,7 +13,13 @@ jobs:
         with:
           hugo-version: "0.125.7"
           extended: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install --disable-pip-version-check -r scripts/social-preview-requirements.txt
       - run: hugo --minify
+      - run: python scripts/test_social_previews.py
+      - run: python scripts/social_previews.py --public public
       - run: node --check static/js/search.js && node --check static/sw.js
       - name: Check recipe directory and RADS output
         run: |
@@ -39,5 +45,32 @@ jobs:
               ("vault/rads-leaderboard/index.html", "Legacy ratings"),
           ]:
               assert expected in (p / route).read_text(), route
+          from html.parser import HTMLParser
+          from urllib.parse import urlsplit
+          from PIL import Image
+          class Meta(HTMLParser):
+              def __init__(self):
+                  super().__init__()
+                  self.values = {}
+              def handle_starttag(self, tag, attrs):
+                  a = dict(attrs)
+                  if tag == "meta":
+                      k = a.get("property") or a.get("name")
+                      if k:
+                          self.values[k] = a.get("content")
+          m = Meta()
+          m.feed((p / "recipes/marry-me-chicken-pre-war-love-story/index.html").read_text())
+          assert m.values["og:image"] == m.values["twitter:image"]
+          card = p / urlsplit(m.values["og:image"]).path.lstrip("/")
+          assert card.parent == p / "img/og/generated"
+          assert card.stat().st_size <= 500 * 1024
+          with Image.open(card) as im:
+              assert im.size == (1200, 630)
+          assert "Everyone liked that" in m.values["og:image:alt"]
           print("Cookbook output checks passed")
           PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: social-preview-review
+          path: public/img/og/generated/*.jpg
+          if-no-files-found: error
