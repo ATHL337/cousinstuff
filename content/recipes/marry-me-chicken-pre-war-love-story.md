@@ -14,9 +14,9 @@ tags:
   - Comfort Food
   - Birthday
   - Legacy Recipe
-image: "/img/recipes/default.png"
+image: "/img/recipes/marry-me-chicken-pre-war-love-story.jpg"
 images:
-  - "/img/og/recipes/default.png"
+  - "/img/recipes/marry-me-chicken-pre-war-love-story.jpg"
 servings: 6
 prepTime: "PT15M"
 cookTime: "PT35M"
@@ -119,4 +119,4 @@ The chicken was prepared using a 2 1/2 lb package containing three breasts, each
 
 Steamed broccoli was served instead of the planned garlic-Parmesan roasted broccoli. The linked roasted side remains a separate, untested recipe; steaming is a practical alternate side.
 
-The current image is the site placeholder. Authentic skillet photographs from the birthday dinner are available for a future photo update.
+The recipe photograph shows the actual skillet of Marry Me Chicken prepared for the November 29, 2026 birthday dinner.
