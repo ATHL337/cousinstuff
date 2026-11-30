@@ -1,0 +1,43 @@
+name: Validate cookbook
+on:
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: peaceiris/actions-hugo@v3
+        with:
+          hugo-version: "0.125.7"
+          extended: true
+      - run: hugo --minify
+      - run: node --check static/js/search.js && node --check static/sw.js
+      - name: Check recipe directory and RADS output
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          p = Path("public")
+          rows = json.loads((p / "recipes/index.json").read_text())
+          chicken = next(r for r in rows if r["permalink"].rstrip("/").endswith("/marry-me-chicken-pre-war-love-story"))
+          broccoli = next(r for r in rows if r["permalink"].rstrip("/").endswith("/vault-76-garlic-parmesan-broccoli"))
+          assert chicken["rads"]["model"] == "approval"
+          assert chicken["rads"]["scoreDisplay"] == "100"
+          assert chicken["rads"]["approved"] == chicken["rads"]["evaluated"] == chicken["rads"]["household"] == 6
+          assert chicken["rads"]["notification"] == "Everyone liked that"
+          assert chicken["image"] == "/img/recipes/marry-me-chicken-pre-war-love-story.jpg"
+          assert (p / chicken["image"].lstrip("/")).is_file()
+          assert broccoli["rads"]["model"] == "unscored"
+          assert broccoli["rads"]["scoreDisplay"] == "--"
+          legacy = [r for r in rows if r["rads"]["model"] == "legacy"]
+          assert len(legacy) == 13
+          for route, expected in [
+              ("recipes/marry-me-chicken-pre-war-love-story/index.html", "Everyone liked that"),
+              ("vault/rads-leaderboard/index.html", "Legacy ratings"),
+          ]:
+              assert expected in (p / route).read_text(), route
+          print("Cookbook output checks passed")
+          PY
