@@ -27,7 +27,7 @@ collection: "Legacy Recipes"
 category: "Main Dishes"
 draft: false
 recipeIngredient:
-  - "2 1/2–3 lb boneless, skinless chicken breasts, sliced into 1/2-inch cutlets"
+  - "2 1/2 lb boneless, skinless chicken breasts (about 3 large breasts), sliced into 1/2-inch cutlets"
   - "1/2 cup all-purpose flour"
   - "1 tsp kosher salt"
   - "1 tsp garlic powder"
@@ -82,6 +82,7 @@ Years later, our daughter specifically asked for Marry Me Chicken for her birthd
 
 ## Vault Notes
 
+- **Family portions:** a 2 1/2 lb package of three large breasts yielded six cutlets. Cut one cooked cutlet in half for two younger children; the birthday dinner served six people with one cutlet remaining.
 - **No hand grating required:** refrigerated finely grated Parmesan is the preferred sauce cheese; refrigerated shredded Parmesan works for the pasta and broccoli. A 5 oz tub of grated Parmesan and a 5 oz bag of shredded Parmesan should cover the menu, with garnish adjusted to what remains.
 - **Keep the signature flavors:** oil-packed sun-dried tomatoes and fresh basil are the link to the original courtship meal. Reserve some basil for the finish.
 - **Kid / adult split:** omit red pepper flakes from the main skillet if desired and let adults add them at the table.
@@ -93,7 +94,7 @@ Years later, our daughter specifically asked for Marry Me Chicken for her birthd
 
 The original family inspiration was a chicken breast stuffed with sun-dried tomatoes and basil. The exact original measurements and cooking method have not been reconstructed. The modern cutlet recipe is the recommended method. If making stuffed poultry, verify both the chicken and the center of the filling reach 165°F.
 
-## Birthday Dinner Pairings
+## Birthday Dinner Pairings (Suggested)
 
 - [Vault 76 Garlic-Parmesan Broccoli](/recipes/vault-76-garlic-parmesan-broccoli/), finished with lemon
 - Parmesan fettuccine (included above)
@@ -110,4 +111,12 @@ Refrigerate cooked chicken, sauce and pasta in shallow covered containers within
 
 ## Recipe Development
 
-This is an original family adaptation with Fallout-inspired storytelling, not an official Fallout recipe. The menu is family-approved for the birthday dinner; the revised ingredient amounts and cooking times are estimates pending the actual cook and taste test. The current image is the site placeholder, to be replaced with an authentic finished-dish photograph.
+This is an original family adaptation with Fallout-inspired storytelling, not an official Fallout recipe.
+
+### November 29, 2026 Birthday Cook
+
+The chicken was prepared using a 2 1/2 lb package containing three breasts, each sliced in half. One of the resulting six cutlets was divided between two younger children. The family of six had one chicken portion left over. The cook described the sauce as perfect, so no sauce-ratio adjustment is proposed. Both the birthday girl and her mother loved this version and requested that it be the one we make in the future. This establishes the modern skillet adaptation as our family-preferred version (v1.0). The exact cooking duration and any other ingredient changes have not been confirmed.
+
+Steamed broccoli was served instead of the planned garlic-Parmesan roasted broccoli. The linked roasted side remains a separate, untested recipe; steaming is a practical alternate side.
+
+The current image is the site placeholder. Authentic skillet photographs from the birthday dinner are available for a future photo update.
