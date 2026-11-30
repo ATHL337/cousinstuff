@@ -115,7 +115,7 @@ This is an original family adaptation with Fallout-inspired storytelling, not an
 
 ### November 29, 2026 Birthday Cook
 
-The chicken was prepared using a 2 1/2 lb package containing three breasts, each sliced in half. One of the resulting six cutlets was divided between two younger children. The family of six had one chicken portion left over. The cook described the sauce as perfect, so no sauce-ratio adjustment is proposed. The exact cooking duration and any other ingredient changes have not been confirmed.
+The chicken was prepared using a 2 1/2 lb package containing three breasts, each sliced in half. One of the resulting six cutlets was divided between two younger children. The family of six had one chicken portion left over. The cook described the sauce as perfect, so no sauce-ratio adjustment is proposed. Both the birthday girl and her mother loved this version and requested that it be the one we make in the future. This establishes the modern skillet adaptation as our family-preferred version (v1.0). The exact cooking duration and any other ingredient changes have not been confirmed.
 
 Steamed broccoli was served instead of the planned garlic-Parmesan roasted broccoli. The linked roasted side remains a separate, untested recipe; steaming is a practical alternate side.
 
