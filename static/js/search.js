@@ -63,7 +63,20 @@
       if (r.totalTime) meta.append(element("span", "", timeLabel(r.totalTime)));
       if (r.servings) meta.append(element("span", "", r.servings + " servings"));
       if (r.slot) meta.append(element("span", "", "VT-" + String(r.slot).padStart(2, "0")));
-      body.append(type, title, desc, meta);
+      body.append(type, title);
+      const rating = r.rads;
+      if (rating && rating.model === "approval") {
+        const line = element("p", "recipe-tile__rads recipe-tile__rads--approval");
+        if (rating.notification) line.append(element("strong", "recipe-tile__notification", "[ " + rating.notification + " ]"));
+        line.append(element("span", "", "☢ " + rating.scoreDisplay + " RADS · " + rating.approved + "/" + rating.evaluated + " approved"));
+        if (rating.evaluated < rating.household) line.append(element("span", "", rating.evaluated + "/" + rating.household + " family sampled"));
+        body.append(line);
+      } else if (rating && rating.model === "legacy") {
+        body.append(element("p", "recipe-tile__rads", "☢ " + rating.scoreDisplay + " RADS · Legacy rating"));
+      } else {
+        body.append(element("p", "recipe-tile__rads", "☢ RADS · Unscored"));
+      }
+      body.append(desc, meta);
       a.append(body);
       article.append(a);
       fragment.append(article);
@@ -90,7 +103,7 @@
   for (const field of [input, category, time, sort]) field.addEventListener(field === input ? "input" : "change", apply);
   clear.addEventListener("click", () => { input.value = ""; category.value = ""; time.value = ""; sort.value = "title"; apply(); input.focus(); });
 
-  fetch(indexUrl).then(r => {
+  fetch(indexUrl, { cache: "no-cache" }).then(r => {
     if (!r.ok) throw new Error("Could not load the recipe directory");
     return r.json();
   }).then(data => {

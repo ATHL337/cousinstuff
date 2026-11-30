@@ -53,3 +53,11 @@ CousinStuff is a practical family cookbook with a Fallout-inspired visual identi
 - The first full modern example is Vault Noodle Bar Shin Black Ramen.
 - Everything Soup is the second reference, using 12 cups of broth with a 2-4 cup optional reserve and PrincessCackles' 16-quart steamer pot, insert removed.
 - Older recipes retain their full legacy cooking narratives until properly reconciled.
+
+## RADS v2 (November 2026)
+
+Family approval is approved / evaluated × 100, with equal representation. Store explicit counts and household size in `data/rads_approval.yaml`. The full-house notification "[ Everyone liked that ]" requires unanimous approval and evaluation of the entire household. Partial panels display their actual participation. No evaluation is Unscored; zero approvals with a positive evaluated count is a real zero. Record clean-plate enthusiasm in notes only, never infer counts from preference or pressure diners to finish.
+
+The original `data/rads_votes.yaml`, `data/rads_config.yaml` and historical scoring algorithm remain available as legacy records. Do not convert or mix them with approval percentages. A new explicit evaluation supersedes the legacy display without erasing its data. Registry slots remain independent.
+
+The recipe page, directory JSON/cards and leaderboard share one scoring partial. No personal voter names or individual votes appear in the new public index. Use authentic recipe images; refresh the directory index online while retaining offline fallback. No achievement system beyond the approval notification in this release.
