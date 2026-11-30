@@ -1,34 +1,32 @@
 {{- $recipes := where site.RegularPages "Section" "recipes" -}}
-{{- $rows := slice -}}
-
+{{- $approved := slice -}}
+{{- $legacy := slice -}}
+{{- $unscored := slice -}}
 {{- range $recipes -}}
   {{- $r := partial "rads-score.html" . -}}
-  {{- $rows = $rows | append (dict
-      "page" .
-      "score" $r.score
-      "scoreDisplay" $r.scoreDisplay
-      "tier" $r.tier
-      "label" $r.label
-  ) -}}
+  {{- $row := dict "page" . "rating" $r "score" $r.score -}}
+  {{- if eq $r.model "approval" -}}{{- $approved = $approved | append $row -}}
+  {{- else if eq $r.model "legacy" -}}{{- $legacy = $legacy | append $row -}}
+  {{- else -}}{{- $unscored = $unscored | append $row -}}{{- end -}}
 {{- end -}}
-
-{{- $sorted := sort $rows "score" "desc" -}}
-
+<p>RADS measures the share of evaluated family members who enjoyed a recipe. Every person counts equally. Historical weighted scores are listed separately, not compared with approval percentages.</p>
 <div class="rads-leaderboard">
-  {{- range $sorted -}}
-    <div class="rads-row">
-      <div class="rads-row-title">
-        <a href="{{ .page.RelPermalink }}">{{ .page.Title }}</a>
-
-        <span class="rads-mini rads-tier-{{ .tier }}">
-          ☢️ RADS {{ .scoreDisplay }} • {{ .label }}
-        </span>
-      </div>
-
-      <div class="rads-row-meta">
-        {{- with .page.Params.slot -}}<span class="rads-chip">Slot {{ . }}</span>{{- end -}}
-        {{- with .page.Params.category -}}<span class="rads-chip">{{ . }}</span>{{- end -}}
-      </div>
+  <h2 class="rads-row--section">Family approval (RADS v2)</h2>
+  {{- range sort $approved "score" "desc" }}
+  <div class="rads-row">
+    <div class="rads-row-title"><a href="{{ .page.RelPermalink }}">{{ .page.Title }}</a>
+      <span class="rads-mini">☢ RADS {{ .rating.scoreDisplay }} · {{ .rating.approved }}/{{ .rating.evaluated }} approved</span>
     </div>
-  {{- end -}}
+    <div class="rads-row-meta">{{ if .rating.notification }}[ {{ .rating.notification }} ] · {{ end }}{{ .rating.evaluated }}/{{ .rating.household }} family members evaluated</div>
+  </div>
+  {{- else }}<p>No family approval evaluations yet.</p>{{- end }}
+  <h2 class="rads-row--section">Legacy ratings</h2>
+  <p>Original weighted scores, preserved until fresh family feedback is recorded.</p>
+  {{- range sort $legacy "score" "desc" }}
+  <div class="rads-row"><div class="rads-row-title"><a href="{{ .page.RelPermalink }}">{{ .page.Title }}</a><span class="rads-mini">☢ {{ .rating.scoreDisplay }} · Legacy rating</span></div></div>
+  {{- else }}<p>No legacy ratings.</p>{{- end }}
+  <h2 class="rads-row--section">Unscored recipes</h2>
+  {{- range sort $unscored "page.Title" "asc" }}
+  <div class="rads-row"><a href="{{ .page.RelPermalink }}">{{ .page.Title }}</a> · Unscored</div>
+  {{- end }}
 </div>

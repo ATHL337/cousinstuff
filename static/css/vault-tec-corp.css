@@ -942,3 +942,24 @@ body.vt-has-bottombar{ padding-bottom:0; }
   .vt-menu-toggle,.pwa-update{display:none!important;}
   .recipe-hero .card table{display:table;overflow:visible;}
 }
+
+/* RADS v2: accessible, text-based companion approval notification. */
+.rads-approval{margin:.7rem 0;max-width:42rem;min-width:0;color:var(--fg);}
+.rads-notification{display:grid;gap:.2rem;text-align:center;padding:.75rem;border:1px solid #357d4c;border-radius:8px;background:#e7f5e9;color:#185a2b;}
+.rads-notification strong{font:700 clamp(1rem,3vw,1.35rem)/1.35 ui-monospace,Consolas,monospace;overflow-wrap:anywhere;}
+.rads-notification span{font-size:.82rem;}
+.rads-approval__line{display:flex;gap:.65rem;align-items:center;flex-wrap:wrap;padding:.65rem 0 .2rem;}
+.rads-approval__brand{font-weight:800;color:var(--link);}
+.rads-approval__marks{display:flex;flex-wrap:wrap;gap:.3rem;margin-inline-start:auto;}
+.rads-approval__marks span{display:inline-flex;width:1.3rem;height:1.3rem;align-items:center;justify-content:center;border:1px solid currentColor;border-radius:50%;font-weight:800;line-height:1;}
+.rads-mark--yes,.rads-approval__score,.recipe-tile__rads--approval{color:#226c38;}
+.rads-mark--no{color:var(--muted);}
+.rads-approval__score{font-size:1.2rem;font-variant-numeric:tabular-nums;}
+.rads-approval__caption{margin:.2rem 0 .55rem;color:var(--muted);font-size:.75rem;font-weight:700;text-transform:uppercase;letter-spacing:.035em;}
+.recipe-tile__rads{display:grid;gap:.18rem;font-size:.8rem;margin:0 0 .65rem;color:var(--muted);}
+.recipe-tile__notification{font-family:ui-monospace,Consolas,monospace;}
+:root[data-theme="dark"] .rads-notification,:root[data-skin="pip"] .rads-notification{background:#10291b;color:#77f195;border-color:#35864b;}
+:root[data-theme="dark"] .rads-mark--yes,:root[data-theme="dark"] .rads-approval__score,:root[data-theme="dark"] .recipe-tile__rads--approval,:root[data-skin="pip"] .rads-mark--yes,:root[data-skin="pip"] .rads-approval__score,:root[data-skin="pip"] .recipe-tile__rads--approval{color:#77e698;}
+:root[data-theme="dark"]:not([data-skin]) .rads-approval__brand,:root[data-theme="dark"][data-skin="corp"] .rads-approval__brand{color:var(--vt-yellow);}
+.rads-row--section{margin:.8rem 0 .3rem;}
+@media print{.rads-approval,.rads-notification,.rads-badge{color:#222!important;background:transparent!important;box-shadow:none!important;}.rads-notification{border-color:#777!important;}.rads-approval__line,.rads-approval__caption,.rads-approval__line *{color:#222!important;}}

@@ -1,6 +1,6 @@
 /* CousinStuff PWA v2 — safe offline caching and network-first navigation. */
 "use strict";
-const VERSION = "2026-10-18-pwa-v4-circular-masks";
+const VERSION = "2026-11-30-rads-v2";
 const SHELL = "cs-app-" + VERSION;
 const RECENT = "cs-runtime-" + VERSION;
 const MAX_RECENT = 80;
@@ -75,7 +75,7 @@ async function findCached(request) {
 async function networkFirst(event, navigation) {
   const request = event.request;
   try {
-    const response = await fetch(request);
+    const response = await fetch(request, { cache: "no-cache" });
     if (response.ok) {
       const saved = response.clone();
       event.waitUntil(saveRecent(request, saved));

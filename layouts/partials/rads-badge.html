@@ -1,7 +1,28 @@
 {{- $r := partial "rads-score.html" . -}}
-<span class="rads-badge rads-tier-{{ $r.tier }}" title="RADS = family-weighted rating (0–15)">
-  <span class="rads-icon" aria-hidden="true">☢️</span>
+{{- if eq $r.model "approval" -}}
+<div class="rads-approval" aria-label="Family approval: {{ $r.approved }} of {{ $r.evaluated }} evaluated diners">
+  {{- with $r.notification }}
+  <div class="rads-notification">
+    <strong>[ {{ . }} ]</strong>
+    <span>{{ $r.approved }} of {{ $r.evaluated }} family members approved</span>
+  </div>
+  {{- end }}
+  <div class="rads-approval__line">
+    <span class="rads-approval__brand"><span aria-hidden="true">☢</span> RADS</span>
+    <span class="rads-approval__marks" aria-hidden="true">
+      {{- range seq $r.evaluated -}}
+        <span class="{{ if le . $r.approved }}rads-mark--yes{{ else }}rads-mark--no{{ end }}">{{ if le . $r.approved }}✓{{ else }}○{{ end }}</span>
+      {{- end -}}
+    </span>
+    <strong class="rads-approval__score">{{ $r.scoreDisplay }}</strong>
+  </div>
+  <p class="rads-approval__caption">{{ $r.label }} · {{ if not $r.notification }}{{ $r.approved }}/{{ $r.evaluated }} approved · {{ end }}{{ if eq $r.evaluated $r.household }}Full family evaluated{{ else }}{{ $r.evaluated }}/{{ $r.household }} family members evaluated{{ end }}</p>
+</div>
+{{- else -}}
+<span class="rads-badge rads-tier-{{ $r.tier }}" title="{{ if eq $r.model "legacy" }}Historical weighted rating; not a family approval percentage{{ else }}No recorded family approval{{ end }}">
+  <span class="rads-icon" aria-hidden="true">☢</span>
   <span class="rads-label">RADS</span>
   <span class="rads-score">{{ $r.scoreDisplay }}</span>
   <span class="rads-tier">{{ $r.label }}</span>
 </span>
+{{- end -}}

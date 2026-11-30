@@ -1,0 +1,7 @@
+# RADS v2: explicit family approval, not clean-plate counts.
+# Record only observed feedback. A partial panel is not full-family approval.
+marry-me-chicken-pre-war-love-story:
+  approved: 6
+  evaluated: 6
+  household: 6
+  date: "2026-11-29"

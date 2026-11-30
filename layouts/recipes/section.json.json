@@ -4,7 +4,9 @@
 [
 {{- range $i, $p := $pages -}}
   {{- if $i }},{{ end }}
+  {{- $rads := partial "rads-score.html" $p -}}
   {
+    "rads": {{ (dict "model" $rads.model "scoreDisplay" $rads.scoreDisplay "label" $rads.label "notification" $rads.notification "approved" $rads.approved "evaluated" $rads.evaluated "household" $rads.household) | jsonify }},
     "title": {{ $p.Title | jsonify }},
     "permalink": {{ $p.RelPermalink | jsonify }},
     "description": {{ (or $p.Params.summary $p.Params.description "") | jsonify }},
