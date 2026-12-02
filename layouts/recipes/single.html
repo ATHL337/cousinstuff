@@ -43,8 +43,7 @@
     </div>
 
     {{/* Generic branding remains available for social previews, not recipe heroes. */}}
-    {{ with .Params.image }}
-    {{ if ne (. | relURL) "/img/recipes/default.png" }}
+    {{ with (partial "recipe-display-photo.html" .) }}
       <img
         class="recipe-photo"
         alt="{{ $.Title }} image"
@@ -52,7 +51,6 @@
         loading="eager"
         decoding="async"
       />
-    {{ end }}
     {{ end }}
 
     <div class="card" id="recipe-body">
