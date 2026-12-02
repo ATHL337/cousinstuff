@@ -1,0 +1,35 @@
+import json
+from pathlib import Path
+from playwright.sync_api import sync_playwright, expect
+
+rows = json.loads(Path("public/recipes/index.json").read_text())
+with sync_playwright() as pw:
+    browser = pw.chromium.launch()
+    page = browser.new_page(service_workers="block")
+    page.goto("http://127.0.0.1:8765/")
+    search = page.locator("#searchInput")
+    count = page.locator("#recipeCount")
+    cards = page.locator("#recipeList .recipe-tile")
+    expect(count).to_contain_text(f"{len(rows)} recipes available")
+    expect(cards).to_have_count(0)
+    search.fill("picca")
+    expect(cards).to_have_count(1)
+    expect(cards.first).to_contain_text("Vault Sunburst Shrimp Piccata")
+    expect(cards.locator("img")).to_have_count(0)
+    search.fill("zzzz-no-such-recipe")
+    expect(count).to_contain_text("0 of")
+    search.fill("")
+    expect(cards).to_have_count(0)
+    search.fill("chicken")
+    expect(cards.filter(has_text="Marry Me Chicken").locator("img")).to_have_count(1)
+    expect(cards.filter(has_text="Chicken and Dumplings").locator("img")).to_have_count(0)
+    page.goto("http://127.0.0.1:8765/recipes/")
+    expect(cards).to_have_count(len(rows))
+    page.locator("#categoryFilter").select_option(label="Main Dishes")
+    expect(cards).to_have_count(sum(r["category"] == "Main Dishes" for r in rows))
+    page.locator("#clearRecipeFilters").click()
+    expect(cards).to_have_count(len(rows))
+    for slug, photos in [("vault-sunburst-shrimp-piccata", 0), ("marry-me-chicken-pre-war-love-story", 1)]:
+        page.goto("http://127.0.0.1:8765/recipes/" + slug + "/")
+        expect(page.locator(".recipe-hero img.recipe-photo")).to_have_count(photos)
+    browser.close()

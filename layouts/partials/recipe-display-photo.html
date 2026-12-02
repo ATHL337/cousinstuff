@@ -1,0 +1,10 @@
+{{- $photo := "" -}}
+{{- if or (eq .Params.photoVerified true) (eq .Params.socialPhoto true) -}}
+  {{- with .Params.image -}}
+    {{- $path := . | relURL -}}
+    {{- if and (hasPrefix $path "/img/recipes/") (ne $path "/img/recipes/default.png") -}}
+      {{- $photo = $path -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- return $photo -}}

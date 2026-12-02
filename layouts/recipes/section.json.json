@@ -14,6 +14,7 @@
     "description": {{ (or $p.Params.summary $p.Params.description "") | jsonify }},
     "category": {{ ($p.Params.category | default "Other") | jsonify }},
     "collection": {{ ($p.Params.collection | default "") | jsonify }},
+    "displayPhoto": {{ (partial "recipe-display-photo.html" $p) | jsonify }},
     "image": {{ ($p.Params.image | default "/img/recipes/default.png" | relURL) | jsonify }},
     "tags": {{ ($p.Params.tags | default (slice)) | jsonify }},
     "servings": {{ with $p.Params.servings }}{{ . }}{{ else }}null{{ end }},
