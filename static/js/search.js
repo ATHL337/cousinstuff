@@ -8,7 +8,7 @@
   const sort = document.getElementById("sortFilter");
   const clear = document.getElementById("clearRecipeFilters");
   const count = document.getElementById("recipeCount");
-  if (!input || !list || !category || !time || !sort || !clear || !count) return;
+  if (!input || !list) return;
 
   let recipes = [];
   const normalize = v => String(v || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
@@ -36,7 +36,7 @@
 
   function render(items) {
     list.replaceChildren();
-    count.textContent = items.length + " of " + recipes.length + " recipes";
+    if (count) count.textContent = items.length + " of " + recipes.length + " recipes";
     if (!items.length) {
       list.append(element("p", "card recipes-directory__empty", "No recipes match those filters. Try clearing a filter or searching another ingredient."));
       return;
@@ -85,23 +85,23 @@
   }
   function apply() {
     const terms = normalize(input.value).trim().split(/\s+/).filter(Boolean);
-    const max = time.value ? Number(time.value) : null;
+    const max = time?.value ? Number(time.value) : null;
     const filtered = recipes.filter(r => {
-      if (category.value && r.category !== category.value) return false;
+      if (category?.value && r.category !== category.value) return false;
       const mins = totalMinutes(r.totalTime);
       if (max !== null && (mins === null || mins > max)) return false;
       const hay = normalize([r.title, r.description, r.category, r.collection, ...(r.tags || [])].join(" "));
       return terms.every(t => hay.includes(t));
     });
     filtered.sort((a, b) => {
-      if (sort.value === "recent") return String(b.date || "").localeCompare(String(a.date || "")) || a.title.localeCompare(b.title);
-      if (sort.value === "quick") return (totalMinutes(a.totalTime) ?? Infinity) - (totalMinutes(b.totalTime) ?? Infinity) || a.title.localeCompare(b.title);
+      if (sort?.value === "recent") return String(b.date || "").localeCompare(String(a.date || "")) || a.title.localeCompare(b.title);
+      if (sort?.value === "quick") return (totalMinutes(a.totalTime) ?? Infinity) - (totalMinutes(b.totalTime) ?? Infinity) || a.title.localeCompare(b.title);
       return a.title.localeCompare(b.title);
     });
     render(filtered);
   }
-  for (const field of [input, category, time, sort]) field.addEventListener(field === input ? "input" : "change", apply);
-  clear.addEventListener("click", () => { input.value = ""; category.value = ""; time.value = ""; sort.value = "title"; apply(); input.focus(); });
+  for (const field of [input, category, time, sort].filter(Boolean)) field.addEventListener(field === input ? "input" : "change", apply);
+  clear?.addEventListener("click", () => { input.value = ""; if (category) category.value = ""; if (time) time.value = ""; if (sort) sort.value = "title"; apply(); input.focus(); });
 
   fetch(indexUrl, { cache: "no-cache" }).then(r => {
     if (!r.ok) throw new Error("Could not load the recipe directory");
@@ -110,10 +110,10 @@
     if (!Array.isArray(data)) throw new Error("Invalid recipe directory");
     recipes = data;
     const categories = [...new Set(recipes.map(r => r.category || "Other"))].sort((a, b) => a.localeCompare(b));
-    categories.forEach(c => { const option = element("option", "", c); option.value = c; category.append(option); });
+    categories.forEach(c => { const option = element("option", "", c); option.value = c; category?.append(option); });
     apply();
   }).catch(() => {
-    count.textContent = "Recipe directory unavailable";
-    list.append(element("p", "card", "Could not load the cookbook. Please refresh the page or visit the Vault Registry."));
+    if (count) count.textContent = "Recipe directory unavailable";
+    list.replaceChildren(element("p", "card", "Could not load the cookbook. Please refresh the page or visit the Vault Registry."));
   });
 })();
