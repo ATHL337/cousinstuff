@@ -70,3 +70,6 @@ RADS stands for Recipe Advancement & Deployment Score. RADS v2 is specifically f
 The original `data/rads_votes.yaml`, `data/rads_config.yaml` and historical scoring algorithm remain available as legacy records. Do not convert or mix them with approval percentages. A new explicit evaluation supersedes the legacy display without erasing its data. Registry slots remain independent.
 
 The recipe page, directory JSON/cards and leaderboard share one scoring partial. No personal voter names or individual votes appear in the new public index. Use authentic recipe images; refresh the directory index online while retaining offline fallback. No achievement system beyond the approval notification in this release.
+
+## Verified display photography
+Set `photoVerified: true` only after confirming the hero depicts the actual prepared dish. The shared display-photo partial also recognizes explicitly verified `socialPhoto: true` for backwards compatibility. Unverified legacy images are retained but hidden in recipe heroes and search cards; social metadata is unchanged. Review provenance before opting in. Cards use natural height in row-major reading order.
