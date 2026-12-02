@@ -20,6 +20,7 @@ tags:
 images:
   - "/img/recipes/commonwealth-garlic-parmesan-rad-chicken-tray-bake.jpg"
 image: "/img/recipes/commonwealth-garlic-parmesan-rad-chicken-tray-bake.jpg"
+photoVerified: true
 servings: 6
 prepTime: "PT20M"
 cookTime: "PT55M"
