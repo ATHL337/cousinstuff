@@ -19,6 +19,7 @@ tags:
 images:
   - "/img/recipes/vault-noodle-bar-shin-black-chicken-ramen.jpg"
 image: "/img/recipes/vault-noodle-bar-shin-black-chicken-ramen.jpg"
+photoVerified: true
 servings: 5
 prepTime: "PT15M"
 cookTime: "PT15M"
