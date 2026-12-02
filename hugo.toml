@@ -8,7 +8,7 @@ enableRobotsTXT = true
 
 [params]
   brand = "CousinStuff"
-  description = "A family recipe registry you can search, tag, and print."
+  description = "CousinStuff is a family recipe registry from CousinBiff and family, part of the Reclamation Day portfolio."
   ogImage = "/img/og/og-corp.png"
   # optional if you want twitter tags:
   # twitter = "yourhandle"  # without @
