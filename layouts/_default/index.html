@@ -10,10 +10,13 @@
       </div>
     </div>
 
-    <div class="card">
+    <div class="card" role="search" aria-label="Quick recipe search">
       <h2 style="margin-top:0;">Quick search</h2>
+      <label for="searchInput">Search the cookbook</label>
       <input id="searchInput" type="search" placeholder="Search recipes (e.g., shrimp cajun pasta)..." />
-      <div id="recipeList" class="grid" style="margin-top:12px;"></div>
+      <p id="recipeCount" role="status" aria-live="polite">Loading the cookbook…</p>
+      <div id="recipeList" class="recipes-directory__grid" style="margin-top:12px;" aria-label="Recipes"></div>
+      <noscript><p>Enable JavaScript to search, or visit the <a href="/registry/">Vault Registry</a>.</p></noscript>
     </div>
   </div>
 
