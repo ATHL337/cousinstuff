@@ -11,6 +11,8 @@
   if (!input || !list) return;
 
   let recipes = [];
+  let ready = false;
+  const searchFirst = list.dataset.searchFirst === "true";
   const normalize = v => String(v || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
   const totalMinutes = iso => {
     if (!iso) return null;
@@ -46,15 +48,16 @@
       const article = element("article", "recipe-tile");
       const a = element("a", "recipe-tile__link");
       a.href = safeRecipeHref(r.permalink);
-      const img = element("img", "recipe-tile__photo");
-      img.src = safeImageHref(r.image);
-      img.alt = "Photo or illustration for " + r.title;
-      img.loading = "lazy";
-      img.decoding = "async";
-      img.addEventListener("error", () => {
-        if (!img.src.endsWith("/img/recipes/default.png")) img.src = "/img/recipes/default.png";
-      }, { once: true });
-      a.append(img);
+      const photo = safeImageHref(r.image);
+      if (photo !== "/img/recipes/default.png") {
+        const img = element("img", "recipe-tile__photo");
+        img.src = photo;
+        img.alt = r.title;
+        img.loading = "lazy";
+        img.decoding = "async";
+        img.addEventListener("error", () => img.remove(), { once: true });
+        a.append(img);
+      }
       const body = element("div", "recipe-tile__content");
       const type = element("p", "recipe-tile__category", r.category || "Other");
       const title = element("h2", "recipe-tile__title", r.title);
@@ -84,7 +87,13 @@
     list.append(fragment);
   }
   function apply() {
+    if (!ready) return;
     const terms = normalize(input.value).trim().split(/\s+/).filter(Boolean);
+    if (searchFirst && !terms.length) {
+      list.replaceChildren();
+      if (count) count.textContent = recipes.length + " recipes available. Enter a search to find your next meal.";
+      return;
+    }
     const max = time?.value ? Number(time.value) : null;
     const filtered = recipes.filter(r => {
       if (category?.value && r.category !== category.value) return false;
@@ -111,6 +120,7 @@
   }).then(data => {
     if (!Array.isArray(data)) throw new Error("Invalid recipe directory");
     recipes = data;
+    ready = true;
     const categories = [...new Set(recipes.map(r => r.category || "Other"))].sort((a, b) => a.localeCompare(b));
     categories.forEach(c => { const option = element("option", "", c); option.value = c; category?.append(option); });
     apply();
