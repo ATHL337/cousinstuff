@@ -22,3 +22,7 @@ Every meaningful UX change should identify the user need, affected surfaces, evi
 Food is the product. RADS communicates trust. Fallout provides personality. None should compete unnecessarily with the others.
 
 See [Recipe Standard](recipe-standard.md), [Social Preview Standard](social-preview-standard.md), and [Icon & Identity Standard](icon-identity-standard.md).
+
+## Portfolio identity (December 2, 2026)
+
+CousinStuff remains the recipe brand and canonical site at https://cousinstuff.com/. CousinBiff (BIFF for short) is the public creator identity; credit family contributions collectively unless individually approved. Reclamation Day (https://reclamationday.net/) is the companion portfolio hub, and APEX is its separate market intelligence identity. Preserve recipe attribution, URLs, PWA identity, authentic photography standards and existing social handles. Do not infer a verified Fallout 76 or Discord account rename from creator attribution.
