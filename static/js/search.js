@@ -103,7 +103,9 @@
   for (const field of [input, category, time, sort].filter(Boolean)) field.addEventListener(field === input ? "input" : "change", apply);
   clear?.addEventListener("click", () => { input.value = ""; if (category) category.value = ""; if (time) time.value = ""; if (sort) sort.value = "title"; apply(); input.focus(); });
 
-  fetch(indexUrl, { cache: "no-cache" }).then(r => {
+  const controller = new AbortController();
+  const deadline = setTimeout(() => controller.abort(), 12000);
+  fetch(indexUrl, { cache: "no-cache", signal: controller.signal }).then(r => {
     if (!r.ok) throw new Error("Could not load the recipe directory");
     return r.json();
   }).then(data => {
@@ -115,5 +117,5 @@
   }).catch(() => {
     if (count) count.textContent = "Recipe directory unavailable";
     list.replaceChildren(element("p", "card", "Could not load the cookbook. Please refresh the page or visit the Vault Registry."));
-  });
+  }).finally(() => clearTimeout(deadline));
 })();
