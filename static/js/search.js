@@ -48,7 +48,7 @@
       const article = element("article", "recipe-tile");
       const a = element("a", "recipe-tile__link");
       a.href = safeRecipeHref(r.permalink);
-      const photo = safeImageHref(r.image);
+      const photo = safeImageHref(r.displayPhoto);
       if (photo !== "/img/recipes/default.png") {
         const img = element("img", "recipe-tile__photo");
         img.src = photo;
