@@ -1,6 +1,6 @@
 /* CousinStuff PWA v2 — safe offline caching and network-first navigation. */
 "use strict";
-const VERSION = "2026-12-02-search-v2";
+const VERSION = "2026-12-02-search-v3";
 const SHELL = "cs-app-" + VERSION;
 const RECENT = "cs-runtime-" + VERSION;
 const MAX_RECENT = 80;
@@ -8,7 +8,7 @@ const PRECACHE = [
   "/", "/recipes/", "/recipes/index.json", "/registry/", "/tags/", "/tags/soup/",
   "/vault/rads-leaderboard/", "/offline.html",
   "/css/site.css", "/css/vault-tec-corp.css",
-  "/js/search.js?v=search-v2", "/js/registry.js", "/js/nav-compact.js",
+  "/js/search.js?v=search-v3", "/js/registry.js", "/js/nav-compact.js",
   "/js/theme.js", "/js/skin.js", "/js/pwa.js",
   "/manifest.json", "/manifest.webmanifest",
   "/favicon.ico", "/favicon.ico?v=seal-v1", "/icons/cousinstuff-seal.svg", "/icons/favicon-16.png", "/icons/favicon-32.png", "/icons/favicon-48.png", "/icons/apple-touch-icon.png",
