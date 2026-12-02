@@ -1,6 +1,6 @@
 /* CousinStuff PWA v2 — safe offline caching and network-first navigation. */
 "use strict";
-const VERSION = "2026-12-02-authentic-photos";
+const VERSION = "2026-12-02-seal-v1";
 const SHELL = "cs-app-" + VERSION;
 const RECENT = "cs-runtime-" + VERSION;
 const MAX_RECENT = 80;
@@ -11,12 +11,13 @@ const PRECACHE = [
   "/js/search.js", "/js/registry.js", "/js/nav-compact.js",
   "/js/theme.js", "/js/skin.js", "/js/pwa.js",
   "/manifest.json", "/manifest.webmanifest",
-  "/icons/icon-192.png", "/icons/icon-512.png",
-  "/icons/icon-192-maskable.png", "/icons/icon-512-maskable.png",
-  "/icons/recipes-shortcut-192.png", "/icons/recipes-shortcut-512.png",
-  "/icons/recipes-shortcut-192-maskable.png", "/icons/recipes-shortcut-512-maskable.png",
-  "/icons/registry-shortcut-192.png", "/icons/registry-shortcut-512.png",
-  "/icons/registry-shortcut-192-maskable.png", "/icons/registry-shortcut-512-maskable.png",
+  "/favicon.ico", "/favicon.ico?v=seal-v1", "/icons/cousinstuff-seal.svg", "/icons/favicon-16.png", "/icons/favicon-32.png", "/icons/favicon-48.png", "/icons/apple-touch-icon.png",
+  "/icons/icon-192.png?v=seal-v1", "/icons/icon-512.png?v=seal-v1",
+  "/icons/icon-192-maskable.png?v=seal-v1", "/icons/icon-512-maskable.png?v=seal-v1",
+  "/icons/recipes-shortcut-192.png?v=seal-v1", "/icons/recipes-shortcut-512.png?v=seal-v1",
+  "/icons/recipes-shortcut-192-maskable.png?v=seal-v1", "/icons/recipes-shortcut-512-maskable.png?v=seal-v1",
+  "/icons/registry-shortcut-192.png?v=seal-v1", "/icons/registry-shortcut-512.png?v=seal-v1",
+  "/icons/registry-shortcut-192-maskable.png?v=seal-v1", "/icons/registry-shortcut-512-maskable.png?v=seal-v1",
   "/recipes/vault-88-brahmin-pho-crispy-egg-rolls/",
   "/img/recipes/vault-88-brahmin-pho-crispy-egg-rolls.jpg"
 ];

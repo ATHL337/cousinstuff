@@ -21,4 +21,4 @@ Every meaningful UX change should identify the user need, affected surfaces, evi
 
 Food is the product. RADS communicates trust. Fallout provides personality. None should compete unnecessarily with the others.
 
-See [Recipe Standard](recipe-standard.md) and [Social Preview Standard](social-preview-standard.md).
+See [Recipe Standard](recipe-standard.md), [Social Preview Standard](social-preview-standard.md), and [Icon & Identity Standard](icon-identity-standard.md).

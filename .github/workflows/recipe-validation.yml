@@ -17,7 +17,9 @@ jobs:
         with:
           python-version: "3.12"
       - run: python -m pip install --disable-pip-version-check -r scripts/social-preview-requirements.txt
+      - run: node scripts/generate-icons.cjs --check
       - run: hugo --minify
+      - run: python scripts/validate_icons.py
       - run: python scripts/test_social_previews.py
       - run: python scripts/social_previews.py --public public
       - run: node --check static/js/search.js && node --check static/sw.js

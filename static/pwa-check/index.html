@@ -52,17 +52,17 @@
         const manifest=await(await get("/manifest.json")).json();
         const valid=manifest.name&&manifest.start_url==="/"&&manifest.display==="standalone";
         item("Install manifest",Boolean(valid),manifest.name||"Manifest missing fields");
-        for(const size of [192,512]){
-          const icon=manifest.icons?.find(x=>x.sizes===size+"x"+size);
-          if(!icon){item(size+"px icon",false,"Not declared");continue}
+        for(const size of [192,512]) for(const purpose of ["any","maskable"]){
+          const icon=manifest.icons?.find(x=>x.sizes===size+"x"+size&&x.purpose===purpose);
+          if(!icon){item(size+"px "+purpose+" icon",false,"Not declared");continue}
           try{
             const response=await get(icon.src);
             const data=await response.blob();
             const bitmap=await createImageBitmap(data);
             const correct=bitmap.width===size&&bitmap.height===size;
-            item(size+"px icon",correct,bitmap.width+"x"+bitmap.height+" decoded");
+            item(size+"px "+purpose+" icon",correct,bitmap.width+"x"+bitmap.height+" decoded");
             bitmap.close();
-          }catch(e){item(size+"px icon",false,String(e))}
+          }catch(e){item(size+"px "+purpose+" icon",false,String(e))}
         }
       }catch(e){item("Install manifest",false,String(e))}
       try{
