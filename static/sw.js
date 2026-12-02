@@ -1,6 +1,6 @@
 /* CousinStuff PWA v2 — safe offline caching and network-first navigation. */
 "use strict";
-const VERSION = "2026-11-30-rads-v2";
+const VERSION = "2026-12-02-authentic-photos";
 const SHELL = "cs-app-" + VERSION;
 const RECENT = "cs-runtime-" + VERSION;
 const MAX_RECENT = 80;

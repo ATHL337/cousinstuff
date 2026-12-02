@@ -67,6 +67,21 @@ jobs:
           with Image.open(card) as im:
               assert im.size == (1200, 630)
           assert "Everyone liked that" in m.values["og:image:alt"]
+          # Retired artwork must not return to the five reviewed recipes.
+          retired = ["brahmin-reactor-meatballs","flea-soup","mirelurk-hunters-salmon-plate","sugar-bombs-protein-crunch-parfait","vault-tec-welcome-stew"]
+          for slug in retired:
+              row = next(r for r in rows if r["permalink"].rstrip("/").endswith("/" + slug))
+              assert row["image"] == "/img/recipes/default.png" or row["socialPhoto"] is True, slug
+              if row["image"] == "/img/recipes/default.png":
+                  assert row["socialPhoto"] is False, slug
+                  tags = Meta()
+                  tags.feed((p / row["permalink"].lstrip("/") / "index.html").read_text())
+                  for key in ("og:image", "twitter:image"):
+                      assert urlsplit(tags.values[key]).path == "/img/og/recipes/default.png", (slug, key)
+              for folder in ("img/recipes", "img/og/recipes"):
+                  assert not (p / folder / (slug + ".png")).exists() or row["socialPhoto"] is True, (slug, folder)
+          for folder in ("img/recipes", "img/og/recipes"):
+              assert (p / folder / "default.png").is_file()
           print("Cookbook output checks passed")
           PY
       - uses: actions/upload-artifact@v4

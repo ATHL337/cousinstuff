@@ -12,8 +12,8 @@ tags:
 - No-Bake
 - High Protein
 images:
-- /img/og/recipes/sugar-bombs-protein-crunch-parfait.png
-image: /img/recipes/sugar-bombs-protein-crunch-parfait.png
+- /img/og/recipes/default.png
+image: /img/recipes/default.png
 servings: 6
 prepTime: PT10M
 cookTime: PT0M

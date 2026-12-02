@@ -27,7 +27,7 @@ CousinStuff is a practical family cookbook with a Fallout-inspired visual identi
 5. Variation: keep mild family base and separate optional heat or toppings.
 6. Storage: cooling timeframe, refrigerator/freezer appropriateness, safe reheating; do not copy generic storage advice blindly.
 7. Provenance: identify inspirations, distinguishing real game lore from original fictional storytelling.
-8. Media: authentic food photo whenever available, accurately depicting the dish. No identifiable family/child images without explicit authorization.
+8. Media: use only authentic food photography of the actual prepared recipe, or the standard CousinStuff branded fallback. No synthetic or illustrative dish images. No identifiable family/child images without explicit authorization.
 
 ## Presentation
 - Cookbook directory: searchable cards with real image or verified placeholder, clear category, prep/total time, servings and story summary.
@@ -41,8 +41,12 @@ CousinStuff is a practical family cookbook with a Fallout-inspired visual identi
 Apply the [CousinStuff design principles](design-principles.md) to every material UX change. Social links follow the [Social Preview Standard](social-preview-standard.md).
 
 ## Asset rules
-- `image` points to a real file under `static/img/recipes/`.
-- `images` references a real social image under `static/img/og/recipes/` or reuses the verified hero file. Broken paths are replaced by an existing default placeholder, never an invented hero.
+- Recipe-specific imagery must be authentic photography of the actual prepared dish. Do not publish AI-generated, synthetic, illustrated, stock substitute, or generatively altered meal images as recipe artwork. Ordinary crop, resize and restrained non-generative adjustments are permitted.
+- `image` points to the verified original food photo under `static/img/recipes/`. Without a verified photo, use `/img/recipes/default.png`.
+- `images` reuses the verified hero or references an approved social image derived from that same authentic photo. Without a verified photo, use `/img/og/recipes/default.png`. These shared branded fallbacks are not depictions of a meal.
+- Keep the original photo as the recipe hero and directory image; restrained branded overlays are for social previews only, following the Social Preview Standard. Marry Me Chicken is the reference implementation.
+- Do not opt a placeholder into `socialPhoto: true`. Remove retired dish artwork from both image directories after checking references. Preserve recipes, RADS and registry assignments.
+- Apply this policy to all new and updated recipe imagery. Existing legacy artwork is reviewed incrementally; do not assume provenance for unreviewed files or remove unrelated images without review.
 - Separate family memories from public food photography.
 - An explicitly verified authentic hero may opt in to generated social cards with `socialPhoto: true`; the publishing build replaces social image tags only, never the hero or recipe schema.
 
