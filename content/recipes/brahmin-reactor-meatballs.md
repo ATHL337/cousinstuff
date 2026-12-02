@@ -12,8 +12,8 @@ tags:
 - Beef
 - Comfort
 images:
-  - "/img/og/recipes/brahmin-reactor-meatballs.png"
-image: /img/recipes/brahmin-reactor-meatballs.png
+  - "/img/og/recipes/default.png"
+image: /img/recipes/default.png
 servings: 6
 prepTime: PT15M
 cookTime: PT30M

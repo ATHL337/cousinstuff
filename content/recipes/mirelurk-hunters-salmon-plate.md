@@ -12,8 +12,8 @@ tags:
   - Seafood
   - Dinner
 images:
-  - "/img/og/recipes/mirelurk-hunters-salmon-plate.png"
-image: "/img/recipes/mirelurk-hunters-salmon-plate.png"
+  - "/img/og/recipes/default.png"
+image: "/img/recipes/default.png"
 servings: 4
 prepTime: "PT10M"
 cookTime: "PT25M"

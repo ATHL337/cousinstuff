@@ -12,8 +12,8 @@ tags:
 - Beef
 - Kid-Friendly
 images:
-- /img/og/recipes/flea-soup.png
-image: /img/recipes/flea-soup.png
+- /img/og/recipes/default.png
+image: /img/recipes/default.png
 servings: 6
 prepTime: PT10M
 cookTime: PT25M

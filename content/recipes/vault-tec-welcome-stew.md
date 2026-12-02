@@ -14,8 +14,8 @@ tags:
 - Moderate Carb
 - Family Friendly
 images:
-- /img/og/recipes/vault-tec-welcome-stew.png
-image: /img/recipes/vault-tec-welcome-stew.png
+- /img/og/recipes/default.png
+image: /img/recipes/default.png
 servings: 6
 prepTime: PT15M
 cookTime: PT30M
