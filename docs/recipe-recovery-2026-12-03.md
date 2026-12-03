@@ -29,3 +29,7 @@ New recipes use shared branded fallback, no photo verification, no synthetic RAD
 - Blue Ridge Caravan Nuka-Cola Pulled Pork: recovered 65-minute high pressure, 20-minute natural release, 3–4-inch chunks and finishing sauce ratio (3/4 cup BBQ sauce plus 1/4 cup reduced liquid). Full braising liquid and seasoning quantities still missing; hold.
 - Nuka-Town Sunset Chicken Taco Bowls: June 12 draft recovered in summary (6 servings, 2.5–3 lb chicken, 2.5 cups rice, beans, corn, slaw, crema). Full marinade and topping quantities not recovered; hold.
 - Other holds remain unchanged. No new cook confirmation or photo verification.
+
+## Third pass: authorized reconstruction
+
+All ten remaining holds now have explicit reconstructed candidates in `content/recipes/`: lime-garlic-chimichurri, hash-brown-breakfast-wraps, blue-ridge-nuka-cola-pulled-pork, nuka-town-sunset-chicken-taco-bowls, thanksgiving-blamco-mac-and-cheese, vault-brahmin-butter-masala, mutfruit-bbq-meatball-subs, mirelurk-queen-steak, mirelurk-shrimp-alfredo, nuka-peach-dump-cake. Earlier hold statuses above are historical. Each candidate distinguishes recovered context from new culinary decisions and requires a family cook-test. Archived stovetop BlamCo remains archived; holiday baked version is distinct. No scores or verified photos added. The whole-turkey formula remains outside this reconstruction batch; breast page retains historical notes.
