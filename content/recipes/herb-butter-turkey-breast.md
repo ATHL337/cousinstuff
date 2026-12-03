@@ -2,6 +2,7 @@
 title: Herb Butter Turkey Breast
 slug: herb-butter-turkey-breast
 date: '2026-01-10'
+lastmod: "2026-12-03"
 tags:
 - poultry
 - holiday
@@ -86,3 +87,7 @@ summary: "Juicy turkey breast with savory herb butter for a special family dinne
 - Prep: 20 min  
 - Roast: 1 hr 30 min  
 - Rest: 10 min  
+
+## Thanksgiving 2026 lessons
+
+The November 26 whole-turkey cook was a separate preparation, not a validation of this breast-only recipe. The breast was somewhat dry; citrus and herbs under the breast were noticeable but subtle overall. Homemade [Liquid Gold Turkey Gravy](/recipes/liquid-gold-turkey-gravy/) helped. For a future cook, monitor breast temperature independently from the legs and wings. Preserve this breast-only recipe until the whole-turkey quantities are recovered.
