@@ -2,6 +2,7 @@
 title: "Campfire Cornbread Rations"
 slug: "campfire-cornbread-rations"
 date: "2026-05-26"
+lastmod: "2026-12-03"
 description: "A Fallout-friendly cornbread side made with corn, cheddar, honey, and butter for serving with wasteland soups, stews, and chowders."
 summary: "Golden, family-friendly cornbread to serve alongside soups, chili, and hearty mains."
 tags:
@@ -129,3 +130,8 @@ Pick based on the day:
 - Chili
 - Soup
 - Stew
+
+
+## Thanksgiving 2026 feedback
+
+Our youngest unexpectedly enjoyed the Thanksgiving cornbread. The exact Thanksgiving formula has not been recovered, so this observation does not establish approval of the specific cheddar-corn-honey formula above. No RADS vote is assigned.
