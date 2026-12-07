@@ -2,8 +2,9 @@
 title: "Vault-Tec Sunday Pot Roast (Cohesive Family Cut)"
 slug: "vault-tec-sunday-pot-roast-cohesive-family-cut"
 date: "2026-05-31"
-description: "A cohesive Fallout-inspired pot roast built for a family of six using two boneless chuck roasts, root vegetables, beef broth, Worcestershire, garlic, herbs, and a long braise until fork-tender."
-summary: "A cohesive replacement: pre-war Sunday dinner rebuilt as a Vault legacy ration with slow-braised boneless chuck roast, potatoes, carrots, onions, garlic, and gravy for six hungry vault dwellers with leftovers."
+lastmod: "2026-12-06"
+description: "A Fallout-inspired family pot roast with sliced shoulder beef, fork-tender chuck, baby gold potatoes, carrots and smooth homemade gravy, adapted for an electric roaster."
+summary: "Pre-war Sunday dinner preserved as a Vault legacy ration: two braised beef roasts, root vegetables, homemade gravy and deliberately planned leftovers."
 tags:
   - Fallout
   - Beef
@@ -19,247 +20,121 @@ tags:
   - Sunday Dinner
   - Family Dinner
   - Meal Prep
+image: "/img/recipes/vault-tec-sunday-pot-roast-cohesive-family-cut.jpg"
+socialPhoto: true
 images:
-  - "/img/recipes/vault-tec-sunday-pot-roast-cohesive-family-cut.png"
-image: "/img/recipes/vault-tec-sunday-pot-roast-cohesive-family-cut.png"
+  - "/img/recipes/vault-tec-sunday-pot-roast-cohesive-family-cut.jpg"
 servings: 8
-prepTime: "PT30M"
-cookTime: "PT4H"
-totalTime: "PT4H30M"
+prepTime: "PT1H"
+cookTime: "PT4H30M"
+totalTime: "PT5H30M"
 slot: 19
 category: "Main Dishes"
+collection: "Legacy Recipes"
 draft: false
 recipeIngredient:
-  - "About 2.7 lb boneless beef chuck roast"
-  - "About 3.3 lb boneless beef chuck roast"
-  - "2 tbsp kosher salt, divided, or to taste"
+  - "5–6 lb total boneless beef roast, preferably two pieces; family-tested combination: 2.67 lb chuck shoulder roast and 2.35 lb chuck roast"
+  - "4 tsp Diamond Crystal kosher salt or 2 1/2 tsp Morton kosher salt, or to taste"
   - "2 tsp black pepper"
-  - "2 tbsp oil for searing"
-  - "2 large yellow onions, thick-sliced"
-  - "6 carrots, cut into large chunks"
-  - "2 lb baby potatoes, halved if large"
-  - "6 garlic cloves, smashed"
-  - "3 cups beef broth"
+  - "2 tbsp neutral cooking oil, plus a little as needed"
+  - "2 large yellow onions, quartered, root ends trimmed"
+  - "6 garlic cloves, peeled and smashed"
+  - "6 large carrots, peeled and cut into 1 1/2–2-inch pieces; split thick pieces lengthwise"
+  - "1 1/2–2 lb baby gold potatoes, scrubbed, larger ones halved"
+  - "3 cups low-sodium beef broth, plus more hot broth as needed"
   - "2 tbsp Worcestershire sauce"
-  - "2 tbsp tomato paste, optional but recommended"
+  - "2 tbsp tomato paste"
   - "2 bay leaves"
   - "2 tsp dried thyme, or 4 fresh thyme sprigs"
-  - "1 tsp rosemary, optional"
-  - "2 tbsp cornstarch plus 2 tbsp cold water, optional for gravy"
+  - "1 tsp dried rosemary, optional"
+  - "2 tbsp cornstarch and 4 tbsp cold water, for gravy; use only as needed"
+  - "Salt and pepper to taste, after thickening"
 recipeInstructions:
-  - "Pick the Meat: Use two boneless beef chuck roasts totaling about 6 lb. If the butcher cuts one large roast, ask for it to be cut into two thick 3 lb blocks for better searing and more even braising."
-  - "Season: Pat the beef dry. Season all sides with salt and black pepper. Let it sit at room temperature while you prep the vegetables."
-  - "Sear: Heat oil in a large Dutch oven, roasting pan, or heavy pot over medium-high heat. Sear each roast on all sides until browned, working one roast at a time if needed. Remove beef to a plate."
-  - "Build the Base: Add onions and carrots to the pot and cook 3-5 minutes. Add garlic and tomato paste and cook 1 minute. Pour in beef broth and Worcestershire, scraping up browned bits."
-  - "Braise: Return beef to the pot. Add bay leaves, thyme, rosemary, and potatoes. Cover tightly and cook at 300°F for 3.5-4.5 hours, until the beef is fork-tender and shreds easily."
-  - "Rest and Shred: Remove beef and rest 10-15 minutes. Slice thickly or shred into large chunks. Discard bay leaves."
-  - "Finish Gravy: Skim excess fat from the liquid. For thicker gravy, simmer the liquid and whisk in cornstarch slurry until glossy."
-  - "Serve: Plate beef with potatoes, carrots, onions, and gravy. Serve with rolls, green beans, mashed potatoes, or rice."
-collection: "Legacy Recipes"
+  - "Stage the Kitchen: Clean the removable roaster insert and preheat the covered roaster to 300°F. No wire rack is needed. Prepare the vegetables and keep carrots and potatoes separate and refrigerated until needed. Pat both roasts dry and season with salt and pepper."
+  - "Sear: Heat oil in a cast-iron skillet over medium-high heat. Sear one roast at a time, about 3–4 minutes per broad side and 30–60 seconds per edge, adjusting heat for a deep brown rather than black crust. Transfer to a plate. Preserve browned drippings but discard burnt residue."
+  - "Build the Base: Reduce skillet heat to medium. Brown onions for 4–5 minutes, add smashed garlic for 30 seconds, then tomato paste for 1 minute. Add 1 cup broth and Worcestershire sauce; scrape up browned bits and simmer 1–2 minutes."
+  - "Begin the Braise: Transfer the skillet contents to the removable roaster insert. Add both roasts side by side, their juices, the remaining broth and herbs. Add hot broth as needed to reach approximately one-quarter to one-third of the way up the meat. Cover and maintain 300°F."
+  - "Add the Vegetables: For softer carrots, add them after about 1 hour of braising (a proposed improvement from the family cook). At 2 hours add the potatoes. Nestle vegetables into the hot liquid, cover promptly, and continue braising. If adding both together at 2 hours, use smaller carrot pieces and expect a firmer texture."
+  - "Check Tenderness: Begin testing each roast separately after about 3 hours of braising. Beef is typically tender at 195–205°F, but fork resistance is the deciding factor. Check every 20–30 minutes as needed. The shoulder should slice easily; chuck should pull apart with minimal resistance. Remove finished beef or vegetables independently. Allow roughly 3 1/2–4 1/2 hours of braising, longer if needed."
+  - "Rest: Transfer tender beef to a clean board, spoon over a little braising liquid and loosely tent for 10–15 minutes. Keep finished vegetables covered and hot (at least 140°F)."
+  - "Finish the Gravy: Remove bay leaves, skim excess fat and strain about 3 cups braising liquid into a clean stovetop pan. Bring to a gentle simmer. Whisk cornstarch with cold water until completely smooth, using 1 part starch to 2 parts water by volume. Re-stir immediately before adding. Slowly drizzle in half the slurry while whisking constantly, simmer 1–2 minutes, and add more only if needed. Taste and adjust seasoning. If clumps form, strain again and discard them."
+  - "Serve: Slice shoulder roast thinly across the grain and cover with gravy. Pull chuck into large chunks if serving it now, or reserve it for another meal. Serve with potatoes, carrots, onions and optional dinner rolls."
 ---
 
 ## Overview
 
-This is the pre-war Sunday dinner the Vault cafeteria would protect in the emergency recipe binder: a big, slow-braised pot roast built for a family of six, enough vegetables for real plates, and enough leftover beef to make tomorrow feel planned instead of scavenged.
-
-The H-E-B meat case gave this recipe its practical shape: two boneless chuck roasts are easier to sear, easier to fit, and better for family portions than one oversized block.
+This is the pre-war Sunday dinner the Vault cafeteria would protect in the emergency recipe binder: slow-braised beef, root vegetables, rich gravy and enough leftovers to make tomorrow feel planned instead of scavenged.
 
 **Theme:** Legacy Recipes  
-**Profile:** Slow-braised, rich, savory, family-sized  
+**Profile:** Rich, savory, slow-braised comfort food  
 **Vibe:** Pre-war Sunday dinner preserved in the Vault 33 recipe archives  
+
+## Equipment
+
+- 18-quart electric roaster with its removable insert and lid (Rival used in the family cook); no wire rack needed for this braise
+- Cast-iron skillet for searing and building the aromatic base
+- Clean skillet or saucepan, whisk, ladle and fine-mesh strainer for gravy
+- Cutting board, knife, tongs, instant-read thermometer and foil
+
+Use the removable insert, not the electrical heating base, for food and liquid. A covered Dutch oven or deep oven-safe roasting pan at 300°F is an alternative; the electric roaster is the method tested here.
 
 ## Fallout Ingredient Translation
 
 | Wasteland Ingredient | Real Ingredient |
 |---|---|
-| Brahmin roast ration | Boneless beef chuck roast |
-| Tatos | Baby potatoes |
+| Brahmin roast ration | Boneless chuck shoulder or chuck roast |
+| Tatos | Baby gold potatoes |
 | Mutroot and settlement vegetables | Carrots and onions |
-| Vault gravy base | Beef broth, Worcestershire, tomato paste, and pan drippings |
-| Camp oven or mess hall range | Dutch oven, roasting pan, slow cooker, or Instant Pot |
+| Vault gravy base | Beef broth, Worcestershire, tomato paste and pan drippings |
 
 ## Meat Selection
 
-You have three realistic paths from the meat case.
-
-| Option | Best Use | Recommendation |
+| Cut | Best use | Family cook price |
 |---|---|---|
-| One 4.2 lb boneless chuck roast | Dinner with vegetables, limited leftovers | Works, but tight for a family of six |
-| Two roasts around 2.7 lb + 3.3 lb | Family dinner plus some leftovers | Best default |
-| One butcher-cut 6-6.5 lb roast | Cleaner package, dramatic centerpiece | Ask butcher to cut it into two thick pieces before cooking |
+| Chuck shoulder roast | Leaner slices with gravy; budget-friendly | $4.99/lb |
+| Boneless chuck roast | Marbled, pull-apart texture; future bowls and other leftovers | $7.99/lb |
 
-Best move: use **two boneless chuck roasts totaling about 6 lb**. Two pieces sear better, fit better, and usually cook more evenly than one massive block. If the butcher gives you one single piece, cut it into two thick roast blocks at home before seasoning.
+Two smaller roasts are easier to sear and arrange side by side. The December cook used 5.02 lb of beef costing $32.10 before vegetables and other ingredients. One shoulder roast supplied the dinner and two leftover slices; the second roast was reserved. A two-roast batch is useful for intentional meal prep, not a requirement for every family dinner.
 
-## Ingredients
-
-### Brahmin Roast Stand-In
-
-- About 2.7 lb boneless beef chuck roast
-- About 3.3 lb boneless beef chuck roast
-- 2 tbsp kosher salt, divided, or to taste
-- 2 tsp black pepper
-- 2 tbsp oil for searing
-
-### Vault Table Vegetables
-
-- 2 large yellow onions, thick-sliced
-- 6 carrots, cut into large chunks
-- 2 lb baby potatoes, halved if large
-- 6 garlic cloves, smashed
-
-### Vault Gravy Base
-
-- 3 cups beef broth
-- 2 tbsp Worcestershire sauce
-- 2 tbsp tomato paste, optional but recommended
-- 2 bay leaves
-- 2 tsp dried thyme, or 4 fresh thyme sprigs
-- 1 tsp rosemary, optional
-
-### Optional Gravy Finish
-
-- 2 tbsp cornstarch
-- 2 tbsp cold water
-
-## Instructions
-
-### 1. Pick and Prep the Meat
-
-Use about **6 lb total boneless beef chuck roast**.
-
-Pat the beef dry with paper towels. Season all sides with salt and black pepper.
-
-Let the beef sit at room temperature while you cut the vegetables and set up the pot.
-
-### 2. Sear the Roasts
-
-Heat oil in a large Dutch oven, heavy pot, or roasting pan over medium-high heat.
-
-Sear each roast on all sides until browned. Work one roast at a time if the pan is crowded.
-
-Do not rush this step. The brown crust is where the deep pot-roast flavor starts.
-
-Move the browned roasts to a plate.
-
-### 3. Build the Base
-
-Add onions and carrots to the same pot.
-
-Cook for 3-5 minutes, scraping the bottom lightly as they release moisture.
-
-Add garlic and tomato paste. Cook for 1 minute.
-
-Pour in the beef broth and Worcestershire sauce. Scrape up the browned bits from the bottom of the pot.
-
-### 4. Braise Low and Slow
-
-Return the beef to the pot.
-
-Add bay leaves, thyme, rosemary, and potatoes.
-
-Cover tightly.
-
-Cook at **300°F for 3.5-4.5 hours**, checking near the 3.5-hour mark.
-
-The roast is done when a fork slides in easily and the beef pulls apart with minimal resistance. For pot roast texture, tenderness matters more than the minimum safe temperature.
-
-### 5. Rest, Slice, or Shred
-
-Move the beef to a cutting board or serving tray.
-
-Rest for 10-15 minutes.
-
-Slice thickly across the grain or shred into large rustic chunks.
-
-Discard bay leaves.
-
-### 6. Finish the Gravy
-
-Skim excess fat from the braising liquid.
-
-For a thinner jus, serve as-is.
-
-For thicker gravy, simmer the liquid on the stove. Mix cornstarch and cold water into a slurry, then whisk it into the simmering liquid until glossy.
-
-### 7. Serve
-
-Serve each plate with:
-
-1. Beef
-2. Potatoes
-3. Carrots
-4. Onions
-5. Gravy
-6. Optional rolls, green beans, mashed potatoes, or rice
+![Two finished roasts showing the difference between sliced shoulder and traditional chuck](/img/recipes/vault-tec-sunday-pot-roast-cohesive-family-cut-cut-comparison.jpg)
 
 ## Vault Notes
 
-### Why This Belongs in VT-19
+- **Plan ahead:** allow 5–6 hours from preparation to dinner, including searing, braising, resting and gravy. Timing is approximate; tenderness is the endpoint.
+- **Vegetable timing:** the family cook added both carrots and potatoes after two hours. The potatoes were well received, but carrots could have been softer. Adding carrots an hour earlier or splitting thick pieces is the next-cook adjustment, not a verified result.
+- **Gravy rescue:** strain before thickening, use cold water, and add slurry gradually while whisking. The original slurry clumped; a fine-mesh strainer recovered a smooth gravy. Avoid adding dry starch directly to hot liquid.
+- **Searing:** aim for deep brown, not a black crust. Reduce heat if oil smokes heavily or seasoning burns.
+- **Doneness:** beef roasts must reach at least 145°F with a three-minute rest for safety; the much higher typical pot-roast temperature is for texture. Test each cut independently.
+- **Appetizer strategy:** make-ahead air-fried potato skins can bridge the wait on a long braise.
 
-This is a legacy recipe, not a flashy specialty module. It earns the VT-19 slot because it is dependable, family-centered, Sunday-dinner food: beef, vegetables, gravy, and leftovers. That makes it a better fit for the Legacy Recipes block than the front-line Core Rations block.
-
-### Family-of-Six Scaling
-
-The old 3-4 lb version can technically feed six, but it leaves no margin for bigger appetites, second plates, or next-day use.
-
-The upgraded target is **about 6 lb raw boneless chuck roast**. After cooking loss, that gives a safer family dinner yield.
-
-### Two Roasts vs. One Large Roast
-
-Two smaller roasts are the better operational choice.
-
-- Easier to sear
-- Easier to fit in a pot
-- More browned surface area
-- More even cooking
-- Easier to portion for kids and adults
-
-One large butcher-cut piece looks impressive, but it may cook unevenly unless cut into two thick blocks.
-
-### Oven, Slow Cooker, or Instant Pot
-
-**Best flavor:** oven braise at 300°F for 3.5-4.5 hours.  
-**Set-and-forget:** slow cooker on low for 8-10 hours or high for 4-6 hours.  
-**Fastest acceptable:** pressure cook about 70-90 minutes with natural release, then simmer vegetables separately or add them late so they do not turn to mush.
-
-### Doneness and Safety
-
-For food safety, beef roasts should reach at least 145°F with a 3-minute rest. For pot roast, that is only the safety floor. Chuck roast becomes properly tender much later, usually when the connective tissue has had time to break down during a long covered braise.
-
-### Cut-Fit Switches
-
-Pick based on your gear and family appetite:
-
-- **Dutch oven too small:** use a deep roasting pan and cover tightly with foil.
-- **Only one pot:** sear in batches, then stack the roasts slightly if needed.
-- **Vegetables crowding the pot:** cook potatoes separately and spoon gravy over them.
-- **Need more stretch:** add extra carrots, onions, potatoes, dinner rolls, rice, or buttered noodles.
-- **Need cleaner leftovers:** shred one roast for dinner and save the second roast in larger chunks.
-- **Need more Vault flavor:** call the potatoes “tatos” at the table, but keep the recipe ingredient listed as potatoes so the shopping list stays clear.
-- **Need a stronger gravy:** reduce the braising liquid longer before adding the cornstarch slurry.
-- **Need less salt:** use low-sodium beef broth and adjust seasoning after the gravy reduces.
+![Both roasts surrounded by baby gold potatoes and carrots in the Rival electric roaster](/img/recipes/vault-tec-sunday-pot-roast-cohesive-family-cut-roaster.jpg)
 
 ## Storage + Reheating
 
-- **Fridge:** store beef, vegetables, and gravy together for up to 3-4 days.
-- **Freezer:** freeze beef and gravy together. Potatoes may soften after thawing.
-- **Best reheat:** warm gently in a covered pan with gravy.
-- **Microwave:** use short bursts and cover the bowl so the beef does not dry out.
+Refrigerate leftovers in shallow covered containers within two hours (one hour above 90°F). Divide large roasts into smaller portions for quicker cooling. Use refrigerated leftovers within 3–4 days or freeze promptly for a later meal. Reheat to 165°F; warm sliced beef with a little gravy to preserve moisture. Potatoes may soften after freezing.
 
 ## Leftover Formats
 
-- Overseer-approved pot roast sandwiches with gravy
+- Sliced shoulder roast with vegetables and gravy for next-day lunch
+- Curry rice bowls using the reserved cooked chuck roast (planned, not yet tested)
+- Hot roast beef sandwiches with gravy
 - Beef and potato breakfast hash
-- Shredded beef over rice
-- Vault-style beef noodle bowl
-- Pot roast grilled cheese
 - Beef and vegetable soup
 
-## Serve With
+## Recipe Development
 
-- Dinner rolls
-- Green beans
-- Mashed potatoes
-- Rice
-- Simple salad
-- Cornbread
+This is an original family adaptation with Fallout-inspired storytelling, not an official Fallout recipe.
+
+### December 6, 2026 Family Cook
+
+The family used a Rival 18-quart roaster and cast-iron skillet, with a 2.67 lb shoulder roast and a 2.35 lb chuck roast. The beef began braising around 3 PM at 300°F; refrigerated carrots and 1.5 lb baby gold potatoes were added at 5:06 PM. At approximately 7:08 PM, the shoulder measured 203°F and the chuck 201°F. The shoulder held its shape for slicing and the chuck separated into chunks.
+
+The family described everything as really good except that the carrots could have been more tender. The gravy made the sliced meat perfect. All but the youngest diner were receptive to the meal. The entire chuck roast remained untouched at dinner and was reserved for a future curry bowl; two slices of shoulder and plenty of vegetables remained for lunch the next day. No taste-based comparison between cuts or new numerical RADS rating is claimed.
+
+The first gravy slurry clumped. Straining recovered the smooth gravy shown here; the revised slurry ratio and earlier carrot timing are proposed improvements for the next cook.
+
+![The recovered smooth brown gravy in the cast-iron skillet](/img/recipes/vault-tec-sunday-pot-roast-cohesive-family-cut-gravy.jpg)
+
+![Cooked chuck roast separated into large chunks, reserved for another meal](/img/recipes/vault-tec-sunday-pot-roast-cohesive-family-cut-chuck.jpg)
+
+All photographs are from the actual family cook.
