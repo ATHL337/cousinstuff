@@ -11,6 +11,9 @@ tags:
   - Pan-Seared
   - Air Fryer
   - Dinner
+image: "/img/recipes/default.png"
+images:
+  - "/img/og/recipes/default.png"
 photoVerified: false
 socialPhoto: false
 servings: 6
