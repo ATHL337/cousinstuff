@@ -77,4 +77,4 @@ Keep chilled, refrigerate within two hours of serving and use within three to fo
 
 ## Recipe Development
 
-Prepared and served with the family crab cake dinner on December 12, 2026. The authentic hero is a crop from the finished dinner photograph and shows the actual Caesar slaw with whole croutons. Whole or lightly crushed croutons are both suitable. Exact yield, ingredient quantities used, family approval, RADS scores and nutrition have not been independently confirmed.
+Prepared and served with the family crab cake dinner on December 12, 2026. The authentic hero is a crop from the finished dinner photograph and shows the actual Caesar slaw with whole croutons. Whole or lightly crushed croutons are both suitable. Four household members loved the complete dinner, while one younger diner ate part of the slaw and another enjoyed only its croutons. For a future serving, offer croutons separately and start younger diners with a small portion of dressed cabbage. These observations do not establish an independent approval count for the slaw, so its standalone RADS score remains unscored. Exact yield, ingredient quantities used and nutrition remain unverified.
