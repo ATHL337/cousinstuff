@@ -11,11 +11,11 @@ tags:
   - Pan-Seared
   - Air Fryer
   - Dinner
-image: "/img/recipes/default.png"
+image: "/img/recipes/crab-cakes.jpg"
 images:
-  - "/img/og/recipes/default.png"
-photoVerified: false
-socialPhoto: false
+  - "/img/recipes/crab-cakes.jpg"
+photoVerified: true
+socialPhoto: true
 servings: 6
 prepTime: "PT30M"
 cookTime: "PT30M"
@@ -43,7 +43,7 @@ recipeIngredient:
   - "1 bag (14–16 oz) plain shredded coleslaw mix"
   - "1/2 cup creamy Caesar dressing"
   - "1/3 cup grated or shredded Parmesan"
-  - "1/2 cup croutons, lightly crushed"
+  - "1/2 cup croutons, whole or lightly crushed"
   - "1/2 tsp black pepper (slaw)"
   - "1 tsp Dijon mustard (slaw, optional)"
   - "1/2 cup mayonnaise (remoulade)"
@@ -57,8 +57,8 @@ recipeInstructions:
   - "Fold and form: Gently fold in the drained special crab meat and panko, then fold in the backfin last to preserve the larger lumps. Divide into 12 equal patties, about 3 inches wide. If too loose to shape, add panko 1 tbsp at a time. Place on a parchment-lined tray, cover and refrigerate for 20–30 minutes."
   - "Prepare the remoulade: Mix 1/2 cup mayonnaise, 1 tbsp Dijon, 1 tbsp lemon juice, dill relish, 1 tsp Old Bay and smoked paprika. Add optional hot sauce to taste, or serve separately. Cover and refrigerate."
   - "Air-fry the potatoes: Toss the potato chunks with 2 tbsp olive oil, garlic powder, 1/2 tsp kosher salt and 1/2 tsp black pepper. Air fry at 390°F for 20–25 minutes, shaking every 8 minutes, until golden and fork-tender. Work in batches if needed; hold cooked potatoes warm."
-  - "Prepare the Caesar slaw: Mix the Caesar dressing, 1 tbsp lemon juice, 1/2 tsp black pepper and optional Dijon. Toss the cabbage with three-quarters of the dressing mixture, adding more as needed. Fold in Parmesan and refrigerate 10–15 minutes. Add crushed croutons immediately before serving."
-  - "Pan-sear the cakes: Heat butter and neutral oil in a skillet over medium heat. Cook in batches without crowding, about 4–5 minutes per side. Flip gently with a wide spatula. Cook until golden and the center reaches 160°F; reduce heat if the outside browns too quickly. Add fresh oil and butter as needed."
+  - "Prepare the Caesar slaw: Mix the Caesar dressing, 1 tbsp lemon juice, 1/2 tsp black pepper and optional Dijon. Toss the cabbage with three-quarters of the dressing mixture, adding more as needed. Fold in Parmesan and refrigerate 10–15 minutes. Add croutons immediately before serving."
+  - "Pan-sear the cakes: Heat butter and neutral oil in a skillet over medium heat. Cook in batches without crowding, about 4–5 minutes per side. A skillet that fits four cakes comfortably will require three batches. Flip gently with a wide spatula. Cook until golden and the center reaches 160°F; reduce heat if the outside browns too quickly. Add fresh oil and butter as needed. Check each cake at its thickest point; transfer finished cakes to a rack or tray and hold briefly in a 200°F oven while finishing the remaining batches."
   - "Serve two cakes per adult-sized portion with potatoes, slaw, chilled remoulade and lemon wedges. Adjust portions for younger diners."
 summary: "Twelve Maryland-inspired crab cakes with crispy potatoes, crunchy slaw and a creamy dipping sauce."
 ---
@@ -104,4 +104,19 @@ Refrigerate leftovers within two hours and use within three to four days. Reheat
 
 ## Recipe Development
 
-Family-scale adaptation approved for publication on December 12, 2026, ahead of the first cook. The original crab cake entry and URL are retained; the recipe has been restored to the active rotation. The planned first cook uses one 16 oz can of Jack's Catch Lump Backfin ($25.99) and one 16 oz can of Jack's Catch Special ($16.95), totaling $42.94 in crab meat before surcharge at the commissary on December 12, 2026. Yukon Gold potatoes and Kim's Caesar coleslaw replace the original side choices. Prices are a dated planning reference, not a current price guarantee or verified purchase receipt. Cooking results, RADS scores, nutrition estimates and authentic photography have not yet been verified.
+### December 12, 2026 family cook
+
+The family prepared and plated the full seafood dinner. Authentic photographs show twelve cakes across the tray and skillet, golden-brown seared surfaces, visible crab pieces, roasted gold potatoes, Caesar slaw with whole croutons, lemon and remoulade. Photographed thermometer checks met the recipe's 160°F target, including a reading of 166°F. These checks document sampled cakes, not a measurement of every cake.
+
+The planned crab blend was one 16 oz can each of Jack's Catch Lump Backfin ($25.99) and Special ($16.95), a dated commissary price of $42.94 before surcharge, not a verified purchase receipt. The original recipe URL and six-serving yield are retained.
+
+Four of six household members loved the complete meal. The two younger diners especially loved the potatoes: one ate part of a crab cake and part of the slaw, then finished the potatoes; the other declined the crab cake and enjoyed the croutons but not the rest of the slaw. The remoulade received a memorable compliment from one diner: “the Remoulade carried.”
+
+RADS reflects approval of the complete dinner (4 of 6), not the number of clean plates or separate votes for each component. The younger diners' mixed responses are not counted as whole-meal approval. The potato and sauce feedback is retained for future meal planning. Nutrition estimates remain unverified.
+
+For the next cook, keep the crab cake and remoulade recipes unchanged unless further feedback suggests a revision. Offer younger diners a smaller crab cake portion, extra potatoes and croutons separately.
+
+## Optional beverage pairing
+
+A crisp, dry Sauvignon Blanc complements the crab and creamy sides. Oyster Bay Marlborough Sauvignon Blanc 2025 was selected for the dinner at a posted price of $12.49; both adult diners enjoyed its citrus character with the meal. Serve chilled. For a nonalcoholic alternative, try sparkling water with lemon.
+

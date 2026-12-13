@@ -11,11 +11,11 @@ tags:
   - Cabbage
   - Salad
   - No Cook
-image: "/img/recipes/default.png"
+image: "/img/recipes/vault-garden-caesar-slaw.jpg"
 images:
-  - "/img/og/recipes/default.png"
-photoVerified: false
-socialPhoto: false
+  - "/img/recipes/vault-garden-caesar-slaw.jpg"
+photoVerified: true
+socialPhoto: true
 servings: 6
 prepTime: "PT10M"
 cookTime: "PT0M"
@@ -27,7 +27,7 @@ recipeIngredient:
   - "1 bag (14–16 oz) plain shredded coleslaw mix"
   - "1/2 cup creamy Caesar dressing"
   - "1/3 cup grated or shredded Parmesan"
-  - "1/2 cup croutons, lightly crushed"
+  - "1/2 cup croutons, whole or lightly crushed"
   - "1 tbsp fresh lemon juice"
   - "1/2 tsp freshly cracked black pepper"
   - "1 tsp Dijon mustard, optional"
@@ -36,7 +36,7 @@ recipeInstructions:
   - "In a separate bowl, mix the Caesar dressing, lemon juice, black pepper and optional Dijon."
   - "Toss the cabbage with about three-quarters of the dressing mixture, adding more as needed."
   - "Fold in the Parmesan. Cover and refrigerate for 10–15 minutes."
-  - "Add the crushed croutons immediately before serving to preserve their crunch."
+  - "Add the croutons immediately before serving to preserve their crunch."
 ---
 
 ## Overview
@@ -77,4 +77,4 @@ Keep chilled, refrigerate within two hours of serving and use within three to fo
 
 ## Recipe Development
 
-Planned family adaptation requested for the December 12, 2026 crab cake dinner. Yield and preparation are estimates pending the first cook. Family feedback, RADS scores, nutrition and authentic photography are not yet verified.
+Prepared and served with the family crab cake dinner on December 12, 2026. The authentic hero is a crop from the finished dinner photograph and shows the actual Caesar slaw with whole croutons. Whole or lightly crushed croutons are both suitable. Four household members loved the complete dinner, while one younger diner ate part of the slaw and another enjoyed only its croutons. For a future serving, offer croutons separately and start younger diners with a small portion of dressed cabbage. These observations do not establish an independent approval count for the slaw, so its standalone RADS score remains unscored. Exact yield, ingredient quantities used and nutrition remain unverified.
