@@ -110,9 +110,13 @@ The family prepared and plated the full seafood dinner. Authentic photographs sh
 
 The planned crab blend was one 16 oz can each of Jack's Catch Lump Backfin ($25.99) and Special ($16.95), a dated commissary price of $42.94 before surcharge, not a verified purchase receipt. The original recipe URL and six-serving yield are retained.
 
-Flavor, texture feedback from diners, family RADS approval and nutrition estimates remain pending. No approval scores are inferred from photographs.
+Four of six household members loved the complete meal. The two younger diners especially loved the potatoes: one ate part of a crab cake and part of the slaw, then finished the potatoes; the other declined the crab cake and enjoyed the croutons but not the rest of the slaw. The remoulade received a memorable compliment from one diner: “the Remoulade carried.”
+
+RADS reflects approval of the complete dinner (4 of 6), not the number of clean plates or separate votes for each component. The younger diners' mixed responses are not counted as whole-meal approval. The potato and sauce feedback is retained for future meal planning. Nutrition estimates remain unverified.
+
+For the next cook, keep the crab cake and remoulade recipes unchanged unless further feedback suggests a revision. Offer younger diners a smaller crab cake portion, extra potatoes and croutons separately.
 
 ## Optional beverage pairing
 
-A crisp, dry Sauvignon Blanc complements the crab and creamy sides. Oyster Bay Marlborough Sauvignon Blanc 2025 was selected for the dinner at a posted price of $12.49; tasting feedback is pending. Serve chilled. For a nonalcoholic alternative, try sparkling water with lemon.
+A crisp, dry Sauvignon Blanc complements the crab and creamy sides. Oyster Bay Marlborough Sauvignon Blanc 2025 was selected for the dinner at a posted price of $12.49; both adult diners enjoyed its citrus character with the meal. Serve chilled. For a nonalcoholic alternative, try sparkling water with lemon.
 
