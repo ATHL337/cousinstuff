@@ -2,6 +2,7 @@
 title: Cowboy Caviar
 slug: cowboy-caviar
 date: '2026-01-14'
+lastmod: "2026-12-19"
 description: Bright, fresh bean-and-veg dip/salad. Rotated out of VT-04 to make room
   for a higher-protein main, but still a strong party side.
 tags:
@@ -71,6 +72,16 @@ summary: "A colorful, scoopable bean-and-vegetable side for parties and cookouts
 ## Overseer’s Notes
 - Excellent party side, but not a main.
 - Add extra protein if you ever rotate it back in.
+
+## S.P.E.C.I.A.L. Enhancements
+
+- **Strength:** Add drained chickpeas for a heartier scoop.
+- **Perception:** Increase fresh lime or cilantro to taste.
+- **Endurance:** Fold in diced cucumber.
+- **Charisma:** Use different colored bell peppers.
+- **Intelligence:** Drain beans and corn well before mixing.
+- **Agility:** Use canned beans and frozen thawed corn.
+- **Luck:** Offer diced avocado or jalapeño at serving.
 
 ## Timeline (≈ 15 min total)
 - Prep: 15 min  

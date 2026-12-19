@@ -2,6 +2,7 @@
 title: Chicken and Dumplings
 slug: chicken-and-dumplings
 date: '2026-01-10'
+lastmod: "2026-12-19"
 tags:
 - chicken
 - comfort
@@ -84,6 +85,16 @@ summary: "Tender chicken and soft dumplings in a warm, comforting family meal."
 - Keep the lid closed while dumplings cook.
 - Thicker broth = more comfort.
 - Add peas for color.
+
+## S.P.E.C.I.A.L. Enhancements
+
+- **Strength:** Add additional cooked shredded chicken.
+- **Perception:** Finish the broth with fresh thyme.
+- **Endurance:** Add extra diced carrots and celery.
+- **Charisma:** Serve in warm bowls with chopped parsley.
+- **Intelligence:** Cut vegetables uniformly so they soften together.
+- **Agility:** Use cooked rotisserie chicken.
+- **Luck:** Offer cracked pepper at the table.
 
 ## Pairings
 - Biscuits

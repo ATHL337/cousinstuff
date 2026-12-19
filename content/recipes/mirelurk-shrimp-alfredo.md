@@ -2,6 +2,7 @@
 title: "Mirelurk Shrimp Alfredo"
 slug: "mirelurk-shrimp-alfredo"
 date: "2026-12-03"
+lastmod: "2026-12-19"
 description: "Garlic shrimp and fettuccine in a creamy Parmesan sauce."
 summary: "Garlic shrimp and fettuccine in a creamy Parmesan sauce. Reconstructed recipe awaiting family cook-test."
 servings: 6
@@ -37,3 +38,13 @@ recipeInstructions:
 Previous shrimp Alfredo discussion recovered only as a concept; this is a new family-scale reconstruction. Pre-grated Parmesan may be used but finely grated cheese melts more smoothly. Refrigerate within 2 hours, use within 3–4 days and reheat to 165°F.
 
 Times and servings are planning estimates. No verified photograph or RADS evaluation is assigned.
+
+## S.P.E.C.I.A.L. Enhancements
+
+- **Strength:** Add extra cooked shrimp to larger portions.
+- **Perception:** Finish with fresh lemon zest and cracked pepper.
+- **Endurance:** Serve with peas or steamed broccoli.
+- **Charisma:** Scatter Parmesan and parsley over the pasta.
+- **Intelligence:** Reserve pasta water before draining to loosen the sauce.
+- **Agility:** Use peeled and deveined shrimp.
+- **Luck:** Offer red pepper flakes individually.

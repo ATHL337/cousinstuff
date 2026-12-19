@@ -2,7 +2,7 @@
 title: "Vault Red Lentil Reactor Stew"
 slug: "vault-red-lentil-reactor-stew"
 date: "2026-12-03"
-lastmod: "2026-12-03"
+lastmod: "2026-12-19"
 description: "Red lentils simmered with fire-roasted tomatoes and warm spices, with optional coconut milk."
 summary: "Red lentils simmered with fire-roasted tomatoes and warm spices, with optional coconut milk."
 servings: 6
@@ -41,3 +41,13 @@ recipeInstructions:
 ## Recovery notes
 
 Recovered from the November 10, 2025 recipe draft. The historical directions mention ginger but no quantity was recovered, so it is omitted from this reconstruction pending confirmation. Six side-sized servings and timing are estimates, not a verified family cook. Refrigerate within 2 hours, use within 3–4 days and reheat to 165°F.
+
+## S.P.E.C.I.A.L. Enhancements
+
+- **Strength:** Serve with a spoonful of plain yogurt if desired.
+- **Perception:** Finish with fresh lemon juice and cilantro.
+- **Endurance:** Stir in spinach near the end.
+- **Charisma:** Garnish with a little coconut milk and fresh herbs.
+- **Intelligence:** Adjust consistency with broth after the lentils soften.
+- **Agility:** Use canned fire-roasted tomatoes.
+- **Luck:** Offer chili flakes separately.

@@ -2,6 +2,7 @@
 title: Chocolate Chip Cookies
 slug: chocolate-chip-cookies
 date: '2026-01-10'
+lastmod: "2026-12-19"
 tags:
 - dessert
 - cookies
@@ -80,6 +81,16 @@ summary: "Chocolate chip cookies with crisp edges and soft, comforting centers."
 - Underbake slightly for softer centers.
 - Freeze dough balls for later use.
 - Add walnuts if desired.
+
+## S.P.E.C.I.A.L. Enhancements
+
+- **Strength:** Use a mix of chocolate chunks and chips for substantial pockets of chocolate.
+- **Perception:** Add a little espresso powder to deepen the chocolate flavor.
+- **Endurance:** Include rolled oats as a separately tested variation.
+- **Charisma:** Press a few chips onto each dough ball before baking.
+- **Intelligence:** Portion dough evenly with a cookie scoop.
+- **Agility:** Use parchment to speed cleanup.
+- **Luck:** Try a few flakes of sea salt on the tops.
 
 ## Pairings
 - Cold milk

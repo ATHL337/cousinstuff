@@ -2,6 +2,7 @@
 title: "BlamCo Mac & Pulled Chicken (Vault Comfort Edition)"
 slug: "blamco-mac-pulled-chicken"
 date: "2026-01-18"
+lastmod: "2026-12-19"
 description: "Smoky-sweet pulled chicken layered over creamy cauliflower mac and cheese. High-protein, cut-friendly, and built to fuel six hungry Vault dwellers."
 tags:
   - Fallout
@@ -88,6 +89,16 @@ Approximate values:
 ### Storage
 - Holds 4 days refrigerated
 - Reheats cleanly in microwave or skillet
+
+## S.P.E.C.I.A.L. Enhancements
+
+- **Strength:** Pile extra pulled chicken over the macaroni.
+- **Perception:** Brighten the barbecue chicken with a splash of cider vinegar.
+- **Endurance:** Serve with steamed broccoli.
+- **Charisma:** Finish with scallions and a little shredded cheddar.
+- **Intelligence:** Prepare the chicken and macaroni separately until serving.
+- **Agility:** Use prepared shredded cheese for the sauce.
+- **Luck:** Offer pickled jalapeños on the side.
 
 ## Serve With
 - Steamed green beans

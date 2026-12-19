@@ -2,7 +2,7 @@
 title: "Vault-Tec Loaded Tato Skins"
 slug: "vault-tec-loaded-tato-skins"
 date: "2026-12-05"
-lastmod: "2026-12-05"
+lastmod: "2026-12-19"
 description: "Crispy air fryer potato skins loaded with sharp cheddar, smoky bacon and green onions, served with a creamy ranch-lime dipping sauce."
 summary: "A budget-friendly, twice-crisped russet potato appetizer with melted cheese, bacon and Wasteland Ranch Crema."
 subtitle: "Air Fryer Potato Skins"
@@ -80,6 +80,16 @@ In the Wasteland, nothing edible goes to waste. These crisp potato shells turn o
 ## Salvage Protocol
 
 Refrigerate the reserved potato flesh within two hours and use it for breakfast hash, potato soup, or mashed potatoes within 3–4 days. It can also be frozen in portions for later use.
+
+## S.P.E.C.I.A.L. Enhancements
+
+- **Strength:** Add fully cooked beef crumbles or extra bacon.
+- **Perception:** Finish with sliced green onions and smoked paprika.
+- **Endurance:** Serve with a crisp salad alongside.
+- **Charisma:** Drizzle the ranch crema over the plated skins.
+- **Intelligence:** Save the scooped potato flesh for a later meal, refrigerating promptly.
+- **Agility:** Use precooked real bacon pieces.
+- **Luck:** Offer hot sauce or jalapeños separately.
 
 ## Serve With
 

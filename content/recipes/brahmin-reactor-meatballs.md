@@ -2,6 +2,7 @@
 title: Brahmin Reactor Meatballs
 slug: brahmin-reactor-meatballs
 date: '2026-01-14'
+lastmod: "2026-12-19"
 description: High-output, savory beef meatballs baked in rich marinara with melted
   cheese. A Vault cafeteria staple—filling, comforting, and built for leftovers.
 tags:
@@ -47,3 +48,13 @@ summary: "Hearty, flavor-packed meatballs for an easy family supper."
 
 ## Brahmin Reactor Meatballs
 **Core Ration • High-output • Cafeteria-grade comfort**
+
+## S.P.E.C.I.A.L. Enhancements
+
+- **Strength:** Serve extra meatballs over pasta or in a roll.
+- **Perception:** Add chopped fresh basil to the marinara.
+- **Endurance:** Pair with roasted zucchini.
+- **Charisma:** Melt mozzarella over the meatballs just before serving.
+- **Intelligence:** Shape equal portions with a scoop for even cooking.
+- **Agility:** Use jarred marinara when time is short.
+- **Luck:** Offer a sprinkle of red pepper flakes separately.

@@ -2,6 +2,7 @@
 title: "The Pint-Sized Slasher Supper"
 slug: "pint-sized-slasher-supper"
 date: "2026-09-16"
+lastmod: "2026-12-19"
 description: "A Fallout 76 Slasher-season family dinner with six slash-mark mini meatloaves, creamy mashed potatoes, scorched green beans, and Blood Pack Cherry Fizz."
 summary: "Masked Truth becomes dinner: six individual Pint-Sized Slasher mini meatloaves with creamy potatoes, blistered green beans, and a blood-red cherry fizz."
 tags:
@@ -443,6 +444,16 @@ The flavor stays, while the onion nearly disappears into the finished loaf.
 The glaze already provides all the visual theme the plate needs.
 
 Avoid excessive food coloring or novelty "blood" effects. A glossy red meatloaf, visible slash marks, blistered vegetables, and a dark cherry drink sell the concept without making dinner unappetizing.
+
+## S.P.E.C.I.A.L. Enhancements
+
+- **Strength:** Serve a second mini meatloaf for larger appetites.
+- **Perception:** Add a little cracked pepper to the glaze.
+- **Endurance:** Pair with roasted broccoli.
+- **Charisma:** Brush each mini loaf individually for a glossy finish.
+- **Intelligence:** Portion the mixture evenly so the mini loaves cook together.
+- **Agility:** Use prepared breadcrumbs and pre-diced onion.
+- **Luck:** Offer extra ketchup or barbecue sauce separately.
 
 ## Storage + Reheating
 

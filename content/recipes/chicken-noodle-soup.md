@@ -2,6 +2,7 @@
 title: Chicken Noodle Soup
 slug: chicken-noodle-soup
 date: '2026-01-10'
+lastmod: "2026-12-19"
 tags:
 - soup
 - comfort
@@ -84,6 +85,16 @@ summary: "Classic chicken noodle soup with vegetables and a mild, savory broth."
 - Add a squeeze of lemon for brightness.
 - Great for sick days and cold nights.
 - Swap noodles for rice if needed.
+
+## S.P.E.C.I.A.L. Enhancements
+
+- **Strength:** Add extra cooked shredded chicken.
+- **Perception:** Finish with fresh parsley and a squeeze of lemon.
+- **Endurance:** Add chopped leafy greens near the end.
+- **Charisma:** Serve with a scattering of fresh herbs.
+- **Intelligence:** Cook noodles separately if planning leftovers.
+- **Agility:** Use pre-cut carrots and celery.
+- **Luck:** Offer crackers or cracked pepper at the table.
 
 ## Pairings
 - Crackers

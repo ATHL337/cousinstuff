@@ -2,7 +2,7 @@
 title: "Cuban Pernil"
 slug: "cuban-pernil"
 date: "2026-12-03"
-lastmod: "2026-12-03"
+lastmod: "2026-12-19"
 description: "Slow-roasted mojo-marinated skinless pork shoulder with garlic and Cuban seasonings."
 summary: "Slow-roasted mojo-marinated skinless pork shoulder with garlic and Cuban seasonings."
 servings: 16
@@ -36,3 +36,13 @@ recipeInstructions:
 ## Recovery notes
 
 Recovered from the November 6, 2026 planning draft for an 11.25-pound skinless shoulder. The subsequent cook was reported very tender and above 200°F. Exact seasoning use was not independently confirmed. Yield of 16 is an editorial estimate for a large roast; total time includes up to 24 hours marinating. Refrigerate leftovers in shallow containers within 2 hours and use within 3–4 days; reheat to 165°F. Serve with rice, black beans and maduros.
+
+## S.P.E.C.I.A.L. Enhancements
+
+- **Strength:** Serve thick pieces of tender pork with the family sides.
+- **Perception:** Add fresh lime at the table to highlight the mojo.
+- **Endurance:** Pair with black beans and a green salad.
+- **Charisma:** Arrange browned pieces over the carved pork platter.
+- **Intelligence:** Plan resting time before carving the large roast.
+- **Agility:** Use prepared mojo as the base marinade.
+- **Luck:** Serve extra untouched mojo or chimichurri separately.

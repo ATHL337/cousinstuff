@@ -2,6 +2,7 @@
 title: "Nuka-Town Sunset Chicken Taco Bowls"
 slug: "nuka-town-sunset-chicken-taco-bowls"
 date: "2026-12-03"
+lastmod: "2026-12-19"
 description: "Citrus-seasoned chicken, rice, beans, corn and crunchy slaw."
 summary: "Citrus-seasoned chicken, rice, beans, corn and crunchy slaw. Reconstructed recipe awaiting family cook-test."
 servings: 6
@@ -42,3 +43,13 @@ recipeInstructions:
 Recovered six-serving concept, chicken and rice amounts, beans, corn, slaw and crema. Dry-rice interpretation, marinade and topping quantities are reconstructed; yield is generous and may leave leftovers. Refrigerate promptly within 2 hours; use within 3–4 days and reheat hot components to 165°F.
 
 Times and servings are planning estimates. No verified photograph or RADS evaluation is assigned.
+
+## S.P.E.C.I.A.L. Enhancements
+
+- **Strength:** Add more fully cooked chicken or black beans.
+- **Perception:** Finish with fresh lime and cilantro.
+- **Endurance:** Add shredded cabbage or extra corn.
+- **Charisma:** Arrange rice, chicken and colorful toppings in separate sections.
+- **Intelligence:** Prepare bowl toppings while rice cooks.
+- **Agility:** Use prepared slaw mix and canned black beans.
+- **Luck:** Offer pickled jalapeños or salsa separately.

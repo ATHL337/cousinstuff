@@ -2,6 +2,7 @@
 title: Midnight Ramen Hack
 slug: midnight-ramen-hack
 date: '2026-01-10'
+lastmod: "2026-12-19"
 tags:
 - ramen
 - snack
@@ -72,6 +73,16 @@ summary: "A fast pantry ramen upgrade for late nights or easy comfort food."
 - This is a lifestyle.
 - Everyone has their own version.
 - No shame.
+
+## S.P.E.C.I.A.L. Enhancements
+
+- **Strength:** Add fully cooked leftover meat or a fully cooked egg.
+- **Perception:** Add sliced scallions and a splash of lime.
+- **Endurance:** Add frozen vegetables and cook until tender.
+- **Charisma:** Serve with a few strips of nori.
+- **Intelligence:** Stage toppings before the noodles go into the broth.
+- **Agility:** Use pre-cut frozen vegetables.
+- **Luck:** Offer hot sauce or chili crisp individually.
 
 ## Pairings
 - None.

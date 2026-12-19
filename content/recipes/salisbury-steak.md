@@ -2,6 +2,7 @@
 title: Salisbury Steak
 slug: salisbury-steak
 date: '2026-01-10'
+lastmod: "2026-12-19"
 tags:
 - beef
 - comfort
@@ -84,6 +85,16 @@ summary: "Tender Salisbury steak with savory gravy for an old-fashioned family d
 - Serve with mashed potatoes for full effect.
 - Freeze well for later deployment.
 - Swap beef for turkey if desired.
+
+## S.P.E.C.I.A.L. Enhancements
+
+- **Strength:** Serve an additional patty for larger appetites.
+- **Perception:** Add sautéed mushrooms to the gravy.
+- **Endurance:** Pair with green beans.
+- **Charisma:** Spoon glossy onion gravy over each patty.
+- **Intelligence:** Shape equal patties and check the internal temperature.
+- **Agility:** Use prepared breadcrumbs and sliced mushrooms.
+- **Luck:** Offer a dash of Worcestershire in individual gravy portions.
 
 ## Pairings
 - Mashed potatoes

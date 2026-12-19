@@ -2,7 +2,7 @@
 title: "Vault Sunburst Shrimp Piccata"
 slug: "vault-sunburst-shrimp-piccata"
 date: "2026-12-02"
-lastmod: "2026-12-02"
+lastmod: "2026-12-19"
 description: "Tender pan-seared shrimp in a bright lemon, garlic, butter and caper sauce, served over angel hair pasta. A mild, Italian-inspired seafood dinner scaled for six."
 summary: "A family favorite with a glossy citrus-butter sauce and an optional splash of cream."
 subtitle: "Family Scale | Hydroponic citrus meets pre-war Italian cooking"
@@ -75,6 +75,16 @@ Even after the Great War, a little sunshine goes a long way. Inspired by the ima
 - **Alcohol-free option:** Use low-sodium chicken broth instead of wine. Wine reduction does not guarantee complete alcohol removal.
 - **Salt control:** Capers and bouillon contribute salt; taste before adding more.
 - **Cut-Fit switch:** Serve a smaller pasta portion with steamed broccoli or zucchini, keeping the shrimp portion intact.
+
+## S.P.E.C.I.A.L. Enhancements
+
+- **Strength:** Add extra fully cooked shrimp to a serving.
+- **Perception:** Finish with lemon zest and capers.
+- **Endurance:** Serve with steamed asparagus or broccoli.
+- **Charisma:** Arrange shrimp over pasta with a spoonful of sauce.
+- **Intelligence:** Have lemon juice, capers and broth ready before heating the skillet.
+- **Agility:** Use peeled and deveined shrimp.
+- **Luck:** Offer extra capers on individual plates.
 
 ## Serve With
 

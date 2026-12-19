@@ -2,6 +2,7 @@
 title: "Homestead Cheddar Bay Biscuit Chicken Pot Pie"
 slug: "homestead-cheddar-bay-biscuit-chicken-pot-pie"
 date: "2026-11-13"
+lastmod: "2026-12-19"
 description: "Family-size chicken pot pie with a creamy vegetable and rotisserie-chicken filling, fluffy sharp-cheddar drop biscuits, and garlic-Parmesan butter."
 summary: "A cozy, mild chicken pot pie baked in one deep casserole with golden cheddar-garlic biscuits instead of a pastry crust."
 subtitle: "Homestead Supper | Golden Biscuit Comfort Rations"
@@ -287,6 +288,16 @@ Prepare the mix according to the **box's dough instructions**, then drop approxi
 | Filling rises near pan rim | Stop adding filling and use a second dish. Keep a rimmed sheet pan underneath. |
 | Biscuits dense / hard | Start with cold butter; stop mixing once dough holds together. |
 | Too salty | Choose reduced-sodium broth and season only after adding rotisserie chicken. |
+
+## S.P.E.C.I.A.L. Enhancements
+
+- **Strength:** Add a little extra cooked chicken only if the dish has capacity.
+- **Perception:** Finish the filling with fresh thyme.
+- **Endurance:** Add peas or corn while maintaining pan headspace.
+- **Charisma:** Brush the golden biscuits with garlic-Parmesan butter.
+- **Intelligence:** Stage the cold biscuit ingredients while the filling cooks.
+- **Agility:** Use the documented boxed biscuit shortcut.
+- **Luck:** Offer hot sauce on individual servings.
 
 ## Storage + Reheating
 

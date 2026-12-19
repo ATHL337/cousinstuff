@@ -2,6 +2,7 @@
 title: Radstag Stew
 slug: radstag-stew
 date: '2026-01-10'
+lastmod: "2026-12-19"
 tags:
 - stew
 - beef
@@ -90,6 +91,16 @@ summary: "A warm, substantial stew inspired by Appalachia's radstag provisions."
 - Improves overnight.
 - Add peas at the end if desired.
 - Freezes well.
+
+## S.P.E.C.I.A.L. Enhancements
+
+- **Strength:** Add extra tender beef to a serving.
+- **Perception:** Add fresh thyme at the finish.
+- **Endurance:** Include extra carrots or green beans.
+- **Charisma:** Garnish with chopped parsley.
+- **Intelligence:** Cut beef and potatoes evenly, then cook until tender.
+- **Agility:** Use pre-cut stew meat and baby potatoes.
+- **Luck:** Serve with crusty bread or a little mustard.
 
 ## Pairings
 - Crusty bread

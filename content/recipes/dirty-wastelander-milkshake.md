@@ -2,6 +2,7 @@
 title: Dirty Wastelander Milkshake
 slug: dirty-wastelander-milkshake
 date: '2026-01-10'
+lastmod: "2026-12-19"
 tags:
 - drink
 - dessert
@@ -72,6 +73,16 @@ summary: "An indulgent, Fallout-inspired milkshake for a fun family treat."
 - Dangerous levels of fun.
 - Skip alcohol for kid-safe version.
 - Add peanut butter for depth.
+
+## S.P.E.C.I.A.L. Enhancements
+
+- **Strength:** Use a thicker scoop of ice cream for a spoonable shake.
+- **Perception:** Try a little cocoa powder for deeper chocolate flavor.
+- **Endurance:** Offer a separate alcohol-free shake made with milk and root beer flavoring.
+- **Charisma:** Top adult servings with whipped cream and a cherry.
+- **Intelligence:** Chill the glasses before blending and clearly distinguish adult and nonalcoholic servings.
+- **Agility:** Use a squeeze bottle for chocolate syrup.
+- **Luck:** Offer sprinkles as an optional garnish.
 
 ## Pairings
 - VT-26 Cookies

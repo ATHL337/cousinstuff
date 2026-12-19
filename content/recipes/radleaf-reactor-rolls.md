@@ -2,6 +2,7 @@
 title: "Radleaf Reactor Rolls (Vault-Safe Edition)"
 slug: "radleaf-reactor-rolls"
 date: "2026-01-19"
+lastmod: "2026-12-19"
 description: "Savory hoisin-glazed cabbage rolls stuffed with ginger-garlic pork, rice, and shiitakes. Pressure-cooker friendly, family-safe base with optional adult heat. High-protein, reheatable, and wasteland-approved."
 tags:
   - Fallout
@@ -127,3 +128,13 @@ If using a single cooker:
 - Pickled veggies  
 - Broccoli or green beans  
 - Vault slaw
+
+## S.P.E.C.I.A.L. Enhancements
+
+- **Strength:** Serve an extra filled cabbage roll for larger appetites.
+- **Perception:** Finish with fresh ginger or rice vinegar to taste.
+- **Endurance:** Add a side of steamed vegetables.
+- **Charisma:** Garnish the plated rolls with scallions.
+- **Intelligence:** Prepare the cabbage leaves and filling before assembly.
+- **Agility:** Use pre-shredded carrots.
+- **Luck:** Offer chili crisp separately.

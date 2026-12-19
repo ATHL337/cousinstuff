@@ -2,6 +2,7 @@
 title: Marsala Chicken Pasta
 slug: marsala-chicken-pasta
 date: '2026-01-10'
+lastmod: "2026-12-19"
 tags:
 - chicken
 - pasta
@@ -92,6 +93,16 @@ summary: "Chicken and pasta with a savory Marsala-inspired sauce."
 - Add a splash of pasta water for silkier sauce.
 - Swap cream for half-and-half for lighter texture.
 - Reheats well with added broth.
+
+## S.P.E.C.I.A.L. Enhancements
+
+- **Strength:** Add more fully cooked sliced chicken to a portion.
+- **Perception:** Finish the sauce with parsley and black pepper.
+- **Endurance:** Fold in sautéed mushrooms or spinach.
+- **Charisma:** Arrange sliced chicken over the pasta.
+- **Intelligence:** Reserve a little pasta water to adjust sauce consistency.
+- **Agility:** Use pre-sliced mushrooms.
+- **Luck:** Offer extra Parmesan at the table.
 
 ## Pairings
 - Garlic bread

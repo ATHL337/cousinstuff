@@ -2,6 +2,7 @@
 title: Iguana-on-a-Stick (Air Fryer Pork Skewers)
 slug: iguana-on-a-stick
 date: '2026-01-14'
+lastmod: "2026-12-19"
 description: Vault-friendly pork skewer ‘iguana’ cooked hot and fast in the air fryer.
   High-protein, family-approved, and easy to scale.
 tags:
@@ -108,6 +109,16 @@ This approved version uses clean pork chunks, a tangy-sweet marinade, and a high
 - Shoulder = more forgiving, juicier.
 - Loin = leaner, faster, easier to hit macros.
 - If using wooden skewers, soak 20 minutes first.
+
+## S.P.E.C.I.A.L. Enhancements
+
+- **Strength:** Make extra pork skewers for hungry diners.
+- **Perception:** Finish grilled or air-fried skewers with lemon.
+- **Endurance:** Alternate vegetables on separate skewers for suitable cooking times.
+- **Charisma:** Serve on a platter with visible charred edges.
+- **Intelligence:** Cut pork pieces evenly and check doneness with a thermometer.
+- **Agility:** Use metal skewers that fit the appliance.
+- **Luck:** Offer a separate dipping sauce that has not touched raw pork.
 
 ## Pairings
 - Fruit salad

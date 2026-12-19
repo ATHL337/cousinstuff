@@ -2,6 +2,7 @@
 title: "Mutfruit BBQ Meatball Subs: Sweet Reactor Edition"
 slug: "mutfruit-bbq-meatball-subs"
 date: "2026-12-03"
+lastmod: "2026-12-19"
 description: "Savory meatballs in a sweet apple-barbecue glaze on toasted rolls."
 summary: "Savory meatballs in a sweet apple-barbecue glaze on toasted rolls. Reconstructed recipe awaiting family cook-test."
 servings: 6
@@ -38,3 +39,13 @@ recipeInstructions:
 Historical title recovered; all ingredients and quantities are a new reconstruction. Apple represents mutfruit in this interpretation, not official lore. Refrigerate within 2 hours, use within 3–4 days and reheat to 165°F.
 
 Times and servings are planning estimates. No verified photograph or RADS evaluation is assigned.
+
+## S.P.E.C.I.A.L. Enhancements
+
+- **Strength:** Serve extra fully cooked meatballs in each roll.
+- **Perception:** Balance the apple barbecue sauce with a little vinegar.
+- **Endurance:** Serve with cabbage slaw.
+- **Charisma:** Toast the rolls and melt provolone over the meatballs.
+- **Intelligence:** Shape equal-size meatballs for even cooking.
+- **Agility:** Use bottled barbecue sauce and pre-sliced provolone.
+- **Luck:** Offer pickle slices in each sandwich.

@@ -2,6 +2,7 @@
 category: "Main Dishes"
 cookTime: PT35M
 date: 2026-08-19
+lastmod: "2026-12-19"
 description: A Fallout-inspired Galician family supper of overnight-marinated garlic pork loin, crispy fries, blistered peppers, and crusty bread.
 draft: false
 image: /img/recipes/raxo-firecracker-peppers.jpg
@@ -355,6 +356,16 @@ Pick based on the table and the day:
 This remains the most important stovetop rule.
 
 Three pounds of wet, marinated pork dumped into one skillet will steam. Let excess marinade drain and cook the pork in batches so the skillet stays hot enough to brown the meat.
+
+## S.P.E.C.I.A.L. Enhancements
+
+- **Strength:** Serve generous portions of tender pork.
+- **Perception:** Finish with lemon zest and sherry vinegar to taste.
+- **Endurance:** Serve alongside roasted peppers or greens.
+- **Charisma:** Scatter fresh rosemary or parsley over the platter.
+- **Intelligence:** Cut pork evenly and keep the optional hot spices separate.
+- **Agility:** Use pre-minced garlic for the marinade.
+- **Luck:** Offer the hot paprika or pepper flakes separately.
 
 ## Storage + Reheating
 

@@ -2,7 +2,7 @@
 title: "Marry Me Chicken"
 slug: "marry-me-chicken-pre-war-love-story"
 date: "2026-11-29"
-lastmod: "2026-11-29"
+lastmod: "2026-12-19"
 description: "Golden chicken cutlets in a creamy sun-dried tomato, fresh basil and Parmesan sauce, served with fettuccine for a family celebration."
 summary: "A family courtship recipe reimagined as reliable skillet chicken with its original sun-dried tomato and basil flavors."
 tags:
@@ -105,6 +105,16 @@ The original family inspiration was a chicken breast stuffed with sun-dried toma
 ### Coordinated Dinner Timeline
 
 Allow approximately 50 minutes for the full menu, including batch searing. Start heating the oven to 425°F and pasta water while preparing ingredients. Begin searing chicken about 35 minutes before dinner. Put broccoli in the oven about 25 minutes before serving. Add garlic and cheese to the broccoli after its first 15 minutes, while building the sauce and cooking the pasta. Warm the chicken in the finished sauce, toast garlic bread separately following its package instructions, and finish the broccoli with lemon before serving.
+
+## S.P.E.C.I.A.L. Enhancements
+
+- **Strength:** Serve an additional chicken cutlet for larger appetites.
+- **Perception:** Add a little lemon juice to balance the cream sauce.
+- **Endurance:** Serve with roasted broccoli or wilted spinach.
+- **Charisma:** Finish with fresh basil and grated Parmesan.
+- **Intelligence:** Slice cutlets evenly so they cook at a similar rate.
+- **Agility:** Use refrigerated pre-grated Parmesan.
+- **Luck:** Offer chili flakes at the table.
 
 ## Storage + Reheating
 

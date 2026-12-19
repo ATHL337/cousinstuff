@@ -2,6 +2,7 @@
 title: Green Bean Casserole
 slug: green-bean-casserole
 date: '2026-01-10'
+lastmod: "2026-12-19"
 tags:
 - side
 - holiday
@@ -70,6 +71,16 @@ summary: "Classic green bean casserole for holiday spreads and family dinners."
 - Everyone expects this.
 - No one admits they love it.
 - Everyone eats it.
+
+## S.P.E.C.I.A.L. Enhancements
+
+- **Strength:** Serve alongside roasted chicken or turkey.
+- **Perception:** Add a pinch of garlic powder to the mushroom sauce.
+- **Endurance:** Add sautéed sliced mushrooms.
+- **Charisma:** Scatter freshly crisped fried onions over the top.
+- **Intelligence:** Reserve some onions until the end so they stay crisp.
+- **Agility:** Use trimmed frozen green beans prepared and drained as directed.
+- **Luck:** Offer hot sauce separately.
 
 ## Pairings
 - VT-05 Herb Butter Turkey Breast

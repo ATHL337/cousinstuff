@@ -2,6 +2,7 @@
 title: "Nuka-Cherry Dump Cake Vault-Tec Pantry Cobbler"
 slug: "nuka-cherry-dump-cake-vault-tec-pantry-cobbler"
 date: "2026-05-28"
+lastmod: "2026-12-19"
 description: "A Fallout-inspired cherry dump cake built from cherry pie filling, yellow cake mix, melted butter, and optional wasteland crunch."
 summary: "Nuka-Cherry sweetness, Vault-Tec pantry cake mix, and melted brahmin butter become a bubbling cherry cobbler-style dessert for vault dwellers, wastelanders, and hungry families."
 tags:
@@ -198,6 +199,16 @@ Pick based on the day:
 Do not mix the dry cake mix into the cherry layer.
 
 The whole trick is letting the fruit bubble underneath while the dry mix and butter bake into a crisp topping.
+
+## S.P.E.C.I.A.L. Enhancements
+
+- **Strength:** Choose a portion with extra fruit filling.
+- **Perception:** Add a drop of almond extract if desired and suitable for diners.
+- **Endurance:** Serve with fresh cherries when in season.
+- **Charisma:** Top with a small scoop of ice cream or whipped cream.
+- **Intelligence:** Distribute dry cake mix and butter evenly without stirring.
+- **Agility:** Use canned cherry filling and boxed cake mix.
+- **Luck:** Offer toasted pecans separately if appropriate for diners.
 
 ## Storage + Reheating
 

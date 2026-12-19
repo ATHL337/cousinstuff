@@ -106,6 +106,16 @@ Allow extra time if the water boils slowly, the oven runs cool or the casserole 
 - **Allergens:** Contains wheat and milk unless verified substitutes are used. For a gluten-free version, use gluten-free pasta and check the sauce, meat and seasonings; follow the pasta package's timing.
 - **Potluck option:** Double the ingredients for two separate casseroles rather than using one overfilled pan.
 
+## S.P.E.C.I.A.L. Enhancements
+
+- **Strength:** Brown mild Italian sausage for the meat version.
+- **Perception:** Add fresh basil to the marinara.
+- **Endurance:** Wilt chopped spinach into the sauce.
+- **Charisma:** Reserve mozzarella for a golden, bubbly top.
+- **Intelligence:** Assemble the casserole ahead using the make-ahead directions.
+- **Agility:** Use pre-shredded mozzarella and grated Parmesan.
+- **Luck:** Offer crushed red pepper flakes at the table.
+
 ## Stash Management
 
 - **Make ahead:** Assemble with cooked pasta and sauce, cover and refrigerate promptly for up to one day before baking. Add approximately 10–20 minutes to the covered bake if starting cold; check the center for 165°F. Follow the baking dish manufacturer's guidance about moving a chilled dish into a hot oven.

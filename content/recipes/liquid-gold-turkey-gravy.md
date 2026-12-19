@@ -2,7 +2,7 @@
 title: "Liquid Gold Turkey Gravy"
 slug: "liquid-gold-turkey-gravy"
 date: "2026-12-03"
-lastmod: "2026-12-03"
+lastmod: "2026-12-19"
 description: "Homemade roux-thickened gravy using turkey drippings and stock."
 summary: "Homemade roux-thickened gravy using turkey drippings and stock."
 servings: 12
@@ -30,3 +30,13 @@ recipeInstructions:
 ## Recovery notes
 
 Recovered from the November 26 Thanksgiving gravy instructions. The family reported that the homemade gravy was great and helped the dry breast meat. Yield and timing are editorial estimates; 12 servings assumes 1/4 cup each. Refrigerate within 2 hours and use within 3–4 days; reheat to 165°F.
+
+## S.P.E.C.I.A.L. Enhancements
+
+- **Strength:** Serve over sliced roast turkey.
+- **Perception:** Add fresh cracked pepper at the end.
+- **Endurance:** Spoon over roasted vegetables as well as meat.
+- **Charisma:** Strain before serving for a smooth finish.
+- **Intelligence:** Separate the fat from drippings before measuring the roux.
+- **Agility:** Use warm prepared stock to make up any missing liquid.
+- **Luck:** Try a little chopped thyme in a separate serving.

@@ -2,6 +2,7 @@
 title: "Mirelurk Special Texas Wasteland Crab and Beer Chowder"
 slug: "mirelurk-special-texas-wasteland-crab-beer-chowder"
 date: "2026-05-26"
+lastmod: "2026-12-19"
 description: "A Fallout-inspired seafood chowder built from crab, shrimp, Shiner Bock, mushrooms, potatoes, corn, and a little mutfruit sweetness."
 summary: "Mirelurk meat, beer, glowing mushrooms, and mutfruit become a real family dinner with crab, shrimp, Shiner Bock, mushrooms, potatoes, corn, apple, and Old Bay."
 tags:
@@ -230,6 +231,16 @@ Pick based on the day:
 ### Glowing Mushroom Effect
 
 Keep the main dish natural. Use green onion, parsley, chives, and the golden chowder color for the “glowing mushroom” effect instead of forcing artificial color.
+
+## S.P.E.C.I.A.L. Enhancements
+
+- **Strength:** Add extra cooked crab or shrimp to a serving.
+- **Perception:** Finish with lemon juice and fresh chives.
+- **Endurance:** Include extra corn or carrots within pot capacity.
+- **Charisma:** Garnish with crisp bacon and sliced green onion.
+- **Intelligence:** Dice potatoes evenly so they tenderize together.
+- **Agility:** Use picked-over cooked crab and peeled shrimp.
+- **Luck:** Offer Old Bay at the table.
 
 ## Storage + Reheating
 

@@ -2,6 +2,7 @@
 title: "Nuka Peach Dump Cake"
 slug: "nuka-peach-dump-cake"
 date: "2026-12-03"
+lastmod: "2026-12-19"
 description: "Easy peach cobbler-style dessert with cake mix and butter."
 summary: "Easy peach cobbler-style dessert with cake mix and butter. Reconstructed recipe awaiting family cook-test."
 servings: 8
@@ -32,3 +33,13 @@ recipeInstructions:
 Previous peach dump cake concept recovered; quantities and method are reconstructed. Refrigerate within 2 hours and use within 3–4 days.
 
 Times and servings are planning estimates. No verified photograph or RADS evaluation is assigned.
+
+## S.P.E.C.I.A.L. Enhancements
+
+- **Strength:** Serve a fruit-rich scoop with thick yogurt.
+- **Perception:** Add a small pinch of nutmeg.
+- **Endurance:** Pair with fresh berries.
+- **Charisma:** Finish with a small scoop of ice cream.
+- **Intelligence:** Spread the cake mix and butter evenly without stirring.
+- **Agility:** Use canned sliced peaches for easier prep.
+- **Luck:** Offer chopped pecans separately if appropriate for diners.

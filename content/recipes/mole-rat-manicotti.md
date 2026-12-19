@@ -2,6 +2,7 @@
 title: Mole Rat Manicotti
 slug: mole-rat-manicotti
 date: '2026-01-10'
+lastmod: "2026-12-19"
 tags:
 - pasta
 - baked
@@ -82,6 +83,16 @@ summary: "Baked manicotti with a rich, savory filling and generous sauce."
 - Make ahead and refrigerate before baking.
 - Freezes extremely well.
 - Add spinach for nutrition boost.
+
+## S.P.E.C.I.A.L. Enhancements
+
+- **Strength:** Use the optional ground beef or sausage filling.
+- **Perception:** Add fresh basil to the marinara.
+- **Endurance:** Serve with sautéed spinach or a green salad.
+- **Charisma:** Finish with a golden mozzarella layer.
+- **Intelligence:** Use a piping bag or snipped food-safe bag to fill shells neatly.
+- **Agility:** Use jarred marinara.
+- **Luck:** Offer crushed red pepper flakes separately.
 
 ## Pairings
 - Garlic bread

@@ -2,6 +2,7 @@
 title: Campfire Nachos
 slug: campfire-nachos
 date: '2026-01-10'
+lastmod: "2026-12-19"
 tags:
 - snack
 - cheesy
@@ -68,6 +69,16 @@ summary: "Melty, shareable nachos with flexible toppings for a quick family snac
 - Eat immediately.
 - No rules.
 - Add whatever you want.
+
+## S.P.E.C.I.A.L. Enhancements
+
+- **Strength:** Add fully cooked seasoned beef or chicken.
+- **Perception:** Spoon fresh pico de gallo over the finished chips.
+- **Endurance:** Add drained black beans to the toppings.
+- **Charisma:** Finish with contrasting green onions and salsa.
+- **Intelligence:** Keep wet toppings separate until the chips are ready.
+- **Agility:** Use pre-shredded Mexican-blend cheese.
+- **Luck:** Offer pickled jalapeños and hot sauce separately.
 
 ## Pairings
 - VT-12 Nuka-Cola BBQ Sauce

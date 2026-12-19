@@ -2,6 +2,7 @@
 title: "Blue Ridge Caravan Nuka-Cola Pulled Pork"
 slug: "blue-ridge-nuka-cola-pulled-pork"
 date: "2026-12-03"
+lastmod: "2026-12-19"
 description: "Pressure-cooked pork shoulder with cola and smoky barbecue sauce."
 summary: "Pressure-cooked pork shoulder with cola and smoky barbecue sauce. Reconstructed recipe awaiting family cook-test."
 servings: 8
@@ -40,3 +41,13 @@ recipeInstructions:
 Recovered pressure timing, chunk size and finishing sauce ratio from November 1 discussion. Braising liquid and seasoning quantities are reconstructed. Yield and elapsed time are estimates; pressurization and extra batches may add time. Refrigerate within 2 hours, use within 3–4 days, reheat to 165°F.
 
 Times and servings are planning estimates. No verified photograph or RADS evaluation is assigned.
+
+## S.P.E.C.I.A.L. Enhancements
+
+- **Strength:** Serve a generous portion of shredded pork in each sandwich.
+- **Perception:** Balance the cola sauce with cider vinegar to taste.
+- **Endurance:** Add a crunchy cabbage slaw alongside.
+- **Charisma:** Pile pork onto toasted buns with visible strands.
+- **Intelligence:** Reserve some cooking liquid to moisten leftovers.
+- **Agility:** Use store-bought barbecue sauce for the finish.
+- **Luck:** Try a few pickled red onions on each sandwich.

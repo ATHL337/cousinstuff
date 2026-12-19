@@ -2,6 +2,7 @@
 title: Old-Fashioned Meatloaf
 slug: old-fashioned-meatloaf
 date: '2026-01-10'
+lastmod: "2026-12-19"
 tags:
 - beef
 - comfort
@@ -82,6 +83,16 @@ summary: "Classic, comforting meatloaf for a dependable family dinner."
 - Leftovers make excellent sandwiches.
 - Add grated carrot or zucchini for moisture.
 - Freezes well.
+
+## S.P.E.C.I.A.L. Enhancements
+
+- **Strength:** Serve a thicker slice with the family sides.
+- **Perception:** Add a little smoked paprika to the glaze.
+- **Endurance:** Pair with roasted vegetables.
+- **Charisma:** Brush the top evenly with the ketchup glaze.
+- **Intelligence:** Shape an even loaf and rest before slicing.
+- **Agility:** Use pre-minced onion or prepared breadcrumbs.
+- **Luck:** Offer a tangy mustard alongside.
 
 ## Pairings
 - Mashed potatoes

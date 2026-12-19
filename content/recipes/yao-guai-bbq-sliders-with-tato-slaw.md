@@ -2,6 +2,7 @@
 title: "Yao Guai BBQ Sliders with Tato Slaw"
 slug: "yao-guai-bbq-sliders-with-tato-slaw"
 date: "2026-05-27"
+lastmod: "2026-12-19"
 description: "A Fallout-inspired Texas-style slider dinner made with smoky shredded beef, barbecue sauce, soft buns, and crunchy tomato-carrot Tato Slaw."
 summary: "Yao guai meat, carrot, and tato become a real May-in-Texas dinner with pressure-cooked BBQ beef sliders, crunchy cabbage slaw, Roma tomatoes, carrot, and tangy wasteland sauce."
 tags:
@@ -293,6 +294,16 @@ Keep the slaw simple and crunchy.
 Seed the Roma tomatoes before adding them to the slaw.
 
 If making the slaw more than 1 hour ahead, prep the tomatoes but add them shortly before serving.
+
+## S.P.E.C.I.A.L. Enhancements
+
+- **Strength:** Pile more fully cooked shredded beef onto a slider.
+- **Perception:** Brighten the slaw with cider vinegar to taste.
+- **Endurance:** Add shredded carrots to the slaw.
+- **Charisma:** Serve toasted buns with a visible layer of colorful slaw.
+- **Intelligence:** Reserve a little cooking liquid to keep shredded beef moist.
+- **Agility:** Use prepared barbecue sauce and bagged slaw mix.
+- **Luck:** Offer pickles or jalapeños separately.
 
 ## Storage + Reheating
 

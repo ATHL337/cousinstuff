@@ -2,6 +2,7 @@
 title: "Commonwealth Garlic-Parmesan Rad-Chicken Tray Bake"
 slug: "commonwealth-garlic-parmesan-rad-chicken-tray-bake"
 date: "2026-05-28"
+lastmod: "2026-12-19"
 description: "A Fallout-inspired settlement tray bake sized for a family of 6, with boneless, skinless chicken thighs, roasted baby potatoes, broccoli, onion, smoky seasoning, and scavenged pre-war Parmesan garlic sauce."
 summary: "A family-sized Commonwealth tray bake built from boneless, skinless chicken thighs, roasted potatoes, broccoli, onion, Parmesan garlic sauce, and a smoky seasoning blend."
 tags:
@@ -281,6 +282,16 @@ Pick based on the day:
 - **Need easier cleanup:** use parchment paper or foil, then spray lightly before adding food.
 - **Need crispier potatoes:** give the potatoes a 10-minute head start before adding the chicken and broccoli.
 - **Need more Fallout flavor:** call the potatoes “tato wedges” at the table, but keep the recipe ingredient listed as baby potatoes so nobody gets confused.
+
+## S.P.E.C.I.A.L. Enhancements
+
+- **Strength:** Serve a second thigh for larger appetites.
+- **Perception:** Finish with fresh lemon zest.
+- **Endurance:** Add a separate tray of green beans if space allows.
+- **Charisma:** Scatter Parmesan and parsley over the finished tray.
+- **Intelligence:** Cut potatoes into similar-sized pieces before roasting.
+- **Agility:** Use pre-cut broccoli florets.
+- **Luck:** Offer extra Parmesan-garlic sauce separately, using sauce that has not contacted raw chicken.
 
 ## Storage + Reheating
 

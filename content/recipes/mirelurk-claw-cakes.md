@@ -2,6 +2,7 @@
 title: Mirelurk Claw Cakes
 slug: mirelurk-claw-cakes
 date: '2026-01-10'
+lastmod: "2026-12-19"
 tags:
 - seafood
 - crispy
@@ -86,6 +87,16 @@ summary: "Savory Wasteland-inspired seafood cakes for a memorable family main di
 - Do not overmix; texture matters.
 - Chill prevents collapse.
 - Excellent with lemon aioli or remoulade.
+
+## S.P.E.C.I.A.L. Enhancements
+
+- **Strength:** Use chunky lump crab if available.
+- **Perception:** Add lemon zest to the binder.
+- **Endurance:** Pair with a crisp green salad.
+- **Charisma:** Serve browned cakes with lemon wedges.
+- **Intelligence:** Chill shaped cakes before pan-frying.
+- **Agility:** Use prepared remoulade.
+- **Luck:** Offer hot sauce separately.
 
 ## Pairings
 - VT-04 Cowboy Caviar

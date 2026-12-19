@@ -2,6 +2,7 @@
 title: "Mirelurk Queen Steak: Crab-Stuffed Salmon"
 slug: "mirelurk-queen-steak"
 date: "2026-12-03"
+lastmod: "2026-12-19"
 description: "Salmon portions filled with a lemon-garlic crab mixture."
 summary: "Salmon portions filled with a lemon-garlic crab mixture. Reconstructed recipe awaiting family cook-test."
 servings: 6
@@ -38,3 +39,13 @@ recipeInstructions:
 Recovered crab-stuffed salmon concept; all quantities and method are reconstructed. Contains fish, shellfish, dairy and wheat. Refrigerate within 2 hours, use within 3–4 days and reheat to 165°F.
 
 Times and servings are planning estimates. No verified photograph or RADS evaluation is assigned.
+
+## S.P.E.C.I.A.L. Enhancements
+
+- **Strength:** Choose thick salmon fillets that hold the crab topping.
+- **Perception:** Add fresh lemon zest to the topping.
+- **Endurance:** Serve with asparagus or broccoli.
+- **Charisma:** Finish with parsley and a lemon wedge.
+- **Intelligence:** Check the topping and salmon for doneness rather than relying on thickness alone.
+- **Agility:** Use picked-over cooked lump crab.
+- **Luck:** Offer a spoonful of lemon-dill sauce on the side.

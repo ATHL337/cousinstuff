@@ -2,7 +2,7 @@
 title: "Vault-Tec Sunday Pot Roast (Cohesive Family Cut)"
 slug: "vault-tec-sunday-pot-roast-cohesive-family-cut"
 date: "2026-05-31"
-lastmod: "2026-12-06"
+lastmod: "2026-12-19"
 description: "A Fallout-inspired family pot roast with sliced shoulder beef, fork-tender chuck, baby gold potatoes, carrots and smooth homemade gravy, adapted for an electric roaster."
 summary: "Pre-war Sunday dinner preserved as a Vault legacy ration: two braised beef roasts, root vegetables, homemade gravy and deliberately planned leftovers."
 tags:
@@ -108,6 +108,16 @@ Two smaller roasts are easier to sear and arrange side by side. The December coo
 - **Appetizer strategy:** make-ahead air-fried potato skins can bridge the wait on a long braise.
 
 ![Both roasts surrounded by baby gold potatoes and carrots in the Rival electric roaster](/img/recipes/vault-tec-sunday-pot-roast-cohesive-family-cut-roaster.jpg)
+
+## S.P.E.C.I.A.L. Enhancements
+
+- **Strength:** Serve extra tender roast with gravy for larger portions.
+- **Perception:** Finish the gravy with cracked black pepper.
+- **Endurance:** Add a side of green beans if desired.
+- **Charisma:** Arrange sliced shoulder roast and vegetables on a serving platter.
+- **Intelligence:** Check carrot tenderness as well as roast tenderness before serving.
+- **Agility:** Use baby gold potatoes and pre-peeled carrots.
+- **Luck:** Reserve cooked roast for another meal, such as a curry bowl.
 
 ## Storage + Reheating
 

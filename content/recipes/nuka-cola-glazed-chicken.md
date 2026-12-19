@@ -2,6 +2,7 @@
 title: Nuka-Cola Glazed Chicken
 slug: nuka-cola-glazed-chicken
 date: '2026-01-10'
+lastmod: "2026-12-19"
 tags:
 - chicken
 - sweet
@@ -72,6 +73,16 @@ summary: "Glazed chicken with sweet-savory flavors inspired by Nuka-Cola."
 - Excellent over rice.
 - Add chili flakes for heat.
 - Works great in a slow cooker too.
+
+## S.P.E.C.I.A.L. Enhancements
+
+- **Strength:** Use a thicker piece of chicken for a hearty portion, adjusting cook time to doneness.
+- **Perception:** Add fresh ginger to the glaze.
+- **Endurance:** Serve with broccoli or a cabbage slaw.
+- **Charisma:** Brush with reserved uncontaminated glaze before the final browning.
+- **Intelligence:** Separate sauce used for raw chicken from sauce for serving.
+- **Agility:** Use prepared Nuka-Cola BBQ Sauce.
+- **Luck:** Offer sesame seeds or chili flakes separately.
 
 ## Pairings
 - Steamed rice

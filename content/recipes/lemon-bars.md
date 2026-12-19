@@ -2,6 +2,7 @@
 title: Lemon Bars
 slug: lemon-bars
 date: '2026-01-10'
+lastmod: "2026-12-19"
 tags:
 - dessert
 - citrus
@@ -80,6 +81,16 @@ summary: "Bright lemon bars with a sweet-tart filling and tender crust."
 - Chill for cleaner slices.
 - Great for potlucks.
 - Can be frozen.
+
+## S.P.E.C.I.A.L. Enhancements
+
+- **Strength:** Serve a square with thick Greek yogurt for a creamy contrast.
+- **Perception:** Add fresh lemon zest to the filling.
+- **Endurance:** Pair bars with fresh berries.
+- **Charisma:** Sift powdered sugar over cooled squares.
+- **Intelligence:** Let the bars cool and set before cutting.
+- **Agility:** Line the pan with parchment for easier removal.
+- **Luck:** Try a few raspberries on each plate.
 
 ## Pairings
 - Iced tea

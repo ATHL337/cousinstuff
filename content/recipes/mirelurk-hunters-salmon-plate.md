@@ -2,7 +2,7 @@
 title: "Mirelurk Hunter’s Salmon Plate (Vault-Safe Edition)"
 slug: "mirelurk-hunters-salmon-plate"
 date: "2026-01-18"
-lastmod: "2026-12-04"
+lastmod: "2026-12-19"
 description: "Air-fryer salmon with roasted russet potatoes and broccoli, finished with a mild Vault herb glaze. Cut-friendly, high-protein, family approved."
 tags:
   - Fallout
@@ -78,6 +78,16 @@ Approximate values (will vary by salmon type and potato size):
 1) Potatoes first (hold warm)  
 2) Broccoli second (hold warm)  
 3) Salmon last (serve immediately)
+
+## S.P.E.C.I.A.L. Enhancements
+
+- **Strength:** Serve an additional portion of salmon if needed.
+- **Perception:** Finish with fresh lemon zest.
+- **Endurance:** Add more broccoli or a green salad.
+- **Charisma:** Plate salmon with crisp potatoes and lemon wedges.
+- **Intelligence:** Cook the sides first and the salmon last when using one air fryer.
+- **Agility:** Use pre-cut broccoli florets.
+- **Luck:** Offer the optional chili oil individually.
 
 ## Serve With
 - Lemon wedges
