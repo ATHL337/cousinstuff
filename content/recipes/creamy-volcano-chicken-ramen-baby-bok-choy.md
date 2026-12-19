@@ -2,6 +2,7 @@
 title: "Creamy Volcano Chicken Ramen with Baby Bok Choy"
 slug: "creamy-volcano-chicken-ramen-baby-bok-choy"
 date: "2026-10-18"
+lastmod: "2026-12-19"
 description: "Family-tested extra-brothy Paldo Volcano chicken noodles with baby bok choy, shiitake mushrooms, carrots, silky individual mayo-yolk broth bases, jammy eggs, and crispy chicken dumplings."
 summary: "Turn spicy stir-fry noodles into four generous creamy chicken-mushroom ramen bowls, with separate pan-crisped dumplings."
 subtitle: "Volcano Noodle Bar • Creamy Broth Loadout"
@@ -208,3 +209,13 @@ Serve the **crispy chicken dumplings separately** with the optional soy-vinegar-
 **Spice control:** Paldo Volcano is intentionally hot. Start with less of the liquid sauce in a heat-sensitive diner's bowl, then add the rest to taste. If using less sauce, the resulting bowl will be milder and less intensely seasoned.
 
 **Storage:** Refrigerate leftovers within 2 hours. Keep noodles and broth separate when possible to prevent sogginess. For best texture, prepare the creamy bases fresh at serving time.
+
+## S.P.E.C.I.A.L. Enhancements
+
+- **Strength:** Add fully cooked shredded chicken to individual bowls.
+- **Perception:** Finish with a squeeze of lime.
+- **Endurance:** Add extra bok choy leaves at the end.
+- **Charisma:** Arrange mushroom slices, scallions and cooked egg on top.
+- **Intelligence:** Prepare individual creamy bowl ingredients before the noodles finish.
+- **Agility:** Use prepared carrot matchsticks and frozen dumplings cooked as directed.
+- **Luck:** Offer extra chili sauce separately.

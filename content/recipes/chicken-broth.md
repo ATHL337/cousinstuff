@@ -2,6 +2,7 @@
 title: Chicken Broth
 slug: chicken-broth
 date: '2026-01-14'
+lastmod: "2026-12-19"
 description: Clear, restorative chicken broth for soups, rice, and ‘medical wing’
   comfort. Archived from the Vault rotation.
 tags:
@@ -73,6 +74,16 @@ summary: "Homemade chicken broth for soups, noodles, sauces, and cozy meals."
 ## Overseer’s Notes
 - Freeze in 2-cup portions for fast deployments.
 - Great base for VT soups.
+
+## S.P.E.C.I.A.L. Enhancements
+
+- **Strength:** Use meaty chicken thighs alongside the bones for a richer stock.
+- **Perception:** Add a bay leaf and a few peppercorns.
+- **Endurance:** Include carrot and celery trimmings for flavor.
+- **Charisma:** Strain for a clear broth.
+- **Intelligence:** Cool promptly in shallow containers and freeze measured portions.
+- **Agility:** Use pre-cut mirepoix.
+- **Luck:** Try a sprig of thyme in a small batch.
 
 ## Timeline (≈ 2 hr 10 min total)
 - Prep: 10 min  

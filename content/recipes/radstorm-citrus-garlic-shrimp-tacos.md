@@ -2,6 +2,7 @@
 title: "Radstorm Citrus-Garlic Shrimp Tacos (Vault Dock Edition)"
 slug: "radstorm-citrus-garlic-shrimp-tacos"
 date: "2026-01-20"
+lastmod: "2026-12-19"
 description: "Fast, high-protein shrimp tacos with a bright citrus-garlic marinade and crunchy cabbage slaw. Built for cut days: kid-safe base, adult heat added after. Also converts cleanly into next-day lunch bowls."
 tags:
   - Fallout
@@ -81,6 +82,16 @@ Pick 1–2 depending on how your day is tracking:
 - Preheat air fryer to **400°F (204°C)**.
 - Arrange shrimp in a single layer (work in batches).
 - Air fry **5–7 minutes**, shaking once, until opaque and lightly browned.
+
+## S.P.E.C.I.A.L. Enhancements
+
+- **Strength:** Add a few extra fully cooked shrimp to a taco.
+- **Perception:** Finish with fresh lime zest.
+- **Endurance:** Add shredded cabbage for crunch.
+- **Charisma:** Arrange shrimp and colorful salsa on warm tortillas.
+- **Intelligence:** Stage toppings before cooking the shrimp.
+- **Agility:** Use peeled and deveined shrimp and bagged cabbage.
+- **Luck:** Offer hot salsa separately.
 
 ## Storage + Reheating
 - **Fridge:** store cooked shrimp in a sealed container **up to 3 days**.

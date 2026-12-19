@@ -29,6 +29,20 @@ CousinStuff is a practical family cookbook with a Fallout-inspired visual identi
 7. Provenance: identify inspirations, distinguishing real game lore from original fictional storytelling.
 8. Media: use only authentic food photography of the actual prepared recipe, or the standard CousinStuff branded fallback. No synthetic or illustrative dish images. No identifiable family/child images without explicit authorization.
 
+## S.P.E.C.I.A.L. Enhancements (December 2026)
+
+Every active recipe must include exactly one `## S.P.E.C.I.A.L. Enhancements` section after the core cooking instructions, with seven optional, dish-specific suggestions in this order:
+
+- **Strength:** substance, hearty additions, texture or richness.
+- **Perception:** flavor, aroma, seasoning or sensory detail.
+- **Endurance:** complementary ingredients, produce, sides or serving flexibility.
+- **Charisma:** presentation, garnish or table appeal.
+- **Intelligence:** technique, planning, equipment or troubleshooting.
+- **Agility:** shortcuts, convenient preparation or reduced cleanup.
+- **Luck:** an optional finishing touch, topping, dip or variation.
+
+These are optional ideas, not required ingredients, validated nutrition claims, family approvals or game-mechanic claims. Keep the base recipe intact and appropriate to the dish, including desserts, beverages, sauces and sides. Keep heat and other optional toppings separate as appropriate. Do not add artificial suggestions merely to repeat the base instructions, or imply a variation was cooked when it was not. Retired archival recipes are exempt until reactivated; new active recipes must pass `scripts/validate_special.py` before publication.
+
 ## Presentation
 - Cookbook directory: searchable cards with real image or verified placeholder, clear category, prep/total time, servings and story summary.
 - Recipe page: title, concise description, image, Cook/Print actions, one ingredient list, one instruction sequence, optional story/notes.

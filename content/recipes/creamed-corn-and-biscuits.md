@@ -2,6 +2,7 @@
 title: Creamed Corn & Biscuits
 slug: creamed-corn-and-biscuits
 date: '2026-01-10'
+lastmod: "2026-12-19"
 tags:
 - comfort
 - legacy
@@ -72,6 +73,16 @@ summary: "Creamy corn and warm biscuits for a cozy, comforting side dish."
 - This is a “grandparents’ kitchen” recipe.
 - Add bacon bits if you want richness.
 - Works as a full meal with a side salad.
+
+## S.P.E.C.I.A.L. Enhancements
+
+- **Strength:** Serve with cooked shredded chicken or a hearty main.
+- **Perception:** Add a pinch of smoked paprika to the corn.
+- **Endurance:** Fold in finely diced cooked bell pepper.
+- **Charisma:** Finish with chives and a buttered biscuit.
+- **Intelligence:** Warm biscuits just before serving so they stay crisp.
+- **Agility:** Use refrigerated or frozen biscuits following their package.
+- **Luck:** Offer cracked black pepper separately.
 
 ## Pairings
 - Fried chicken

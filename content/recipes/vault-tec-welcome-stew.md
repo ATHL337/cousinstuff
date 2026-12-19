@@ -2,6 +2,7 @@
 title: Vault-Tec Welcome Stew (Cozy Survival Edition)
 slug: vault-tec-welcome-stew
 date: '2026-01-14'
+lastmod: "2026-12-19"
 description: 'A cozy, herby chicken stew built for vault-life practicality: high-protein,
   moderate-carb, low-fat, and family friendly.'
 tags:
@@ -71,3 +72,13 @@ A Fallout-themed, cozy-herby chicken stew designed to be nutritionally dense, co
 
 ### Optional Upgrade (More Moderate-Carb)
 For higher-carb days: stir in **1 cup cooked diced potatoes** (about 150 g), or serve over **100–150 g cooked rice**.
+
+## S.P.E.C.I.A.L. Enhancements
+
+- **Strength:** Add fully cooked chicken to a hearty serving.
+- **Perception:** Finish with fresh rosemary or thyme.
+- **Endurance:** Include extra green beans or cauliflower within pot capacity.
+- **Charisma:** Garnish with parsley.
+- **Intelligence:** Cut vegetables into even pieces and stagger additions by tenderness.
+- **Agility:** Use frozen corn and pre-cut vegetables.
+- **Luck:** Offer crusty bread separately.

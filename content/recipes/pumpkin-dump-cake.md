@@ -2,7 +2,7 @@
 title: "Pumpkin Dump Cake"
 slug: "pumpkin-dump-cake"
 date: "2026-01-10"
-lastmod: "2026-11-09"
+lastmod: "2026-12-19"
 description: "Easy pumpkin dump cake with a cinnamon-nutmeg custard base and a buttery golden cake-mix topping. A low-effort family dessert for fall gatherings and holidays."
 summary: "Pumpkin-pie-style filling under a crisp, buttery yellow cake topping, baked in one 9×13-inch dish."
 subtitle: "Sugar-ration dessert | Minimal labor, maximum comfort"
@@ -79,6 +79,16 @@ When the Vault needs a holiday morale boost, this is the dessert to requisition.
 - **Golden topping with small soft spots:** normal; the topping is a buttery crumble, not a conventional layer cake.
 - **Loose, powdery cake mix on top:** cover those patches with a few additional thin butter shavings if available, then return to the oven briefly.
 - **Top browning too fast:** tent loosely with aluminum foil for the remaining baking time.
+
+## S.P.E.C.I.A.L. Enhancements
+
+- **Strength:** Serve a scoop with thick Greek yogurt for contrast.
+- **Perception:** Add a small pinch of ground ginger to the pumpkin layer.
+- **Endurance:** Pair with sliced apples or pears.
+- **Charisma:** Finish with whipped cream and a dusting of cinnamon.
+- **Intelligence:** Distribute thin butter slices evenly over the dry cake mix.
+- **Agility:** Use canned pure pumpkin and boxed cake mix.
+- **Luck:** Offer toasted pecans separately if suitable for diners.
 
 ## Storage + Reheating
 

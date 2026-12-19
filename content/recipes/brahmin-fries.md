@@ -2,6 +2,7 @@
 title: Brahmin Fries
 slug: brahmin-fries
 date: '2026-01-10'
+lastmod: "2026-12-19"
 tags:
 - side
 - potatoes
@@ -70,6 +71,16 @@ summary: "Crispy loaded fries with indulgent toppings, ready for a Wasteland-sty
 - Air fryer works great.
 - Add jalapeños for heat.
 - Make a full meal with chili.
+
+## S.P.E.C.I.A.L. Enhancements
+
+- **Strength:** Top with fully cooked beef crumbles.
+- **Perception:** Dust the wedges with smoked paprika.
+- **Endurance:** Serve alongside a crisp green salad.
+- **Charisma:** Scatter sliced scallions over the melted cheese.
+- **Intelligence:** Cut wedges evenly for consistent cooking.
+- **Agility:** Use pre-cooked bacon pieces.
+- **Luck:** Serve ranch or hot sauce as an optional dip.
 
 ## Pairings
 - VT-10 Salisbury Steak

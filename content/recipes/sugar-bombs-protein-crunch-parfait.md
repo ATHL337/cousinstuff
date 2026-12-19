@@ -2,6 +2,7 @@
 title: Sugar Bombs Protein Crunch Parfait
 slug: sugar-bombs-protein-crunch-parfait
 date: '2026-01-14'
+lastmod: "2026-12-19"
 description: A Fallout-inspired layered parfait with crunchy cereal, creamy vanilla
   yogurt, and fruit—sweet, nostalgic, and secretly high-protein.
 tags:
@@ -39,3 +40,13 @@ summary: "A playful layered parfait with breakfast-inspired crunch."
 
 ### Vault-Tec Lore
 *"If it crunches, it counts."* — Vault-Tec Culinary Division
+
+## S.P.E.C.I.A.L. Enhancements
+
+- **Strength:** Use thick Greek yogurt as the base.
+- **Perception:** Add vanilla or a pinch of cinnamon.
+- **Endurance:** Layer with additional fresh berries.
+- **Charisma:** Build visible layers in a clear glass.
+- **Intelligence:** Keep crunchy cereal separate until serving.
+- **Agility:** Use washed berries and prepared granola.
+- **Luck:** Offer a drizzle of honey or maple syrup.

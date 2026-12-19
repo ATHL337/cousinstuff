@@ -2,6 +2,7 @@
 title: Nuka-Cola BBQ Sauce
 slug: nuka-cola-bbq-sauce
 date: '2026-01-10'
+lastmod: "2026-12-19"
 tags:
 - sauce
 - bbq
@@ -70,6 +71,16 @@ summary: "Sweet and tangy barbecue sauce with a playful Nuka-Cola twist."
 - Great on chicken, ribs, or burgers.
 - Keeps 2 weeks refrigerated.
 - Add cayenne for heat.
+
+## S.P.E.C.I.A.L. Enhancements
+
+- **Strength:** Brush onto fully cooked pulled pork or chicken.
+- **Perception:** Add cider vinegar to taste for balance.
+- **Endurance:** Serve as a dip for roasted vegetables.
+- **Charisma:** Drizzle a little over a finished sandwich.
+- **Intelligence:** Simmer gently and stir to prevent scorching.
+- **Agility:** Use prepared ketchup for the base.
+- **Luck:** Try a pinch of cayenne in a separate portion.
 
 ## Pairings
 - VT-10 Salisbury Steak

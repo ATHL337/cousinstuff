@@ -2,6 +2,7 @@
 title: "BlamCo Holiday Mac & Cheese"
 slug: "thanksgiving-blamco-mac-and-cheese"
 date: "2026-12-03"
+lastmod: "2026-12-19"
 description: "Creamy baked cheddar macaroni for a family holiday table."
 summary: "Creamy baked cheddar macaroni for a family holiday table. Reconstructed recipe awaiting family cook-test."
 servings: 8
@@ -37,3 +38,13 @@ recipeInstructions:
 The November Thanksgiving mac and cheese was a family favorite, but its exact formula was not recovered. This is a new baked reconstruction inspired by the archived BlamCo roux-based recipe, not the verified Thanksgiving version. No approval score assigned. Refrigerate within 2 hours, use within 3–4 days, reheat to 165°F.
 
 Times and servings are planning estimates. No verified photograph or RADS evaluation is assigned.
+
+## S.P.E.C.I.A.L. Enhancements
+
+- **Strength:** Serve with sliced turkey for a hearty holiday plate.
+- **Perception:** Add a pinch of smoked paprika to the sauce.
+- **Endurance:** Pair with roasted broccoli.
+- **Charisma:** Finish with browned breadcrumbs if making a baked variation.
+- **Intelligence:** Use gentle heat when melting cheese into the sauce.
+- **Agility:** Use ready-shredded cheese for convenience, noting it may melt less smoothly.
+- **Luck:** Offer hot sauce on individual helpings.

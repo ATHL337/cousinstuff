@@ -2,7 +2,7 @@
 title: "Vault 76 Garlic-Parmesan Broccoli"
 slug: "vault-76-garlic-parmesan-broccoli"
 date: "2026-11-29"
-lastmod: "2026-11-29"
+lastmod: "2026-12-19"
 description: "Crisp-edged oven-roasted broccoli finished with garlic, shredded Parmesan and fresh lemon."
 summary: "A simple roasted vegetable side with golden edges, savory Parmesan and a bright lemon finish."
 tags:
@@ -63,6 +63,16 @@ A little Vault hydroponics harvest deserves more than a quick steam. High-heat r
 - Refrigerated shredded Parmesan is ideal; finely grated Parmesan is also acceptable, but check for browning earlier.
 - Add lemon after roasting. Start with a small squeeze for the family and offer extra wedges at the table.
 - For an optional dairy-free variation, omit the Parmesan and butter.
+
+## S.P.E.C.I.A.L. Enhancements
+
+- **Strength:** Serve with a main of salmon or chicken.
+- **Perception:** Finish with lemon zest and juice.
+- **Endurance:** Mix in a separate batch of roasted cauliflower.
+- **Charisma:** Scatter Parmesan just before serving.
+- **Intelligence:** Cut florets evenly and avoid crowding the pan.
+- **Agility:** Use pre-cut broccoli crowns.
+- **Luck:** Offer crushed red pepper at the table.
 
 ## Serve With
 

@@ -2,6 +2,7 @@
 title: Fudge Brownies
 slug: fudge-brownies
 date: '2026-01-10'
+lastmod: "2026-12-19"
 tags:
 - dessert
 - chocolate
@@ -78,6 +79,16 @@ summary: "Rich chocolate brownies with a dense, fudgy bite."
 - Underbake slightly for fudgier texture.
 - Chill before slicing for clean edges.
 - Excellent base for sundaes.
+
+## S.P.E.C.I.A.L. Enhancements
+
+- **Strength:** Add chocolate chunks for a dense, fudgy bite.
+- **Perception:** Try a small pinch of espresso powder.
+- **Endurance:** Mix in walnuts if appropriate for diners.
+- **Charisma:** Dust cooled squares with powdered sugar.
+- **Intelligence:** Line the pan with parchment for easy lifting.
+- **Agility:** Use pre-chopped chocolate instead of cutting a bar.
+- **Luck:** Offer raspberry sauce with individual squares.
 
 ## Pairings
 - Vanilla ice cream

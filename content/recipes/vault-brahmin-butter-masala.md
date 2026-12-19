@@ -2,6 +2,7 @@
 title: "Vault Brahmin Butter Masala: Reactor Cream Variant"
 slug: "vault-brahmin-butter-masala"
 date: "2026-12-03"
+lastmod: "2026-12-19"
 description: "Creamy tomato-spice chicken curry with a mild family base."
 summary: "Creamy tomato-spice chicken curry with a mild family base. Reconstructed recipe awaiting family cook-test."
 servings: 6
@@ -42,3 +43,13 @@ recipeInstructions:
 Historical title retained; this is a newly reconstructed chicken-based butter masala, not a verified original formula. Protein choice and all quantities require family confirmation. Refrigerate within 2 hours, use within 3–4 days and reheat to 165°F.
 
 Times and servings are planning estimates. No verified photograph or RADS evaluation is assigned.
+
+## S.P.E.C.I.A.L. Enhancements
+
+- **Strength:** Add extra fully cooked chicken to larger portions.
+- **Perception:** Finish with fresh cilantro and lemon.
+- **Endurance:** Serve with steamed peas or spinach.
+- **Charisma:** Drizzle a little cream over the finished sauce.
+- **Intelligence:** Stage the marinade and spices before starting the sauce.
+- **Agility:** Use crushed canned tomatoes and prepared ginger paste.
+- **Luck:** Offer chili flakes separately.

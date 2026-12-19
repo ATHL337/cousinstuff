@@ -2,6 +2,7 @@
 title: "Vault Breakfast Rations: Hash Brown Breakfast Wraps"
 slug: "hash-brown-breakfast-wraps"
 date: "2026-12-03"
+lastmod: "2026-12-19"
 description: "Sheet-pan hash browns, eggs and sausage wrapped in tortillas."
 summary: "Sheet-pan hash browns, eggs and sausage wrapped in tortillas. Reconstructed recipe awaiting family cook-test."
 servings: 6
@@ -36,3 +37,13 @@ recipeInstructions:
 Based on the November 23 sheet-pan breakfast discussion. Patty count, egg count, pan size and timing are reconstructed, not confirmed execution. Serve with [Wasteland Wake-Up Sauce](/recipes/wasteland-wake-up-sauce/). Refrigerate within 2 hours, use within 3–4 days and reheat to 165°F.
 
 Times and servings are planning estimates. No verified photograph or RADS evaluation is assigned.
+
+## S.P.E.C.I.A.L. Enhancements
+
+- **Strength:** Add fully cooked sausage or bacon to individual wraps.
+- **Perception:** Finish with mild salsa.
+- **Endurance:** Add cooked diced peppers to the filling.
+- **Charisma:** Toast each folded wrap seam-side down for a golden finish.
+- **Intelligence:** Cut the baked filling into tortilla-sized portions before wrapping.
+- **Agility:** Use frozen hash brown patties and pre-shredded cheese.
+- **Luck:** Serve Wasteland Wake-Up Sauce on the side.

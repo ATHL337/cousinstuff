@@ -2,7 +2,7 @@
 title: "Campfire Cornbread Rations"
 slug: "campfire-cornbread-rations"
 date: "2026-05-26"
-lastmod: "2026-12-03"
+lastmod: "2026-12-19"
 description: "A Fallout-friendly cornbread side made with corn, cheddar, honey, and butter for serving with wasteland soups, stews, and chowders."
 summary: "Golden, family-friendly cornbread to serve alongside soups, chili, and hearty mains."
 tags:
@@ -115,6 +115,16 @@ Pick based on the day:
 - **Need more savory:** add diced jalapeño or extra cheddar.
 - **Need more kid-friendly:** keep it plain with corn and cheddar.
 - **Need more wasteland:** bake it in cast iron.
+
+## S.P.E.C.I.A.L. Enhancements
+
+- **Strength:** Add a handful of sharp cheddar.
+- **Perception:** Try thinly sliced scallions in the batter.
+- **Endurance:** Serve a wedge alongside bean chili.
+- **Charisma:** Brush the warm top with honey butter.
+- **Intelligence:** Measure wet ingredients before opening the mix.
+- **Agility:** Use thawed, drained frozen corn.
+- **Luck:** Offer jalapeño slices on individual portions.
 
 ## Storage + Reheating
 

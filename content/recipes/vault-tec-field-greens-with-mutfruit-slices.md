@@ -2,6 +2,7 @@
 title: "Vault-Tec Field Greens with Mutfruit Slices"
 slug: "vault-tec-field-greens-with-mutfruit-slices"
 date: "2026-05-26"
+lastmod: "2026-12-19"
 description: "A crisp Fallout-inspired salad with greens, apple mutfruit slices, cucumber, carrot, seeds or pecans, cheese, and honey-Dijon cider dressing."
 summary: "A light, crunchy side salad that balances heavy wasteland meals with field greens, apple slices, cucumber, carrot, seeds, cheese, and a simple cider dressing."
 tags:
@@ -129,6 +130,16 @@ Pick based on the day:
 - **Need more crunch:** add croutons, pecans, sunflower seeds, or crispy onions.
 - **Need dairy-free:** skip the cheese.
 - **Need sweeter:** add dried cranberries.
+
+## S.P.E.C.I.A.L. Enhancements
+
+- **Strength:** Add fully cooked chicken or chickpeas.
+- **Perception:** Use fresh apple cider vinegar to brighten the dressing.
+- **Endurance:** Add sliced cucumber or extra carrots.
+- **Charisma:** Arrange apple slices in a fan and scatter seeds over the greens.
+- **Intelligence:** Keep dressing separate until serving.
+- **Agility:** Use washed spring mix or ready-shredded carrots.
+- **Luck:** Offer nuts or seeds separately when needed.
 
 ## Storage + Reheating
 

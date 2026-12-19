@@ -2,7 +2,7 @@
 title: "Vault Noodle Bar Shin Black Chicken Ramen"
 slug: "vault-noodle-bar-shin-black-chicken-ramen"
 date: "2026-05-22"
-lastmod: "2026-11-15"
+lastmod: "2026-12-19"
 description: "A brothy, family-friendly ramen bowl built from Shin Ramyun Black, 33% less sodium chicken broth, rotisserie chicken, vegetables, soft-boiled eggs, and optional adult upgrades."
 summary: "Instant ramen upgraded into a broth-forward family dinner with rotisserie chicken, vegetables, eggs, nori, scallions, and optional heat by the bowl."
 tags:
@@ -102,6 +102,16 @@ Pick based on the day:
 - **Need more volume:** double spinach, bok choy, mushrooms, or cabbage.
 - **Need richer broth:** use the Kewpie bowl method instead of adding more salt.
 - **Need lower sodium:** use fewer red spicy packets and add lime, green onion, and greens for flavor.
+
+## S.P.E.C.I.A.L. Enhancements
+
+- **Strength:** Add fully cooked rotisserie chicken or a fully cooked egg.
+- **Perception:** Finish with lime and green onion.
+- **Endurance:** Add extra bok choy or mushrooms.
+- **Charisma:** Arrange nori and toppings around the bowl.
+- **Intelligence:** Store noodles separately from broth if planning leftovers.
+- **Agility:** Use matchstick carrots and pre-sliced mushrooms.
+- **Luck:** Offer chili crisp separately.
 
 ## Storage + Reheating
 

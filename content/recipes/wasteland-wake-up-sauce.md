@@ -2,6 +2,7 @@
 title: "Wasteland Wake-Up Sauce"
 slug: "wasteland-wake-up-sauce"
 date: "2026-12-03"
+lastmod: "2026-12-19"
 description: "A creamy mild salsa and lime sauce for breakfast wraps."
 summary: "Greek yogurt or sour cream, mild salsa, lime and smoky seasoning."
 servings: 6
@@ -29,3 +30,13 @@ recipeInstructions:
 ## Recovery notes
 
 Recovered from the November 25, 2026 breakfast-wrap sauce draft. Six portions and five minutes are editorial estimates. No confirmed cook or family evaluation has been recovered. Keep refrigerated at 40°F or below; use within 3–4 days or sooner if an ingredient expires. Serve with breakfast wraps.
+
+## S.P.E.C.I.A.L. Enhancements
+
+- **Strength:** Use thick Greek yogurt for a creamy dip.
+- **Perception:** Add fresh lime zest to brighten the salsa.
+- **Endurance:** Serve with sliced bell peppers or carrots.
+- **Charisma:** Spoon into a small bowl and dust with paprika.
+- **Intelligence:** Mix ahead and keep refrigerated until serving.
+- **Agility:** Use prepared mild salsa and ranch-style seasonings if desired.
+- **Luck:** Offer a spicy portion with the optional hot sauce.

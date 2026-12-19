@@ -2,6 +2,7 @@
 title: "Vault 88 Brahmin Pho & Crispy Egg Rolls"
 slug: "vault-88-brahmin-pho-crispy-egg-rolls"
 date: "2026-10-17"
+lastmod: "2026-12-19"
 description: "Fallout-inspired, H-E-B-friendly beef pho with two pounds of shaved beef, quick ginger-five-spice broth, rice noodles, and Ninja Foodi XL pork egg rolls."
 summary: "A family-tested, pho-inspired Vault 88 noodle recipe with two pounds of shaved steak and crispy pork egg rolls served first while the pho cooks."
 subtitle: "Vault 88 Noodle Rations • Two-Pound Brahmin Loadout"
@@ -256,3 +257,13 @@ This family-tested recipe keeps the original ingredient proportions and seasonin
 ## Recipe Inspiration & Shopping References
 
 This shortcut bowl draws inspiration from [Jet Tila's Quick Beef Pho](https://www.foodnetwork.com/recipes/quick-beef-pho-7112948) and [Food Network Kitchen's Shortcut Beef Pho](https://www.foodnetwork.com/recipes/food-network-kitchen/shortcut-beef-pho-3630586.html). Serve it with [H-E-B frozen pork egg rolls](https://www.heb.com/product-detail/h-e-b-pork-egg-rolls/3289103), prepared according to the package.
+
+## S.P.E.C.I.A.L. Enhancements
+
+- **Strength:** Add additional fully cooked shaved beef to a bowl.
+- **Perception:** Finish with Thai basil and lime.
+- **Endurance:** Add cooked bean sprouts or other vegetables.
+- **Charisma:** Arrange herbs and beef over the noodles before ladling broth.
+- **Intelligence:** Cook noodles separately so leftovers do not become soggy.
+- **Agility:** Use prepared reduced-sodium broth and frozen egg rolls cooked as directed.
+- **Luck:** Offer chili sauce or hoisin separately.

@@ -2,6 +2,7 @@
 title: Flea Soup
 slug: flea-soup
 date: '2026-01-14'
+lastmod: "2026-12-19"
 description: A dark, savory, Fallout-inspired beef broth soup with floating sesame
   specks for visual texture—warm, comforting, and Vault-safe.
 tags:
@@ -55,6 +56,16 @@ Vault-Tec’s sanitized version preserves the appearance of the original without
 ## Overseer’s Notes
 - This soup is about appearance as much as flavor.
 - Specks should be visible but not overpowering.
+
+## S.P.E.C.I.A.L. Enhancements
+
+- **Strength:** Add a few more tender beef pieces to hearty servings.
+- **Perception:** Add a little grated ginger to the broth.
+- **Endurance:** Serve with steamed greens alongside.
+- **Charisma:** Scatter black and white sesame seeds over each bowl.
+- **Intelligence:** Simmer until beef is tender rather than relying on color alone.
+- **Agility:** Use pre-cut stew beef.
+- **Luck:** Offer chili crisp as an individual topping.
 
 ## Pairings
 - Vault bread or dinner rolls

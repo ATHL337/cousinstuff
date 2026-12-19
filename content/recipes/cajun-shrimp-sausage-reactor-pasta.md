@@ -2,6 +2,7 @@
 title: Cajun Shrimp & Sausage Pasta
 slug: cajun-shrimp-sausage-reactor-pasta
 date: '2025-11-12'
+lastmod: "2026-12-19"
 tags:
 - pasta
 - spicy
@@ -146,6 +147,16 @@ summary: "Creamy Cajun-style pasta with shrimp, sausage, and bold seasoning."
 - **Next-Day Utility:** Reheat with a splash of cream or milk to restore sauce consistency.
 
 ---
+
+## S.P.E.C.I.A.L. Enhancements
+
+- **Strength:** Add another serving of fully cooked kielbasa to hungry diners' bowls.
+- **Perception:** Finish with a little lemon juice.
+- **Endurance:** Fold in wilted spinach.
+- **Charisma:** Top with scallions and a dusting of paprika.
+- **Intelligence:** Stage shrimp and sausage before heating the skillet.
+- **Agility:** Use peeled and deveined shrimp.
+- **Luck:** Offer extra Cajun seasoning at the table.
 
 ## Pairings
 

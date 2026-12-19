@@ -2,6 +2,7 @@
 title: Celebration Sheet Cake
 slug: celebration-sheet-cake
 date: '2026-01-10'
+lastmod: "2026-12-19"
 tags:
 - dessert
 - cake
@@ -99,6 +100,16 @@ summary: "A tender, crowd-size sheet cake built for birthdays, gatherings, and s
 - This is a “feed a crowd” dessert.
 - Flavor variations: chocolate, lemon, funfetti.
 - Keeps well covered for 2–3 days.
+
+## S.P.E.C.I.A.L. Enhancements
+
+- **Strength:** Serve with a spoonful of thick Greek yogurt if desired.
+- **Perception:** Add lemon zest to the frosting.
+- **Endurance:** Pair portions with fresh berries.
+- **Charisma:** Pipe a simple border and scatter sprinkles.
+- **Intelligence:** Cool the cake completely before frosting.
+- **Agility:** Use an offset spatula or the back of a spoon.
+- **Luck:** Let diners choose a fruit or chocolate topping.
 
 ## Pairings
 - Coffee

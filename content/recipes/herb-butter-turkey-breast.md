@@ -2,7 +2,7 @@
 title: Herb Butter Turkey Breast
 slug: herb-butter-turkey-breast
 date: '2026-01-10'
-lastmod: "2026-12-03"
+lastmod: "2026-12-19"
 tags:
 - poultry
 - holiday
@@ -77,6 +77,16 @@ summary: "Juicy turkey breast with savory herb butter for a special family dinne
 - Resting is mandatory for juice retention.
 - Great alternative to full turkey.
 - Save drippings for gravy.
+
+## S.P.E.C.I.A.L. Enhancements
+
+- **Strength:** Serve carved turkey with extra gravy for hearty portions.
+- **Perception:** Add lemon zest to the herb butter.
+- **Endurance:** Pair with roasted carrots and green beans.
+- **Charisma:** Garnish the platter with fresh rosemary sprigs.
+- **Intelligence:** Use a thermometer to confirm doneness and allow resting before carving.
+- **Agility:** Buy minced garlic and pre-washed herbs.
+- **Luck:** Offer cranberry sauce at the table.
 
 ## Pairings
 - Mashed potatoes

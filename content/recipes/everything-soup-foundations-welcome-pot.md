@@ -2,7 +2,7 @@
 title: "Everything Soup: Foundation's Welcome Pot"
 slug: "everything-soup-foundations-welcome-pot"
 date: "2026-11-15"
-lastmod: "2026-11-15"
+lastmod: "2026-12-19"
 description: "Our family's broth-forward Everything Soup, imagined as a Foundation Settler provision with shredded chicken, rainbow vegetables, potatoes and rosemary-garlic butter."
 summary: "A big family pot with 12 cups of savory broth, colorful vegetables, tender chicken and a fragrant rosemary-garlic butter finish."
 subtitle: "Foundation Provisions | A warm bowl for the whole settlement"
@@ -170,3 +170,13 @@ Serve with warm rolls, toasted sourdough or a simple green salad. Offer extra pa
 **Photography:** Once cooked, use an actual bowl of Everything Soup for the hero. A secondary photograph of the turquoise pot (with its retail label removed) can reinforce the family story. The current page intentionally uses the verified site placeholder until that image exists.
 
 *Unofficial fan-inspired recipe; not affiliated with or endorsed by Bethesda Softworks.*
+
+## S.P.E.C.I.A.L. Enhancements
+
+- **Strength:** Add fully cooked leftover chicken or turkey to a bowl.
+- **Perception:** Finish with fresh thyme or lemon.
+- **Endurance:** Use additional vegetables if there is safe headspace in the pot.
+- **Charisma:** Garnish with chopped parsley.
+- **Intelligence:** Keep extra broth in reserve and adjust consistency gradually.
+- **Agility:** Use pre-chopped vegetables when available.
+- **Luck:** Offer crunchy croutons separately.
