@@ -2,6 +2,7 @@
 title: "Vault 76 Greenhouse Tortellini"
 slug: "vault-76-greenhouse-tortellini"
 date: "2026-12-10"
+lastmod: "2026-12-20"
 description: "Easy sheet pan pesto cheese tortellini with smoked sausage, broccoli, mushrooms and tomatoes. A flexible family dinner with minimal cleanup."
 tags:
   - Fallout
@@ -9,6 +10,9 @@ tags:
   - Sheet Pan
   - Pasta
   - Dinner
+image: "/img/recipes/default.png"
+images:
+  - "/img/og/recipes/default.png"
 photoVerified: false
 socialPhoto: false
 servings: 6

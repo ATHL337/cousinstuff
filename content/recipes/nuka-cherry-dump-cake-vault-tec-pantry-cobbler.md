@@ -2,7 +2,7 @@
 title: "Nuka-Cherry Dump Cake Vault-Tec Pantry Cobbler"
 slug: "nuka-cherry-dump-cake-vault-tec-pantry-cobbler"
 date: "2026-05-28"
-lastmod: "2026-12-19"
+lastmod: "2026-12-20"
 description: "A Fallout-inspired cherry dump cake built from cherry pie filling, yellow cake mix, melted butter, and optional wasteland crunch."
 summary: "Nuka-Cherry sweetness, Vault-Tec pantry cake mix, and melted brahmin butter become a bubbling cherry cobbler-style dessert for vault dwellers, wastelanders, and hungry families."
 tags:
@@ -18,8 +18,10 @@ tags:
   - Potluck
   - Comfort Food
 images:
-  - "/img/recipes/default.png"
+  - "/img/og/recipes/default.png"
 image: "/img/recipes/default.png"
+photoVerified: false
+socialPhoto: false
 servings: 12
 prepTime: "PT10M"
 cookTime: "PT50M"
@@ -179,6 +181,8 @@ If you see large dry spots after adding the butter, use a spoon to lightly sprea
 
 ### Nuka-Cherry Upgrade
 
+**Cherry-blueberry variation:** The family previously discussed yellow cake mix, two cans of cherry filling and fresh blueberries. Scatter about 1 cup of fresh blueberries over the cherries before adding cake mix; this is a suggested quantity, not a recovered historical measurement. Use white cake mix if preferred, as in the earlier pantry-cobbler discussion. No separate cook result is recorded for this variation.
+
 For a brighter version, add one drained 20 oz can of crushed pineapple under or mixed into the cherry filling.
 
 This turns the recipe into more of a Nuka-Cherry pineapple dump cake and gives it a stronger potluck-dessert feel.
@@ -213,8 +217,8 @@ The whole trick is letting the fruit bubble underneath while the dry mix and but
 ## Storage + Reheating
 
 - **Fridge:** store covered up to 4 days.
-- **Room temperature:** safe for several hours while serving.
-- **Reheat:** microwave individual portions for 20–30 seconds.
+- **Serving:** Refrigerate leftovers within 2 hours (1 hour above 90°F), rather than leaving the dessert at room temperature for an extended period.
+- **Reheat:** microwave individual portions in short intervals until hot throughout (165°F).
 - **Oven reheat:** warm at 300°F until heated through.
 - **Freezer:** freeze tightly wrapped portions up to 2 months.
 
