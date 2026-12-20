@@ -2,6 +2,7 @@
 title: "Vault-Tec Hearth & Onion Soup"
 slug: "vault-tec-hearth-and-onion-soup"
 date: "2026-12-16"
+lastmod: "2026-12-20"
 description: "Classic French onion soup with deeply caramelized onions, savory beef broth and golden Gruyère cheese toast. A comforting family dinner with optional rotisserie chicken."
 summary: "Pre-war comfort food for six: caramelized onion soup, rich broth and bubbling cheese toast."
 tags:
@@ -10,6 +11,9 @@ tags:
   - Comfort Food
   - Soup
   - Dinner
+image: "/img/recipes/default.png"
+images:
+  - "/img/og/recipes/default.png"
 photoVerified: false
 socialPhoto: false
 servings: 6
