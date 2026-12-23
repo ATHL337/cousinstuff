@@ -21,6 +21,11 @@ prepTime: "PT20M"
 cookTime: "PT35M"
 totalTime: "PT55M"
 slot: null
+image: "/img/recipes/mirelurk-royalty/hero.webp"
+photoVerified: true
+socialPhoto: true
+images:
+  - "/img/og/recipes/mirelurk-royalty.jpg"
 draft: false
 recipeIngredient:
   - "2 raw Caribbean lobster tails (10–12 oz each), fully thawed"
@@ -65,12 +70,16 @@ The world may change. Love never changes. Even in the wasteland, some occasions 
 
 Created for our December 22 anniversary as a companion to [Marry Me Chicken: Pre-War Love Story Edition](/recipes/marry-me-chicken-pre-war-love-story/). This dinner celebrates the life built together since those early courtship meals. With four children, a quiet dinner for two is a special occasion in itself. A lasting marriage is not simply a choice made once; it is choosing each other again and again, through the everyday challenges and joys of family life.
 
+![Anniversary lobster dinner with Christmas tree in the background](/img/recipes/mirelurk-royalty/anniversary.webp)
+
 ## Equipment
 
 - Kitchen shears and instant-read thermometer
 - Two rimmed baking sheets
 - Small saucepan for butter and medium saucepan for potatoes
 - Potato masher, basting brush and cutting board
+
+![Close-up of roasted lobster with citrus-garlic butter](/img/recipes/mirelurk-royalty/detail.webp)
 
 ## Vault Notes
 
@@ -123,4 +132,4 @@ Original Fallout-inspired anniversary recipe, not an official Fallout recipe. In
 
 ### December 22, 2026 Anniversary Cook
 
-The two tails took approximately 20–25 minutes at 425°F without broiling, longer than the initial 12–18 minute estimate. Both reached the 145°F target. Bake-only preparation was selected to prioritize tenderness. The dinner included mashed potatoes, roasted asparagus and a chilled shrimp cocktail served over ice. The revised timeline is an estimate based on the observed lobster cooking time; ingredient quantities are retained from the initial recipe pending confirmation of any changes. Authentic photographs were captured but are not yet attached. Tasting feedback and RADS v2 approval remain unconfirmed.
+The two tails took approximately 20–25 minutes at 425°F without broiling, longer than the initial 12–18 minute estimate. Both reached the 145°F target. Bake-only preparation was selected to prioritize tenderness. The dinner included mashed potatoes, roasted asparagus and a chilled shrimp cocktail served over ice. The revised timeline is an estimate based on the observed lobster cooking time; ingredient quantities are retained from the initial recipe pending confirmation of any changes. Authentic photographs from the anniversary cook accompany this recipe. Tasting feedback and RADS v2 approval remain unconfirmed.
