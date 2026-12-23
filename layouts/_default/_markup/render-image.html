@@ -1,0 +1,17 @@
+{{- if eq .Page.Section "recipes" -}}
+<img
+  class="cs-recipe-inline-image"
+  src="{{ .Destination | safeURL }}"
+  alt="{{ .PlainText }}"
+  {{ with .Title }}title="{{ . }}"{{ end }}
+  loading="lazy"
+  decoding="async"
+  style="display:block;box-sizing:border-box;max-width:100%;width:auto;height:auto;max-height:480px;object-fit:contain;margin:1.25rem auto;border-radius:8px;"
+>
+{{- else -}}
+<img
+  src="{{ .Destination | safeURL }}"
+  alt="{{ .PlainText }}"
+  {{ with .Title }}title="{{ . }}"{{ end }}
+>
+{{- end -}}
