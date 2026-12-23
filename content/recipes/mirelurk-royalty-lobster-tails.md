@@ -72,14 +72,14 @@ Created for our December 22 anniversary as a companion to [Marry Me Chicken: Pre
 
 ![Anniversary lobster dinner with Christmas tree in the background](/img/recipes/mirelurk-royalty/anniversary.webp)
 
+![Close-up of roasted lobster with citrus-garlic butter](/img/recipes/mirelurk-royalty/detail.webp)
+
 ## Equipment
 
 - Kitchen shears and instant-read thermometer
 - Two rimmed baking sheets
 - Small saucepan for butter and medium saucepan for potatoes
 - Potato masher, basting brush and cutting board
-
-![Close-up of roasted lobster with citrus-garlic butter](/img/recipes/mirelurk-royalty/detail.webp)
 
 ## Vault Notes
 
