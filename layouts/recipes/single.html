@@ -35,10 +35,16 @@
         {{ end }}
       </div>
 
-      <div class="no-print" style="display:flex; gap:10px;">
-        <button class="accent" type="button" onclick="window.print()">Print</button>
-        <a class="btn secondary" href="#recipe-body">Cook</a>
+      <div class="recipe-actions no-print" role="group" aria-label="Recipe actions">
+        <a class="btn accent" href="#recipe-body">Cook</a>
+        <button class="secondary" type="button" data-recipe-share data-share-title="{{ .Title }}" hidden>Share</button>
+        <button class="secondary" type="button" onclick="window.print()">Print</button>
         <a class="btn secondary" href="/recipes/">Back</a>
+        <span class="recipe-share-status" role="status" data-share-status></span>
+        <div class="recipe-share-manual" data-share-manual hidden>
+          <label for="recipe-share-url">Recipe link</label>
+          <input id="recipe-share-url" type="url" readonly value="{{ .Permalink }}" />
+        </div>
       </div>
     </div>
 
@@ -126,6 +132,6 @@
         {{ .Content }}
       {{ end }}
     </div>
-    <script src="/js/recipe-kitchen.js?v=method-v1" defer></script>
+    <script src="/js/recipe-kitchen.js?v=share-v1" defer></script>
   </div>
 {{ end }}
