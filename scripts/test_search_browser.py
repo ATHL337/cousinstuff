@@ -39,6 +39,11 @@ with sync_playwright() as pw:
     assert page.locator("[data-method-choice]").evaluate("el => Boolean(el.compareDocumentPosition(document.querySelector('#recipe-body h2')) & Node.DOCUMENT_POSITION_FOLLOWING)")
     picker = page.locator("[data-method-choice]")
     expect(picker).to_be_visible()
+    expect(page.locator(".recipe-hero img.recipe-photo")).to_have_count(1)
+    arroz = next(r for r in rows if r["permalink"].rstrip("/").endswith("/pelaez-family-arroz-con-salchichas"))
+    assert arroz["rads"]["model"] == "approval" and arroz["rads"]["scoreDisplay"] == "100"
+    assert arroz["rads"]["approved"] == arroz["rads"]["evaluated"] == arroz["rads"]["household"] == 6
+    assert arroz["rads"]["notification"] == "Everyone liked that"
     primary = picker.locator("input[value=primary]")
     alternate = picker.locator("input[value=alternate]")
     water = page.locator("[data-method-ingredient]")
@@ -47,7 +52,8 @@ with sync_playwright() as pw:
     expect(water).to_have_text("3 1/2 cups water")
     expect(page.locator("[data-cooking-method=primary]")).to_be_visible()
     expect(page.locator("[data-cooking-method=alternate]")).to_be_hidden()
-    expect(page.locator(".recipe-ingredient-label input")).to_have_count(16)
+    expect(page.locator(".recipe-ingredient-label input")).to_have_count(17)
+    expect(page.get_by_role("checkbox", name="Prepared 1 tsp ground turmeric (for golden color)", exact=True)).to_be_visible()
     water_check.check()
     # Native keyboard change, not a custom click handler.
     primary.focus()
