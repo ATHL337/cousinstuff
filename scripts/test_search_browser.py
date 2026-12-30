@@ -47,7 +47,8 @@ with sync_playwright() as pw:
     expect(water).to_have_text("3 1/2 cups water")
     expect(page.locator("[data-cooking-method=primary]")).to_be_visible()
     expect(page.locator("[data-cooking-method=alternate]")).to_be_hidden()
-    expect(page.locator(".recipe-ingredient-label input")).to_have_count(16)
+    expect(page.locator(".recipe-ingredient-label input")).to_have_count(17)
+    expect(page.get_by_role("checkbox", name="Prepared 1/2 tsp ground turmeric (for golden color; starting amount)", exact=True)).to_be_visible()
     water_check.check()
     # Native keyboard change, not a custom click handler.
     primary.focus()

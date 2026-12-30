@@ -36,13 +36,14 @@ recipeIngredient:
   - "1 tsp ground cumin"
   - "1 tsp dried oregano"
   - "1/2 tsp smoked paprika"
+  - "1/2 tsp ground turmeric (for golden color; starting amount)"
   - "1/2 tsp fine salt, adjust to taste"
   - "1/4 tsp ground black pepper"
   - "1 bay leaf"
 recipeInstructions:
   - "Rinse jasmine rice until the water is mostly clear and drain. Slice fully cooked sausage into 1/4-inch rounds; dice peppers and onion and mince garlic."
   - "Heat olive oil in a 5–6 quart heavy-bottomed pot over medium heat. Brown sausage for 4–5 minutes, turning as needed, then transfer to a clean plate."
-  - "In the same pot, sauté onion and peppers for about 5 minutes. Add garlic, cumin, oregano, paprika and black pepper and stir for 1 minute."
+  - "In the same pot, sauté onion and peppers for about 5 minutes. Add garlic, cumin, oregano, paprika, turmeric and black pepper and stir for 1 minute."
   - "Deglaze with 1/4 cup vino seco or water and scrape up browned bits. Let the liquid reduce briefly. Stir in drained rice for 1–2 minutes to coat it with the sofrito."
   - "Add 3 1/2 cups water, tomato sauce, sausage, salt and bay leaf. Stir once, bring to a gentle boil, cover and reduce heat to low."
   - "Simmer covered for 18–22 minutes without frequent stirring, until the rice is tender and liquid is absorbed. If rice is still firm and dry, add 2–4 tbsp hot water and continue covered over low heat for 3–5 minutes; if wet, continue briefly on low. Prevent scorching."
@@ -63,7 +64,7 @@ recipeMethodChoice:
   steps:
     - "**Prepare the ingredients.** Rinse and drain the rice, slice the sausage and chop the aromatics as listed above."
     - "**Brown the sausage.** Heat the oil in a skillet or use the Duet's lid-off Sear function if your model supports it. Brown for 4–5 minutes, then transfer the sausage to a clean plate."
-    - "**Build the sofrito.** Cook onion and peppers for about 5 minutes. Add garlic, cumin, oregano, paprika and black pepper; stir for 1 minute. Cancel Sear before pressure cooking. Deglaze thoroughly with the 1/4 cup vino seco or water, scraping up all browned bits."
+    - "**Build the sofrito.** Cook onion and peppers for about 5 minutes. Add garlic, cumin, oregano, paprika, turmeric and black pepper; stir for 1 minute. Cancel Sear before pressure cooking. Deglaze thoroughly with the 1/4 cup vino seco or water, scraping up all browned bits."
     - "**Load the pressure cooker.** If using a skillet, transfer the sofrito and deglazing liquid to the inner pot. Add the 3 cups water, drained rice, sausage, salt and bay leaf. Spoon the tomato sauce over the top without stirring it down against the heated bottom. Keep the combined contents below the half-full limit; divide into proportional batches if needed."
     - "**Pressure cook.** Check the gasket and valve, fit and lock the correct pressure lid, and close the valve. Select High pressure for 3 minutes. The countdown begins after pressurization."
     - "**Release pressure.** Turn off and unplug the Duet. Allow at least 10 minutes of natural release, and wait until fully depressurized. Do not force the lid or quick-vent foaming rice. Open only after pressure has completely released, with the valve open according to the manual."
@@ -92,6 +93,7 @@ Arroz con salchichas is a familiar Cuban-style rice and sausage dinner made with
 - **Cooking both dishes?** Use the stovetop method for the rice so the Duet can handle [Pelaez Family Frijoles Negros](/recipes/pelaez-family-frijoles-negros/) in parallel.
 - **Sausage:** Verify the package says fully cooked. If using raw pork sausage, cook to 160°F before adding it to the rice (165°F for raw poultry sausage).
 - **Portioning:** Use up to 16 oz from the 28-oz García package; refrigerate or freeze the remainder according to the label. Cut sausage into age-appropriate pieces for young children.
+- **Color:** Add ground turmeric with the sofrito spices for a golden-yellow rice. Start with 1/2 tsp for 3 cups uncooked rice; the amount used in the family cook is not yet confirmed.
 - **Seasoning:** Use moderate salt because sausage, tomato sauce and cooking wine may already be salty. Check packaged products for allergens.
 - **Alcohol-free option:** Use water instead of vino seco. Cooking wine does not guarantee zero residual alcohol.
 
@@ -111,7 +113,7 @@ Cool promptly in shallow containers rather than leaving rice in the warm pot. Re
 
 ## Provenance & Cook-Test
 
-Adapted from the Alexrioscooks social video titled "Authentic Cuban Arroz con Salchichas (Yellow Rice & Sausage)," supplied by Kim and BIFF as screenshots on December 28, 2026. The provided ingredient amounts and method-specific water ratios informed this original CousinStuff preparation; stovetop cooking instructions, pressure trial timing and optional enhancements are our adaptation, not a transcription of the video. Planned family cook-test: December 29, 2026, optionally paired with Frijoles Negros. Validate rice texture and water ratio, sausage quantity, seasoning, timing and family acceptance. No family feedback, verified photography, nutrition calculation or RADS evaluation yet.
+Adapted from the Alexrioscooks social video titled "Authentic Cuban Arroz con Salchichas (Yellow Rice & Sausage)," supplied by Kim and BIFF as screenshots on December 28, 2026. The provided ingredient amounts and method-specific water ratios informed this original CousinStuff preparation; stovetop cooking instructions, pressure trial timing and optional enhancements are our adaptation, not a transcription of the video. Planned family cook-test: December 29, 2026, optionally paired with Frijoles Negros. Validate rice texture and water ratio, sausage quantity, seasoning, timing and family acceptance. December 29 cook feedback identified turmeric as a needed addition for color; 1/2 tsp is a provisional starting amount, not a confirmed measurement from the cook. Photos show the prepared dish in the Duet; actual pressure settings, family acceptance and final measurements have not yet been confirmed. No published recipe photograph, nutrition calculation or RADS evaluation yet.
 
 ### References
 
