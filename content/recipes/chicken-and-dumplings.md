@@ -46,7 +46,7 @@ recipeIngredient:
   - "3/4 cup whole milk (homemade dumplings)"
   - "2 tbsp chopped fresh parsley (optional garnish)"
 recipeInstructions:
-  - "Prepare the vegetables and shred 4 cups of cooked chicken, removing skin and bones. Measure the stew and dumpling ingredients separately. Use an 8-quart wide, heavy-bottomed pot with a fitted lid."
+  - "Prepare the vegetables and shred 4 cups of cooked chicken, removing skin and bones. Measure the stew and dumpling ingredients separately. Use a 12-quart stovetop stockpot with a fitted lid; remove any steamer insert and use a burner appropriately sized for the pot."
   - "Melt the 4 tbsp stew butter over medium heat. Add onion, carrots and celery; cook 6–8 minutes, stirring occasionally. Add garlic and cook 1 minute."
   - "Sprinkle the 1/4 cup stew flour over the vegetables and stir for 1–2 minutes. Add broth gradually, stirring to dissolve the flour, then add 1 cup milk, thyme, poultry seasoning, stew salt and pepper. Bring to a gentle simmer, not a rolling boil."
   - "Simmer uncovered 8–12 minutes, stirring occasionally, until carrots are nearly tender. Add shredded chicken and optional peas; bring back to a gentle simmer and heat chicken through to 165°F. Adjust seasoning before adding dough."
@@ -71,7 +71,7 @@ In this original CousinStuff fictional vignette, a pot of pre-war chicken stew b
 
 ## Equipment
 
-- Recommended: 8-quart wide Dutch oven or heavy-bottomed stockpot with fitted lid; a 6-quart pot may require a smaller batch or cooking dumplings in batches. Leave ample headroom for the expanding dough and bubbling stew.
+- Recommended family equipment: 12-quart stovetop stockpot with a fitted lid, steamer insert removed if present. Keep the full recipe quantities unchanged despite the larger pot. A wide 8-quart pot is also suitable when available; use a 6-quart pot for a proportional smaller batch, or divide the full batch between suitable pots. Leave ample headroom for the expanding dumplings and simmering stew.
 - Cutting board, chef's knife, wooden spoon, whisk, measuring cups and spoons, mixing bowl, tablespoon or small scoop, ladle and instant-read thermometer.
 - Optional NuWave Duet: use lid-off Sear only if supported by your installed model, for the butter and vegetable stage. Cancel Sear, then transfer the softened vegetables to a stovetop pot and follow the remaining steps there. The full recipe is designed for an open, controlled stovetop simmer followed by covered steaming. Do not pressure-cook thickened stew or dumplings; do not lock the pressure lid for steaming. Follow the installed appliance manual.
 
@@ -126,7 +126,7 @@ Reheat the stew to a boil, then gently warm dumplings through, checking that lef
 
 ## Provenance & Cook-Test
 
-Modernized from the existing CousinStuff VT-21 Chicken and Dumplings entry dated January 10, 2026. The original provided a general ingredient list and drop-dumpling technique without quantities. This proposed modernization retains the original ingredients and adds garlic, poultry seasoning, baking powder and optional peas/parsley, with a rotisserie-chicken baseline and two dumpling alternatives. All measurements, timings and alternatives are provisional pending family cook-testing. Validate broth thickness, dumpling texture, timing, yield and family feedback. RADS remains unscored; no verified recipe photograph or nutrition calculation yet. The shared CousinStuff branded fallback is used for social metadata until authentic photography is supplied.
+Modernized from the existing CousinStuff VT-21 Chicken and Dumplings entry dated January 10, 2026. The original provided a general ingredient list and drop-dumpling technique without quantities. This proposed modernization retains the original ingredients and adds garlic, poultry seasoning, baking powder and optional peas/parsley, with a rotisserie-chicken baseline and two dumpling alternatives. The family confirmed availability of 6- and 12-quart stovetop pots; the 12-quart stockpot is the selected equipment for the upcoming cook-test. All measurements, timings and alternatives are provisional pending family cook-testing. Validate broth thickness, dumpling texture, timing, yield and family feedback. RADS remains unscored; no verified recipe photograph or nutrition calculation yet. The shared CousinStuff branded fallback is used for social metadata until authentic photography is supplied.
 
 ### References
 
