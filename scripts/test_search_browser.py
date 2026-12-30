@@ -123,12 +123,12 @@ with sync_playwright() as pw:
     # Chromium headless cannot open a real OS share sheet, so use deterministic
     # Web Share and clipboard stubs for API success, cancellation and failure.
     share_page = browser.new_page(service_workers="block")
-    share_page.add_init_script("""() => {
+    share_page.add_init_script("""(() => {
         Object.defineProperty(navigator, 'share', { configurable: true, value: undefined });
         Object.defineProperty(navigator, 'clipboard', { configurable: true, value: {
             writeText: async value => { window.copiedLink = value; }
         } });
-    }""")
+    })()""")
     share_page.goto(recipe_url + "?campaign=test#recipe-body")
     canonical = share_page.locator('link[rel="canonical"]').get_attribute("href")
     share_button = share_page.get_by_role("button", name="Share", exact=True)
