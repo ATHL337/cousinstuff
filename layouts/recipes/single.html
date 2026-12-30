@@ -67,22 +67,52 @@
       {{ $legacyCompleteBody := and $hasBodyIngredients $hasBodyDirections }}
       {{ if and (or .Params.recipeIngredient .Params.recipeInstructions) (not $legacyCompleteBody) }}
 
+        {{ $method := .Params.recipeMethodChoice }}
+        {{ with $method }}
+          <fieldset class="recipe-method-choice no-print" data-method-choice hidden>
+            <legend>Choose your cooking method</legend>
+            <label class="recipe-method-option">
+              <input type="radio" name="recipe-method" value="primary" checked />
+              <span><strong>{{ .primarylabel }}</strong><span class="recipe-method-description">{{ .primarydescription }}</span></span>
+            </label>
+            <label class="recipe-method-option">
+              <input type="radio" name="recipe-method" value="alternate" />
+              <span><strong>{{ .alternatelabel }}</strong><span class="recipe-method-description">{{ .alternatedescription }}</span></span>
+            </label>
+          </fieldset>
+        {{ end }}
+
         {{ with .Params.recipeIngredient }}
           <h2>Ingredients</h2>
           <ul>
-            {{ range . }}
-              <li>{{ . }}</li>
+            {{ range $index, $ingredient := . }}
+              {{ if and $method (eq $index (int $method.ingredientindex)) }}
+                <li><span data-method-ingredient data-primary="{{ $method.primaryingredient }}" data-alternate="{{ $method.alternateingredient }}">{{ $ingredient }}</span></li>
+              {{ else }}
+                <li>{{ $ingredient }}</li>
+              {{ end }}
             {{ end }}
           </ul>
         {{ end }}
 
         {{ with .Params.recipeInstructions }}
-          <h2>Instructions</h2>
-          <ol>
-            {{ range . }}
-              <li>{{ . }}</li>
-            {{ end }}
-          </ol>
+          {{ if $method }}<section data-cooking-method="primary">{{ end }}
+            <h2>{{ with $method }}{{ .primarylabel }} Instructions{{ else }}Instructions{{ end }}</h2>
+            <ol>
+              {{ range . }}
+                <li>{{ . }}</li>
+              {{ end }}
+            </ol>
+          {{ if $method }}</section>{{ end }}
+        {{ end }}
+
+        {{ with $method }}
+          <section data-cooking-method="alternate" id="{{ .alternateid }}">
+            <h2>{{ .alternatelabel }} Instructions</h2>
+            {{ with .settings }}<ul>{{ range . }}<li>{{ . | markdownify }}</li>{{ end }}</ul>{{ end }}
+            <ol>{{ range .steps }}<li>{{ . | markdownify }}</li>{{ end }}</ol>
+            {{ range .notes }}<p>{{ . | markdownify }}</p>{{ end }}
+          </section>
         {{ end }}
 
         {{/* Optional: keep extra notes/sections in markdown body */}}
@@ -96,6 +126,6 @@
         {{ .Content }}
       {{ end }}
     </div>
-    <script src="/js/recipe-kitchen.js" defer></script>
+    <script src="/js/recipe-kitchen.js?v=method-v1" defer></script>
   </div>
 {{ end }}

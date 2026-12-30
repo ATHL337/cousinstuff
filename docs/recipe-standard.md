@@ -45,7 +45,8 @@ These are optional ideas, not required ingredients, validated nutrition claims, 
 
 ## Presentation
 - Cookbook directory: searchable cards with real image or verified placeholder, clear category, prep/total time, servings and story summary.
-- Recipe page: title, concise description, image, Cook/Print actions, one ingredient list, one instruction sequence, optional story/notes.
+- Recipe page: title, concise description, image, Cook/Print actions, one ingredient list, one instruction sequence for the selected cooking method, optional story/notes.
+- When a recipe has distinct appliance methods, place the choice before ingredients. Use an explicit recommended baseline and honest cook-test status, method-specific quantities, settings, numbered steps and separated troubleshooting. Never require the reader to discover a different method after starting. The optional `recipeMethodChoice` front matter supports two methods, one indexed ingredient override, and the alternate settings/steps/notes; retain the primary structured instructions and both water quantities in the canonical ingredients. The unselected method is hidden with JavaScript; both named methods and quantities remain readable without it. Print and copied shopping lists follow the active choice. Switching quantities clears only the affected ingredient check.
 - In-browser ingredient checkboxes and copy-to-shopping-list are convenience features; they do not write data to a server and reset when the page reloads.
 - Print output prioritizes quantities and directions over decorative imagery.
 - Light/dark and Vault-Tec/Pip-Boy modes should preserve contrast, keyboard focus and mobile usability.

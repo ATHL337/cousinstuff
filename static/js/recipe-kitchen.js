@@ -1,7 +1,7 @@
 (() => {
   "use strict";
   // Progressive enhancement of BOTH structured and legacy Markdown ingredients.
-  // Never rewrites recipe quantities or cookbook content.
+  // Method-specific quantities come only from author-supplied front matter.
   const container = document.getElementById("recipe-body");
   if (!container) return;
   const headings = [...container.querySelectorAll("h2")];
@@ -9,7 +9,7 @@
   if (!title) return;
   const items = [];
   let node = title.nextElementSibling;
-  while (node && node.tagName !== "H2") {
+  while (node && node.tagName !== "H2" && !node.matches("[data-cooking-method]")) {
     if (node.matches("ul,ol")) items.push(...node.querySelectorAll(":scope > li"));
     if (node.tagName === "H3") {
       // Ingredient subsections may use their own lists before the next H2.
@@ -17,7 +17,7 @@
     node = node.nextElementSibling;
   }
   if (!items.length) return;
-  const ingredients = items.map(li => li.textContent.replace(/\s+/g, " ").trim()).filter(Boolean);
+  const ingredientText = li => li.textContent.replace(/\s+/g, " ").trim();
   const toolbar = document.createElement("div");
   toolbar.className = "recipe-kitchen-tools no-print";
   const progress = document.createElement("span");
@@ -44,7 +44,7 @@
   copy.addEventListener("click", async () => {
     const name = document.querySelector(".vt-placard-title")?.textContent.trim() || document.title;
     try {
-      await navigator.clipboard.writeText(name + "\n\n" + ingredients.map(s => "- " + s).join("\n"));
+      await navigator.clipboard.writeText(name + "\n\n" + items.map(ingredientText).filter(Boolean).map(s => "- " + s).join("\n"));
       copy.textContent = "Copied!";
       copy.setAttribute("aria-live", "polite");
     } catch (_) {
@@ -53,5 +53,36 @@
   });
   toolbar.append(copy, progress);
   title.after(toolbar);
+  // Opt-in method choice. Without JavaScript, both named methods and both
+  // water quantities remain readable, and no inert picker is displayed.
+  const picker = container.querySelector("[data-method-choice]");
+  const methodIngredient = container.querySelector("[data-method-ingredient]");
+  const panels = [...container.querySelectorAll("[data-cooking-method]")];
+  if (picker && methodIngredient && panels.length === 2) {
+    const radios = [...picker.querySelectorAll('input[name="recipe-method"]')];
+    const applyMethod = method => {
+      if (!["primary", "alternate"].includes(method)) return;
+      const quantity = methodIngredient.dataset[method];
+      if (!quantity) return;
+      if (methodIngredient.textContent !== quantity) {
+        methodIngredient.textContent = quantity;
+        const check = methodIngredient.closest("li").querySelector("input");
+        if (check) {
+          check.checked = false;
+          check.setAttribute("aria-label", "Prepared " + quantity);
+        }
+      }
+      panels.forEach(panel => {
+        panel.hidden = panel.dataset.cookingMethod !== method;
+      });
+      copy.textContent = "Copy shopping list";
+      update();
+    };
+    radios.forEach(radio => radio.addEventListener("change", () => {
+      if (radio.checked) applyMethod(radio.value);
+    }));
+    applyMethod(radios.find(radio => radio.checked)?.value || "primary");
+    picker.hidden = false;
+  }
   update();
 })();

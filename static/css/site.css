@@ -229,3 +229,12 @@ input[type="search"]{
   #recipe-body h2 { break-after:avoid; }
   #recipe-body li { break-inside:avoid; }
 }
+
+
+/* Opt-in cooking method choice. Native radios retain keyboard behavior. */
+.recipe-method-choice { border:1px solid var(--muted); border-radius:.5rem; margin:0 0 1rem; padding:.75rem 1rem; min-width:0; }
+.recipe-method-choice legend { font-weight:700; padding:0 .25rem; }
+.recipe-method-option { display:flex; align-items:flex-start; gap:.65rem; padding:.65rem 0; cursor:pointer; }
+.recipe-method-option input { flex:none; margin-top:.25rem; accent-color:var(--link); }
+.recipe-method-description { display:block; color:var(--muted); font-size:.9rem; }
+[data-cooking-method][hidden], .recipe-method-choice[hidden] { display:none!important; }

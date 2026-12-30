@@ -31,7 +31,7 @@ recipeIngredient:
   - "5 garlic cloves, minced"
   - "1/4 cup vino seco (dry cooking wine), or water for an alcohol-free option"
   - "3 cups uncooked jasmine rice, rinsed and drained"
-  - "3 1/2 cups water (stovetop; see pressure-cooker variation)"
+  - "3 1/2 cups water (stovetop) or 3 cups water (NuWave Duet)"
   - "1 can (8 oz) tomato sauce"
   - "1 tsp ground cumin"
   - "1 tsp dried oregano"
@@ -47,6 +47,30 @@ recipeInstructions:
   - "Add 3 1/2 cups water, tomato sauce, sausage, salt and bay leaf. Stir once, bring to a gentle boil, cover and reduce heat to low."
   - "Simmer covered for 18–22 minutes without frequent stirring, until the rice is tender and liquid is absorbed. If rice is still firm and dry, add 2–4 tbsp hot water and continue covered over low heat for 3–5 minutes; if wet, continue briefly on low. Prevent scorching."
   - "Remove from heat, rest covered for 10 minutes, discard bay leaf and gently fluff. Serve with black beans or green vegetables if desired."
+recipeMethodChoice:
+  primarylabel: "Stovetop"
+  primarydescription: "Recommended when cooking beans in the Duet or using a heavy-bottomed pot."
+  alternateid: "nuwave-duet-variation-provisional"
+  alternatelabel: "NuWave Duet (provisional)"
+  alternatedescription: "Use for pressure cooking when the Duet is available. Family cook-test pending."
+  ingredientindex: 8
+  primaryingredient: "3 1/2 cups water"
+  alternateingredient: "3 cups water"
+  settings:
+    - "**Water:** 3 cups instead of 3 1/2 cups."
+    - "**Pressure:** High, 3 minutes after pressurization."
+    - "**Release:** Natural, at least 10 minutes and until fully depressurized."
+  steps:
+    - "**Prepare the ingredients.** Rinse and drain the rice, slice the sausage and chop the aromatics as listed above."
+    - "**Brown the sausage.** Heat the oil in a skillet or use the Duet's lid-off Sear function if your model supports it. Brown for 4–5 minutes, then transfer the sausage to a clean plate."
+    - "**Build the sofrito.** Cook onion and peppers for about 5 minutes. Add garlic, cumin, oregano, paprika and black pepper; stir for 1 minute. Cancel Sear before pressure cooking. Deglaze thoroughly with the 1/4 cup vino seco or water, scraping up all browned bits."
+    - "**Load the pressure cooker.** If using a skillet, transfer the sofrito and deglazing liquid to the inner pot. Add the 3 cups water, drained rice, sausage, salt and bay leaf. Spoon the tomato sauce over the top without stirring it down against the heated bottom. Keep the combined contents below the half-full limit; divide into proportional batches if needed."
+    - "**Pressure cook.** Check the gasket and valve, fit and lock the correct pressure lid, and close the valve. Select High pressure for 3 minutes. The countdown begins after pressurization."
+    - "**Release pressure.** Turn off and unplug the Duet. Allow at least 10 minutes of natural release, and wait until fully depressurized. Do not force the lid or quick-vent foaming rice. Open only after pressure has completely released, with the valve open according to the manual."
+    - "**Finish and serve.** Remove the bay leaf, fluff gently and check the rice for tenderness."
+  notes:
+    - "**Troubleshooting:** If the cooker cannot pressurize or signals scorching, stop and follow the manual. Finish on the stovetop instead of repeatedly restarting."
+    - "**Cook-test note:** The pressure method and liquid ratio are not yet family-tested. The installed model's manual takes precedence."
 ---
 
 ## Overview
@@ -70,24 +94,6 @@ Arroz con salchichas is a familiar Cuban-style rice and sausage dinner made with
 - **Portioning:** Use up to 16 oz from the 28-oz García package; refrigerate or freeze the remainder according to the label. Cut sausage into age-appropriate pieces for young children.
 - **Seasoning:** Use moderate salt because sausage, tomato sauce and cooking wine may already be salty. Check packaged products for allergens.
 - **Alcohol-free option:** Use water instead of vino seco. Cooking wine does not guarantee zero residual alcohol.
-
-## NuWave Duet variation (provisional)
-
-**Water:** 3 cups instead of 3 1/2 cups.  
-**Pressure:** High, 3 minutes after pressurization.  
-**Release:** Natural, at least 10 minutes and until fully depressurized.
-
-1. **Prepare the ingredients.** Rinse and drain the rice, slice the sausage and chop the aromatics as listed above.
-2. **Brown the sausage.** Heat the oil in a skillet or use the Duet's lid-off Sear function if your model supports it. Brown for 4–5 minutes, then transfer the sausage to a clean plate.
-3. **Build the sofrito.** Cook onion and peppers for about 5 minutes. Add garlic, cumin, oregano, paprika and black pepper; stir for 1 minute. Cancel Sear before pressure cooking. Deglaze thoroughly with the 1/4 cup vino seco or water, scraping up all browned bits.
-4. **Load the pressure cooker.** If using a skillet, transfer the sofrito and deglazing liquid to the inner pot. Add the 3 cups water, drained rice, sausage, salt and bay leaf. Spoon the tomato sauce over the top without stirring it down against the heated bottom. Keep the combined contents below the half-full limit; divide into proportional batches if needed.
-5. **Pressure cook.** Check the gasket and valve, fit and lock the correct pressure lid, and close the valve. Select High pressure for 3 minutes. The countdown begins after pressurization.
-6. **Release pressure.** Turn off and unplug the Duet. Allow at least 10 minutes of natural release, and wait until fully depressurized. Do not force the lid or quick-vent foaming rice. Open only after pressure has completely released, with the valve open according to the manual.
-7. **Finish and serve.** Remove the bay leaf, fluff gently and check the rice for tenderness.
-
-**Troubleshooting:** If the cooker cannot pressurize or signals scorching, stop and follow the manual. Finish on the stovetop instead of repeatedly restarting.
-
-**Cook-test note:** The pressure method and liquid ratio are not yet family-tested. The installed model's manual takes precedence.
 
 ## S.P.E.C.I.A.L. Enhancements
 
