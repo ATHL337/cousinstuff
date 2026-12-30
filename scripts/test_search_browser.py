@@ -86,4 +86,86 @@ with sync_playwright() as pw:
     expect(fallback.locator("[data-method-ingredient]")).to_contain_text("3 1/2 cups water (stovetop) or 3 cups water (NuWave Duet)")
     expect(fallback.locator("[data-cooking-method=primary]")).to_be_visible()
     expect(fallback.locator("[data-cooking-method=alternate]")).to_be_visible()
+    expect(fallback.locator("[data-recipe-share]")).to_be_hidden()
+    # Shared action bar: all recipes (including legacy) use the same canonical URL
+    # and keep Cook visually primary, with touch targets and wrapping at narrow widths.
+    for slug in ["pelaez-family-arroz-con-salchichas", "vault-sunburst-shrimp-piccata", "marry-me-chicken-pre-war-love-story"]:
+        page.goto("http://127.0.0.1:8765/recipes/" + slug + "/")
+        bar = page.locator(".recipe-actions")
+        expect(bar.locator(":scope > a, :scope > button")).to_have_text(["Cook", "Share", "Print", "Back"])
+        expect(bar.locator("a.accent")).to_have_text("Cook")
+        expect(bar.get_by_role("button", name="Share", exact=True)).to_be_visible()
+        assert page.locator("#recipe-share-url").input_value() == page.locator('link[rel="canonical"]').get_attribute("href")
+        for width in [320, 390, 1024]:
+            page.set_viewport_size({"width": width, "height": 844})
+            for theme in ["light", "dark"]:
+                for skin in ["corp", "pip"]:
+                    page.evaluate("""([theme, skin]) => {
+                        const root = document.documentElement;
+                        if (theme === 'dark') root.dataset.theme = 'dark'; else delete root.dataset.theme;
+                        root.dataset.skin = skin;
+                    }""", [theme, skin])
+                    assert bar.evaluate("""el => [...el.querySelectorAll(':scope > a, :scope > button')].every(button => {
+                        const r = button.getBoundingClientRect();
+                        return r.height >= 44 && r.left >= 0 && r.right <= innerWidth + 1;
+                    })""")
+        page.emulate_media(media="print")
+        expect(bar).to_be_hidden()
+        page.emulate_media(media="screen")
+
+    # Exercise real clipboard on the local secure context (browser permission granted above).
+    page.evaluate("Object.defineProperty(navigator, 'share', {configurable: true, value: undefined})")
+    page.get_by_role("button", name="Share", exact=True).click()
+    expect(page.locator("[data-share-status]")).to_have_text("Recipe link copied.")
+    assert page.evaluate("navigator.clipboard.readText()") == page.locator('link[rel="canonical"]').get_attribute("href")
+
+    # No Web Share API: copy the canonical URL, not the current fragment/query.
+    # Chromium headless cannot open a real OS share sheet, so use deterministic
+    # Web Share and clipboard stubs for API success, cancellation and failure.
+    share_page = browser.new_page(service_workers="block")
+    share_page.add_init_script("""() => {
+        Object.defineProperty(navigator, 'share', { configurable: true, value: undefined });
+        Object.defineProperty(navigator, 'clipboard', { configurable: true, value: {
+            writeText: async value => { window.copiedLink = value; }
+        } });
+    }""")
+    share_page.goto(recipe_url + "?campaign=test#recipe-body")
+    canonical = share_page.locator('link[rel="canonical"]').get_attribute("href")
+    share_button = share_page.get_by_role("button", name="Share", exact=True)
+    share_button.focus()
+    share_button.press("Enter")
+    expect(share_page.locator("[data-share-status]")).to_have_text("Recipe link copied.")
+    assert share_page.evaluate("window.copiedLink") == canonical
+    share_page.evaluate("""() => {
+        window.copiedLink = null;
+        Object.defineProperty(navigator, 'canShare', {configurable: true, value: () => true});
+        Object.defineProperty(navigator, 'share', {configurable: true, value: async data => { window.sharedData = data; }});
+    }""")
+    share_button.click()
+    assert share_page.evaluate("window.sharedData.url") == canonical
+    assert "Golden Rations" in share_page.evaluate("window.sharedData.title")
+    assert share_page.evaluate("window.copiedLink") is None
+    share_page.evaluate("""() => {
+        Object.defineProperty(navigator, 'share', {configurable: true, value: async () => { throw new DOMException('Cancelled', 'AbortError'); }});
+    }""")
+    share_button.click()
+    expect(share_page.locator("[data-share-status]")).to_have_text("")
+    assert share_page.evaluate("window.copiedLink") is None
+    share_page.evaluate("""() => {
+        Object.defineProperty(navigator, 'share', {configurable: true, value: async () => { throw new DOMException('Not allowed', 'NotAllowedError'); }});
+    }""")
+    share_button.click()
+    expect(share_page.locator("[data-share-status]")).to_have_text("Recipe link copied.")
+    assert share_page.evaluate("window.copiedLink") == canonical
+    share_page.evaluate("""() => {
+        Object.defineProperty(navigator, 'clipboard', {configurable: true, value: { writeText: async () => { throw new Error('Denied'); } }});
+    }""")
+    share_button.click()
+    expect(share_page.locator("[data-share-status]")).to_have_text("Copy this link to share the recipe.")
+    expect(share_page.locator("#recipe-share-url")).to_be_visible()
+    expect(share_page.locator("#recipe-share-url")).to_be_focused()
+    assert share_page.locator("#recipe-share-url").input_value() == canonical
+    share_page.emulate_media(media="print")
+    expect(share_page.locator(".recipe-actions")).to_be_hidden()
+    print("Recipe sharing: responsive action bar, all four theme/skin combinations, canonical URL, keyboard, native-share success/cancel/error, clipboard/manual fallback, print and no-JS PASS")
     browser.close()
