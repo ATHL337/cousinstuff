@@ -2,7 +2,7 @@
 title: "Pelaez Family Arroz con Salchichas"
 slug: "pelaez-family-arroz-con-salchichas"
 date: "2026-12-28"
-lastmod: "2026-12-28"
+lastmod: "2026-12-29"
 subtitle: "Cuban yellow rice with smoked pork sausage"
 description: "Cuban-style jasmine rice with browned smoked pork sausage, onion, bell peppers, garlic, tomato sauce and warm spices."
 summary: "A family-sized one-pot Cuban rice and sausage dinner with a mild sofrito, adapted for the stovetop and pressure-cooker expedition. Family cook-test pending."
@@ -65,11 +65,29 @@ Arroz con salchichas is a familiar Cuban-style rice and sausage dinner made with
 
 ## Vault Notes
 
-Use the stovetop baseline when serving [Pelaez Family Frijoles Negros](/recipes/pelaez-family-frijoles-negros/) so the Duet can handle the beans in parallel. The sausage is already fully cooked; verify its package and use moderate salt because sausage, tomato sauce and cooking wine may be salty. If using raw pork sausage instead, cook to 160°F before adding to the rice (165°F for raw poultry sausage). The 28-oz García package shown in the inspiration can be divided; use up to 16 oz for this recipe and refrigerate or freeze the unused portion according to the label. Slice sausage into age-appropriate pieces before serving young children. Check packaged sausage and sauce labels for allergens. Use water instead of wine for an alcohol-free family meal; cooking wine does not guarantee zero residual alcohol.
+- **Cooking both dishes?** Use the stovetop method for the rice so the Duet can handle [Pelaez Family Frijoles Negros](/recipes/pelaez-family-frijoles-negros/) in parallel.
+- **Sausage:** Verify the package says fully cooked. If using raw pork sausage, cook to 160°F before adding it to the rice (165°F for raw poultry sausage).
+- **Portioning:** Use up to 16 oz from the 28-oz García package; refrigerate or freeze the remainder according to the label. Cut sausage into age-appropriate pieces for young children.
+- **Seasoning:** Use moderate salt because sausage, tomato sauce and cooking wine may already be salty. Check packaged products for allergens.
+- **Alcohol-free option:** Use water instead of vino seco. Cooking wine does not guarantee zero residual alcohol.
 
-### NuWave Duet variation (provisional)
+## NuWave Duet variation (provisional)
 
-Use 3 cups water instead of 3 1/2 cups. Brown sausage and prepare sofrito in a skillet or with lid-off Sear if your model supports it. Cancel Sear and deglaze thoroughly. Add the water, drained rice, sausage, seasonings and bay leaf; spoon tomato sauce over the top without stirring it down against the heated pot bottom. Keep the combined ingredients below the half-full limit for expanding foods, or halve the recipe into separate batches if needed. Use the correct pressure lid, check the gasket and valve, lock the lid and close the valve. As an initial trial, cook at High pressure for 3 minutes after pressurization; turn off and unplug for natural release, waiting at least 10 minutes and until fully depressurized. Never force the lid or quick-vent foaming rice. Open only after pressure has completely released, with the valve open according to the manual. Remove bay leaf, fluff gently and check for tenderness. If the cooker cannot pressurize or signals scorching, stop and follow the manual; finish on the stovetop rather than repeatedly restarting. The pressure method and liquid ratio are not yet family-tested, and the installed model's manual takes precedence.
+**Water:** 3 cups instead of 3 1/2 cups.  
+**Pressure:** High, 3 minutes after pressurization.  
+**Release:** Natural, at least 10 minutes and until fully depressurized.
+
+1. **Prepare the ingredients.** Rinse and drain the rice, slice the sausage and chop the aromatics as listed above.
+2. **Brown the sausage.** Heat the oil in a skillet or use the Duet's lid-off Sear function if your model supports it. Brown for 4–5 minutes, then transfer the sausage to a clean plate.
+3. **Build the sofrito.** Cook onion and peppers for about 5 minutes. Add garlic, cumin, oregano, paprika and black pepper; stir for 1 minute. Cancel Sear before pressure cooking. Deglaze thoroughly with the 1/4 cup vino seco or water, scraping up all browned bits.
+4. **Load the pressure cooker.** If using a skillet, transfer the sofrito and deglazing liquid to the inner pot. Add the 3 cups water, drained rice, sausage, salt and bay leaf. Spoon the tomato sauce over the top without stirring it down against the heated bottom. Keep the combined contents below the half-full limit; divide into proportional batches if needed.
+5. **Pressure cook.** Check the gasket and valve, fit and lock the correct pressure lid, and close the valve. Select High pressure for 3 minutes. The countdown begins after pressurization.
+6. **Release pressure.** Turn off and unplug the Duet. Allow at least 10 minutes of natural release, and wait until fully depressurized. Do not force the lid or quick-vent foaming rice. Open only after pressure has completely released, with the valve open according to the manual.
+7. **Finish and serve.** Remove the bay leaf, fluff gently and check the rice for tenderness.
+
+**Troubleshooting:** If the cooker cannot pressurize or signals scorching, stop and follow the manual. Finish on the stovetop instead of repeatedly restarting.
+
+**Cook-test note:** The pressure method and liquid ratio are not yet family-tested. The installed model's manual takes precedence.
 
 ## S.P.E.C.I.A.L. Enhancements
 
