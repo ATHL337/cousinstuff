@@ -1,8 +1,8 @@
 ---
-title: "Pelaez Family Arroz con Salchichas"
+title: "Vault 76 Golden Rations: Pelaez Family Arroz con Salchichas"
 slug: "pelaez-family-arroz-con-salchichas"
 date: "2026-12-28"
-lastmod: "2026-12-29"
+lastmod: "2026-12-30"
 subtitle: "Cuban yellow rice with smoked pork sausage"
 description: "Cuban-style jasmine rice with browned smoked pork sausage, onion, bell peppers, garlic, tomato sauce and warm spices."
 summary: "A family-sized one-pot Cuban rice and sausage dinner with a mild sofrito, adapted for the stovetop and pressure-cooker expedition. Unanimously family-approved."
@@ -84,6 +84,16 @@ Arroz con salchichas is a familiar Cuban-style rice and sausage dinner made with
 **Difficulty:** Easy.  
 **Yield:** Estimated 6–8 portions, depending on sides and appetites; eight used for the recipe card.
 
+## Wasteland Lore
+
+*A taste of pre-war Cuba, reclaimed for the Appalachian Wasteland.*
+
+In this original CousinStuff fictional vignette, the Vault 76 kitchen takes inspiration from the Cuban tradition of stretching rice, sausage, peppers and sofrito into a satisfying family meal. Reimagined for a reclaimed Appalachian settlement, this golden ration brings a little Caribbean warmth to the communal table. Turmeric gives the rice its golden glow, no radiation required.
+
+Back in the real-world Pelaez kitchen, Kim added a teaspoon of turmeric and all six family members enjoyed the meal. Even the youngest Vault Dweller ate without persuasion. Now that is a Charisma check worth passing.
+
+This is a Fallout-inspired family recipe, not an official in-game dish.
+
 ## Equipment
 
 - 5–6 quart heavy-bottomed Dutch oven or pot with a tight-fitting lid.
@@ -101,13 +111,13 @@ Arroz con salchichas is a familiar Cuban-style rice and sausage dinner made with
 
 ## S.P.E.C.I.A.L. Enhancements
 
-- **Strength:** Increase fully cooked smoked sausage to 20 oz if a heartier main is desired.
-- **Perception:** Finish with a squeeze of lime or chopped fresh cilantro.
-- **Endurance:** Pair with Frijoles Negros or green beans for a full family dinner.
-- **Charisma:** Serve in shallow bowls with a few browned sausage rounds on top.
-- **Intelligence:** Rinse and drain rice before cooking; let it rest covered after heat is off before fluffing.
-- **Agility:** Use frozen pre-diced peppers and onion, thawed and drained, to shorten chopping time.
-- **Luck:** Offer sliced green olives or hot sauce separately for those who want a briny or spicy finish.
+- **Strength:** *Strong Back.* Increase fully cooked smoked sausage to 20 oz if a heartier main is desired.
+- **Perception:** *Green Thumb.* Finish with a squeeze of lime or chopped fresh cilantro.
+- **Endurance:** *Slow Metabolizer.* Pair with Frijoles Negros or green beans for a full family dinner.
+- **Charisma:** *Inspirational.* Serve family-style or in shallow bowls with a few browned sausage rounds on top.
+- **Intelligence:** *Science!* Choose your cooking method before measuring water; rinse and drain rice before cooking, then let it rest covered after heat is off before fluffing when following the stovetop method.
+- **Agility:** *Action Boy / Action Girl.* Use frozen pre-diced peppers and onion, thawed and drained, to shorten chopping time.
+- **Luck:** *Can Do!* Offer sliced green olives or hot sauce separately for those who want a briny or spicy finish.
 
 ## Storage + Reheating
 
