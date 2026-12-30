@@ -5,7 +5,7 @@ date: "2026-12-28"
 lastmod: "2026-12-29"
 subtitle: "Cuban yellow rice with smoked pork sausage"
 description: "Cuban-style jasmine rice with browned smoked pork sausage, onion, bell peppers, garlic, tomato sauce and warm spices."
-summary: "A family-sized one-pot Cuban rice and sausage dinner with a mild sofrito, adapted for the stovetop and pressure-cooker expedition. Family cook-test pending."
+summary: "A family-sized one-pot Cuban rice and sausage dinner with a mild sofrito, adapted for the stovetop and pressure-cooker expedition. Unanimously family-approved."
 collection: "Pre-War Heritage Collection"
 category: "Main Dishes"
 tags:
@@ -18,9 +18,11 @@ servings: 8
 prepTime: "PT15M"
 cookTime: "PT40M"
 totalTime: "PT55M"
-image: "/img/recipes/default.png"
+image: "/img/recipes/pelaez-family-arroz-con-salchichas.webp"
+photoVerified: true
+socialPhoto: true
 images:
-  - "/img/og/recipes/default.png"
+  - "/img/recipes/pelaez-family-arroz-con-salchichas.webp"
 draft: false
 recipeIngredient:
   - "14–16 oz fully cooked smoked pork sausage (such as García), sliced into 1/4-inch rounds"
@@ -36,7 +38,7 @@ recipeIngredient:
   - "1 tsp ground cumin"
   - "1 tsp dried oregano"
   - "1/2 tsp smoked paprika"
-  - "1/2 tsp ground turmeric (for golden color; starting amount)"
+  - "1 tsp ground turmeric (for golden color)"
   - "1/2 tsp fine salt, adjust to taste"
   - "1/4 tsp ground black pepper"
   - "1 bay leaf"
@@ -53,7 +55,7 @@ recipeMethodChoice:
   primarydescription: "Recommended when cooking beans in the Duet or using a heavy-bottomed pot."
   alternateid: "nuwave-duet-variation-provisional"
   alternatelabel: "NuWave Duet (provisional)"
-  alternatedescription: "Use for pressure cooking when the Duet is available. Family cook-test pending."
+  alternatedescription: "Prepared in the Duet; the exact pressure settings are still provisional."
   ingredientindex: 8
   primaryingredient: "3 1/2 cups water"
   alternateingredient: "3 cups water"
@@ -71,7 +73,7 @@ recipeMethodChoice:
     - "**Finish and serve.** Remove the bay leaf, fluff gently and check the rice for tenderness."
   notes:
     - "**Troubleshooting:** If the cooker cannot pressurize or signals scorching, stop and follow the manual. Finish on the stovetop instead of repeatedly restarting."
-    - "**Cook-test note:** The pressure method and liquid ratio are not yet family-tested. The installed model's manual takes precedence."
+    - "**Cook-test note:** The family meal was prepared in the Duet; exact pressure timing and liquid ratio used have not yet been confirmed. The installed model's manual takes precedence."
 ---
 
 ## Overview
@@ -93,7 +95,7 @@ Arroz con salchichas is a familiar Cuban-style rice and sausage dinner made with
 - **Cooking both dishes?** Use the stovetop method for the rice so the Duet can handle [Pelaez Family Frijoles Negros](/recipes/pelaez-family-frijoles-negros/) in parallel.
 - **Sausage:** Verify the package says fully cooked. If using raw pork sausage, cook to 160°F before adding it to the rice (165°F for raw poultry sausage).
 - **Portioning:** Use up to 16 oz from the 28-oz García package; refrigerate or freeze the remainder according to the label. Cut sausage into age-appropriate pieces for young children.
-- **Color:** Add ground turmeric with the sofrito spices for a golden-yellow rice. Start with 1/2 tsp for 3 cups uncooked rice; the amount used in the family cook is not yet confirmed.
+- **Color:** Add ground turmeric with the sofrito spices for a golden-yellow rice. Use 1 tsp for 3 cups uncooked rice, as confirmed in the family cook.
 - **Seasoning:** Use moderate salt because sausage, tomato sauce and cooking wine may already be salty. Check packaged products for allergens.
 - **Alcohol-free option:** Use water instead of vino seco. Cooking wine does not guarantee zero residual alcohol.
 
@@ -113,7 +115,7 @@ Cool promptly in shallow containers rather than leaving rice in the warm pot. Re
 
 ## Provenance & Cook-Test
 
-Adapted from the Alexrioscooks social video titled "Authentic Cuban Arroz con Salchichas (Yellow Rice & Sausage)," supplied by Kim and BIFF as screenshots on December 28, 2026. The provided ingredient amounts and method-specific water ratios informed this original CousinStuff preparation; stovetop cooking instructions, pressure trial timing and optional enhancements are our adaptation, not a transcription of the video. Planned family cook-test: December 29, 2026, optionally paired with Frijoles Negros. Validate rice texture and water ratio, sausage quantity, seasoning, timing and family acceptance. December 29 cook feedback identified turmeric as a needed addition for color; 1/2 tsp is a provisional starting amount, not a confirmed measurement from the cook. Photos show the prepared dish in the Duet; actual pressure settings, family acceptance and final measurements have not yet been confirmed. No published recipe photograph, nutrition calculation or RADS evaluation yet.
+Adapted from the Alexrioscooks social video titled "Authentic Cuban Arroz con Salchichas (Yellow Rice & Sausage)," supplied by Kim and BIFF as screenshots on December 28, 2026. The provided ingredient amounts and method-specific water ratios informed this original CousinStuff preparation; stovetop cooking instructions, pressure trial timing and optional enhancements are our adaptation, not a transcription of the video. Family cook-test: December 29, 2026. The arroz con salchichas was unanimously enjoyed by all six household members, including the youngest, who ate willingly without encouragement. The family confirmed 1 tsp ground turmeric for the golden color. The meal was prepared in the NuWave Duet; the precise pressure timing, water ratio and elapsed time remain unconfirmed. The stovetop variation remains untested. The original food-only photograph from the cook is the verified recipe hero. No nutrition calculation has been made. RADS v2: 6/6 household approval.
 
 ### References
 
