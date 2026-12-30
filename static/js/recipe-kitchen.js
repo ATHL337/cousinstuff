@@ -1,5 +1,51 @@
 (() => {
   "use strict";
+  // Sharing is independent of ingredient markup, including legacy recipes.
+  const share = document.querySelector("[data-recipe-share]");
+  const shareStatus = document.querySelector("[data-share-status]");
+  const manual = document.querySelector("[data-share-manual]");
+  const shareURL = document.getElementById("recipe-share-url");
+  if (share && shareStatus && manual && shareURL) {
+    const data = { title: share.dataset.shareTitle, url: shareURL.value };
+    let busy = false;
+    const copyLink = async () => {
+      try {
+        await navigator.clipboard.writeText(data.url);
+        shareStatus.textContent = "Recipe link copied.";
+      } catch (_) {
+        manual.hidden = false;
+        shareStatus.textContent = "Copy this link to share the recipe.";
+        shareURL.focus();
+        shareURL.select();
+      }
+    };
+    share.addEventListener("click", async () => {
+      if (busy) return;
+      busy = true;
+      shareStatus.textContent = "";
+      manual.hidden = true;
+      try {
+        if (typeof navigator.share === "function" &&
+            (typeof navigator.canShare !== "function" || navigator.canShare(data))) {
+          try {
+            await navigator.share(data);
+          } catch (error) {
+            // Closing the OS sheet is not a request to copy the link.
+            if (error?.name !== "AbortError") await copyLink();
+          }
+        } else {
+          await copyLink();
+        }
+      } catch (_) {
+        // Some browsers reject canShare or restrict sharing permissions.
+        await copyLink();
+      } finally {
+        busy = false;
+      }
+    });
+    share.hidden = false;
+  }
+
   // Progressive enhancement of BOTH structured and legacy Markdown ingredients.
   // Method-specific quantities come only from author-supplied front matter.
   const container = document.getElementById("recipe-body");
