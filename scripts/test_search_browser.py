@@ -22,7 +22,7 @@ with sync_playwright() as pw:
     expect(cards).to_have_count(0)
     search.fill("chicken")
     expect(cards.filter(has_text="Marry Me Chicken").locator("img")).to_have_count(1)
-    expect(cards.filter(has_text="Chicken and Dumplings").locator("img")).to_have_count(0)
+    expect(cards.filter(has_text="Overseer\'s Chicken & Dumplings").locator("img")).to_have_count(0)
     page.goto("http://127.0.0.1:8765/recipes/")
     expect(cards).to_have_count(len(rows))
     page.locator("#categoryFilter").select_option(label="Main Dishes")
@@ -87,6 +87,43 @@ with sync_playwright() as pw:
     expect(fallback.locator("[data-cooking-method=primary]")).to_be_visible()
     expect(fallback.locator("[data-cooking-method=alternate]")).to_be_visible()
     expect(fallback.locator("[data-recipe-share]")).to_be_hidden()
+    # Ingredient-group variation: shared checkmarks, correct quantities, numbered
+    # steps, copy and print stay synchronized for all three dumpling choices.
+    dumpling_url = "http://127.0.0.1:8765/recipes/chicken-and-dumplings/"
+    page.goto(dumpling_url)
+    variation = page.locator("[data-variation-choice]")
+    expect(variation).to_be_visible()
+    assert variation.evaluate("el => Boolean(el.compareDocumentPosition(document.querySelector('#recipe-body h2')) & Node.DOCUMENT_POSITION_FOLLOWING)")
+    shared = page.get_by_role("checkbox", name="Prepared 1 cup whole milk (stew)", exact=True)
+    shared.check()
+    page.get_by_role("checkbox", name="Prepared 2 cups all-purpose flour (homemade dumplings)", exact=True).check()
+    for option, count, included, excluded in [
+        ("bisquick", 17, "2 cups Bisquick Original", "2 cups all-purpose flour"),
+        ("biscuits", 16, "1 can (about 16 oz)", "2 cups Bisquick Original"),
+        ("primary", 21, "2 cups all-purpose flour", "2 cups Bisquick Original"),
+    ]:
+        variation.locator(f"input[value={option}]").check()
+        expect(shared).to_be_checked()
+        expect(page.locator(".recipe-kitchen-progress")).to_have_text(f"1 / {count} ingredients checked")
+        expect(page.locator(".recipe-ingredient-label:visible")).to_have_count(count)
+        expect(page.locator(f"[data-variation-instructions={option}] > ol > li")).to_have_count(7)
+        expect(page.locator("[data-variation-instructions]:visible")).to_have_count(1)
+        expect(page.locator(f"[data-variation-instructions={option}]")).to_be_visible()
+        page.get_by_role("button", name="Copy shopping list").click()
+        expect(page.get_by_role("button", name="Copied!")).to_be_visible()
+        clipboard = page.evaluate("navigator.clipboard.readText()")
+        assert included in clipboard and excluded not in clipboard and "1 cup whole milk (stew)" in clipboard
+        page.emulate_media(media="print")
+        expect(variation).to_be_hidden()
+        expect(page.locator("[data-variation-instructions]:visible")).to_have_count(1)
+        expect(page.locator(".recipe-ingredient-label:visible")).to_have_count(count)
+        page.emulate_media(media="screen")
+    variation.locator("input[value=bisquick]").check()
+    expect(page.locator("[data-variation-instructions=bisquick] > ol > li").nth(5)).to_contain_text("uncovered for 10 minutes")
+    fallback.goto(dumpling_url)
+    expect(fallback.locator("[data-variation-choice]")).to_be_hidden()
+    expect(fallback.locator("[data-variation-label]:visible")).to_have_count(9)
+    expect(fallback.locator("[data-variation-instructions]:visible")).to_have_count(3)
     # Shared action bar: all recipes (including legacy) use the same canonical URL
     # and keep Cook visually primary, with touch targets and wrapping at narrow widths.
     for slug in ["pelaez-family-arroz-con-salchichas", "vault-sunburst-shrimp-piccata", "marry-me-chicken-pre-war-love-story"]:
