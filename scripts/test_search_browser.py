@@ -22,7 +22,7 @@ with sync_playwright() as pw:
     expect(cards).to_have_count(0)
     search.fill("chicken")
     expect(cards.filter(has_text="Marry Me Chicken").locator("img")).to_have_count(1)
-    expect(cards.filter(has_text="Overseer\'s Chicken & Dumplings").locator("img")).to_have_count(0)
+    expect(cards.filter(has_text="Overseer\'s Chicken & Dumplings").locator("img")).to_have_count(1)
     page.goto("http://127.0.0.1:8765/recipes/")
     expect(cards).to_have_count(len(rows))
     page.locator("#categoryFilter").select_option(label="Main Dishes")
@@ -91,6 +91,12 @@ with sync_playwright() as pw:
     # steps, copy and print stay synchronized for all three dumpling choices.
     dumpling_url = "http://127.0.0.1:8765/recipes/chicken-and-dumplings/"
     page.goto(dumpling_url)
+    expect(page.locator(".recipe-hero img.recipe-photo")).to_have_count(1)
+    expect(page.locator(".recipe-hero img.recipe-photo")).to_have_attribute("src", "/img/recipes/chicken-and-dumplings.webp")
+    dumplings = next(r for r in rows if r["permalink"].rstrip("/").endswith("/chicken-and-dumplings"))
+    assert dumplings["rads"]["model"] == "approval" and dumplings["rads"]["scoreDisplay"] == "100"
+    assert dumplings["rads"]["approved"] == dumplings["rads"]["evaluated"] == dumplings["rads"]["household"] == 6
+    assert dumplings["rads"]["notification"] == "Everyone liked that"
     variation = page.locator("[data-variation-choice]")
     expect(variation).to_be_visible()
     assert variation.evaluate("el => Boolean(el.compareDocumentPosition(document.querySelector('#recipe-body h2')) & Node.DOCUMENT_POSITION_FOLLOWING)")

@@ -2,11 +2,11 @@
 title: "Overseer's Chicken & Dumplings"
 slug: "chicken-and-dumplings"
 date: "2026-01-10"
-lastmod: "2026-12-30"
+lastmod: "2026-12-31"
 slot: 21
 subtitle: "Creamy chicken stew with fluffy drop dumplings"
 description: "A comforting one-pot chicken stew with carrots, celery, thyme and tender homemade drop dumplings, with two convenient biscuit variations."
-summary: "A family-sized cold-weather comfort ration. Choose your dumpling variation before shopping. Family cook-test pending."
+summary: "A family-sized cold-weather comfort ration. Choose your dumpling variation before shopping. Family-approved in the Bisquick variation."
 collection: "Pre-War Heritage Collection"
 category: "Soups & Stews"
 tags:
@@ -19,9 +19,11 @@ servings: 8
 prepTime: "PT15M"
 cookTime: "PT45M"
 totalTime: "PT1H"
-image: "/img/recipes/default.png"
+image: "/img/recipes/chicken-and-dumplings.webp"
+photoVerified: true
+socialPhoto: true
 images:
-  - "/img/og/recipes/default.png"
+  - "/img/recipes/chicken-and-dumplings.webp"
 draft: false
 recipeIngredient:
   - "4 cups cooked shredded chicken (about 1 large rotisserie chicken; measure the meat)"
@@ -56,7 +58,7 @@ recipeInstructions:
 recipeVariationChoice:
   legend: "Choose your dumplings"
   primarylabel: "Homemade (recommended)"
-  primarydescription: "Classic fluffy drop dumplings from scratch."
+  primarydescription: "Classic fluffy drop dumplings from scratch; family cook-test pending."
   ingredientstart: 14
   ingredientcount: 6
   stepstart: 4
@@ -64,7 +66,7 @@ recipeVariationChoice:
   alternatives:
     - id: "bisquick"
       label: "Bisquick"
-      description: "Agility shortcut: just baking mix and milk."
+      description: "Agility shortcut: just baking mix and milk. Family-tested and approved."
       ingredients:
         - "2 cups Bisquick Original Pancake & Baking Mix"
         - "2/3 cup milk (dumplings)"
@@ -73,7 +75,7 @@ recipeVariationChoice:
         - "Drop small spoonfuls onto the gently simmering stew, leaving room for expansion. Cook uncovered for 10 minutes, then cover and simmer another 10 minutes. Check the largest dumpling for a fully cooked, non-gummy center; extend cooking as needed. Maintain a gentle simmer. Follow package directions if they differ."
     - id: "biscuits"
       label: "Refrigerated biscuits"
-      description: "Emergency ration: ready-made biscuit dough."
+      description: "Emergency ration: ready-made biscuit dough; family cook-test pending."
       ingredients:
         - "1 can (about 16 oz) refrigerated plain biscuit dough"
       steps:
@@ -131,7 +133,7 @@ Reheat the stew to a boil, then gently warm dumplings through, checking that lef
 
 ## Provenance & Cook-Test
 
-Modernized from the existing CousinStuff VT-21 Chicken and Dumplings entry dated January 10, 2026. The original provided a general ingredient list and drop-dumpling technique without quantities. This proposed modernization retains the original ingredients and adds garlic, poultry seasoning, baking powder and optional peas/parsley, with a rotisserie-chicken baseline and two dumpling alternatives. The family confirmed availability of 6- and 12-quart stovetop pots; the 12-quart stockpot is the selected equipment for the upcoming cook-test. All measurements, timings and alternatives are provisional pending family cook-testing. Validate broth thickness, dumpling texture, timing, yield and family feedback. RADS remains unscored; no verified recipe photograph or nutrition calculation yet. The shared CousinStuff branded fallback is used for social metadata until authentic photography is supplied.
+Modernized from the existing CousinStuff VT-21 Chicken and Dumplings entry dated January 10, 2026. The original provided a general ingredient list and drop-dumpling technique without quantities. This proposed modernization retains the original ingredients and adds garlic, poultry seasoning, baking powder and optional peas/parsley, with a rotisserie-chicken baseline and two dumpling alternatives. The family cooked the Bisquick variation in the 12-quart stovetop stockpot on December 30, 2026. The shredded chicken was added late after an amusing kitchen oversight, inspiring the Overseer's Intelligence check in step 4. All six family members liked the finished dish; the youngest needed some encouragement to try it, then liked it as well. RADS v2: 6/6 household approval (100). The homemade and refrigerated-biscuit variations remain untested; exact timing, yield and measurements used in the family cook have not been independently confirmed. The verified hero shows the actual plated family meal with cracked black pepper. No nutrition calculation has been made.
 
 ### References
 
