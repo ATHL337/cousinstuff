@@ -245,3 +245,5 @@ input[type="search"]{
 .recipe-method-option input { flex:none; margin-top:.25rem; accent-color:var(--link); }
 .recipe-method-description { display:block; color:var(--muted); font-size:.9rem; }
 [data-cooking-method][hidden], .recipe-method-choice[hidden] { display:none!important; }
+
+[data-variation-ingredient][hidden], [data-variation-label][hidden], [data-variation-instructions][hidden] { display:none!important; }
