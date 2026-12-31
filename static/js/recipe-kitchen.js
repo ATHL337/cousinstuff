@@ -55,7 +55,7 @@
   if (!title) return;
   const items = [];
   let node = title.nextElementSibling;
-  while (node && node.tagName !== "H2" && !node.matches("[data-cooking-method]")) {
+  while (node && node.tagName !== "H2" && !node.matches("[data-cooking-method], [data-variation-instructions]")) {
     if (node.matches("ul,ol")) items.push(...node.querySelectorAll(":scope > li"));
     if (node.tagName === "H3") {
       // Ingredient subsections may use their own lists before the next H2.
@@ -63,7 +63,8 @@
     node = node.nextElementSibling;
   }
   if (!items.length) return;
-  const ingredientText = li => li.textContent.replace(/\s+/g, " ").trim();
+  const activeItems = () => items.filter(li => !li.hidden);
+  const ingredientText = li => (li.querySelector("[data-variation-text]") || li).textContent.replace(/\s+/g, " ").trim();
   const toolbar = document.createElement("div");
   toolbar.className = "recipe-kitchen-tools no-print";
   const progress = document.createElement("span");
@@ -73,15 +74,16 @@
   copy.type = "button";
   copy.textContent = "Copy shopping list";
   const update = () => {
-    const done = toolbar.closest("#recipe-body").querySelectorAll(".recipe-ingredient-label input:checked").length;
-    progress.textContent = done + " / " + items.length + " ingredients checked";
+    const active = activeItems();
+    const done = active.filter(li => li.querySelector("input:checked")).length;
+    progress.textContent = done + " / " + active.length + " ingredients checked";
   };
   items.forEach(li => {
     const label = document.createElement("label");
     label.className = "recipe-ingredient-label";
     const check = document.createElement("input");
     check.type = "checkbox";
-    check.setAttribute("aria-label", "Prepared " + li.textContent.replace(/\s+/g, " ").trim());
+    check.setAttribute("aria-label", "Prepared " + ingredientText(li));
     check.addEventListener("change", update);
     label.append(check);
     while (li.firstChild) label.append(li.firstChild);
@@ -90,7 +92,7 @@
   copy.addEventListener("click", async () => {
     const name = document.querySelector(".vt-placard-title")?.textContent.trim() || document.title;
     try {
-      await navigator.clipboard.writeText(name + "\n\n" + items.map(ingredientText).filter(Boolean).map(s => "- " + s).join("\n"));
+      await navigator.clipboard.writeText(name + "\n\n" + activeItems().map(ingredientText).filter(Boolean).map(s => "- " + s).join("\n"));
       copy.textContent = "Copied!";
       copy.setAttribute("aria-live", "polite");
     } catch (_) {
@@ -129,6 +131,31 @@
     }));
     applyMethod(radios.find(radio => radio.checked)?.value || "primary");
     picker.hidden = false;
+  }
+  // Ingredient-group variations preserve shared checks and reset changed ones.
+  const variationPicker = container.querySelector("[data-variation-choice]");
+  const variationRows = items.filter(li => li.hasAttribute("data-variation-ingredient"));
+  const variationPanels = [...container.querySelectorAll("[data-variation-instructions]")];
+  if (variationPicker && variationRows.length && variationPanels.length > 1) {
+    const radios = [...variationPicker.querySelectorAll('input[name="recipe-variation"]')];
+    let selected;
+    const applyVariation = value => {
+      if (!radios.some(radio => radio.value === value)) return;
+      variationRows.forEach(li => {
+        li.hidden = li.dataset.variationIngredient !== value;
+        li.querySelector("[data-variation-label]").hidden = true;
+        if (selected !== value) li.querySelector("input").checked = false;
+      });
+      variationPanels.forEach(panel => panel.hidden = panel.dataset.variationInstructions !== value);
+      selected = value;
+      copy.textContent = "Copy shopping list";
+      update();
+    };
+    radios.forEach(radio => radio.addEventListener("change", () => {
+      if (radio.checked) applyVariation(radio.value);
+    }));
+    applyVariation(radios.find(radio => radio.checked)?.value || "primary");
+    variationPicker.hidden = false;
   }
   update();
 })();
