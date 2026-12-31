@@ -74,6 +74,24 @@
       {{ if and (or .Params.recipeIngredient .Params.recipeInstructions) (not $legacyCompleteBody) }}
 
         {{ $method := .Params.recipeMethodChoice }}
+        {{ $variation := .Params.recipeVariationChoice }}
+        {{/* Variation choices replace a contiguous group of canonical ingredients and steps. */}}
+        {{ with $variation }}
+          <noscript><p>Choose one dumpling variation. Use all shared stew ingredients and only the ingredients labeled for your chosen variation, then follow its matching instructions.</p></noscript>
+          <fieldset class="recipe-method-choice no-print" data-variation-choice hidden>
+            <legend>{{ .legend }}</legend>
+            <label class="recipe-method-option">
+              <input type="radio" name="recipe-variation" value="primary" checked />
+              <span><strong>{{ .primarylabel }}</strong><span class="recipe-method-description">{{ .primarydescription }}</span></span>
+            </label>
+            {{ range .alternatives }}
+              <label class="recipe-method-option">
+                <input type="radio" name="recipe-variation" value="{{ .id }}" />
+                <span><strong>{{ .label }}</strong><span class="recipe-method-description">{{ .description }}</span></span>
+              </label>
+            {{ end }}
+          </fieldset>
+        {{ end }}
         {{ with $method }}
           <fieldset class="recipe-method-choice no-print" data-method-choice hidden>
             <legend>Choose your cooking method</legend>
@@ -92,7 +110,17 @@
           <h2>Ingredients</h2>
           <ul>
             {{ range $index, $ingredient := . }}
-              {{ if and $method (eq $index (int $method.ingredientindex)) }}
+              {{ if and $variation (ge $index (int $variation.ingredientstart)) (lt $index (add (int $variation.ingredientstart) (int $variation.ingredientcount))) }}
+                <li data-variation-ingredient="primary"><span data-variation-label>{{ $variation.primarylabel }}: </span><span data-variation-text>{{ $ingredient }}</span></li>
+                {{ if eq $index (sub (add (int $variation.ingredientstart) (int $variation.ingredientcount)) 1) }}
+                  {{ range $variation.alternatives }}
+                    {{ $option := . }}
+                    {{ range .ingredients }}
+                      <li data-variation-ingredient="{{ $option.id }}"><span data-variation-label>{{ $option.label }}: </span><span data-variation-text>{{ . }}</span></li>
+                    {{ end }}
+                  {{ end }}
+                {{ end }}
+              {{ else if and $method (eq $index (int $method.ingredientindex)) }}
                 <li><span data-method-ingredient data-primary="{{ $method.primaryingredient }}" data-alternate="{{ $method.alternateingredient }}">{{ $ingredient }}</span></li>
               {{ else }}
                 <li>{{ $ingredient }}</li>
@@ -102,14 +130,32 @@
         {{ end }}
 
         {{ with .Params.recipeInstructions }}
+          {{ if $variation }}<section data-variation-instructions="primary">{{ end }}
           {{ if $method }}<section data-cooking-method="primary">{{ end }}
-            <h2>{{ with $method }}{{ .primarylabel }} Instructions{{ else }}Instructions{{ end }}</h2>
+            <h2>{{ with $variation }}{{ .primarylabel }} Instructions{{ else }}{{ with $method }}{{ .primarylabel }} Instructions{{ else }}Instructions{{ end }}{{ end }}</h2>
             <ol>
               {{ range . }}
                 <li>{{ . }}</li>
               {{ end }}
             </ol>
           {{ if $method }}</section>{{ end }}
+          {{ if $variation }}</section>{{ end }}
+        {{ end }}
+
+        {{ with $variation }}
+          {{ $steps := $.Params.recipeInstructions }}
+          {{ $start := int .stepstart }}
+          {{ $end := add $start (int .stepcount) }}
+          {{ range .alternatives }}
+            <section data-variation-instructions="{{ .id }}">
+              <h2>{{ .label }} Instructions</h2>
+              <ol>
+                {{ range first $start $steps }}<li>{{ . }}</li>{{ end }}
+                {{ range .steps }}<li>{{ . }}</li>{{ end }}
+                {{ range after $end $steps }}<li>{{ . }}</li>{{ end }}
+              </ol>
+            </section>
+          {{ end }}
         {{ end }}
 
         {{ with $method }}
@@ -132,6 +178,6 @@
         {{ .Content }}
       {{ end }}
     </div>
-    <script src="/js/recipe-kitchen.js?v=share-v1" defer></script>
+    <script src="/js/recipe-kitchen.js?v=variation-v1" defer></script>
   </div>
 {{ end }}
