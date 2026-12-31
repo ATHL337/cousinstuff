@@ -6,7 +6,7 @@ lastmod: "2026-12-30"
 slot: 21
 subtitle: "Creamy chicken stew with fluffy drop dumplings"
 description: "A comforting one-pot chicken stew with carrots, celery, thyme and tender homemade drop dumplings, with two convenient biscuit variations."
-summary: "A family-sized cold-weather comfort ration. Before shopping, choose homemade dumplings (checklist below), Bisquick (2 cups mix and 2/3 cup milk), or one 16-oz can of biscuits instead of the six homemade-dumpling ingredients. Family cook-test pending."
+summary: "A family-sized cold-weather comfort ration. Choose your dumpling variation before shopping. Family cook-test pending."
 collection: "Pre-War Heritage Collection"
 category: "Soups & Stews"
 tags:
@@ -53,6 +53,32 @@ recipeInstructions:
   - "For homemade dumplings, whisk the 2 cups flour, baking powder, dumpling salt and pepper in a mixing bowl. Add melted butter and 3/4 cup milk; fold just until no dry patches remain. If the dough is too dry to scoop, add milk 1 tbsp at a time. Do not knead or overmix."
   - "Using two spoons or a small scoop, divide dough into approximately 16 equal portions and drop them onto the gently simmering stew, leaving room for expansion. Work in batches if the pot is crowded. Cover with the lid and maintain a gentle simmer for 15–18 minutes without lifting the lid. Check the largest dumpling by splitting it open; it should be fluffy throughout with no gummy or raw dough. Cover and cook 2–5 minutes longer if needed."
   - "Turn off the heat and rest 3–5 minutes. Ladle stew and dumplings into bowls; finish with optional parsley and serve."
+recipeVariationChoice:
+  legend: "Choose your dumplings"
+  primarylabel: "Homemade (recommended)"
+  primarydescription: "Classic fluffy drop dumplings from scratch."
+  ingredientstart: 14
+  ingredientcount: 6
+  stepstart: 4
+  stepcount: 2
+  alternatives:
+    - id: "bisquick"
+      label: "Bisquick"
+      description: "Agility shortcut: just baking mix and milk."
+      ingredients:
+        - "2 cups Bisquick Original Pancake & Baking Mix"
+        - "2/3 cup milk (dumplings)"
+      steps:
+        - "Combine 2 cups Bisquick Original and 2/3 cup milk until just moistened. Do not overmix."
+        - "Drop small spoonfuls onto the gently simmering stew, leaving room for expansion. Cook uncovered for 10 minutes, then cover and simmer another 10 minutes. Check the largest dumpling for a fully cooked, non-gummy center; extend cooking as needed. Maintain a gentle simmer. Follow package directions if they differ."
+    - id: "biscuits"
+      label: "Refrigerated biscuits"
+      description: "Emergency ration: ready-made biscuit dough."
+      ingredients:
+        - "1 can (about 16 oz) refrigerated plain biscuit dough"
+      steps:
+        - "Cut each chilled biscuit into quarters and flatten the pieces so they cook evenly."
+        - "Add the pieces gradually to gently bubbling stew so they do not stick together. Simmer gently until fully cooked, beginning checks at 15 minutes and allowing more time if needed. Cut open the thickest piece to verify no raw or gummy center. Follow the biscuit package's dumpling instructions if provided."
 ---
 
 ## Overview
@@ -74,27 +100,6 @@ In this original CousinStuff fictional vignette, a pot of pre-war chicken stew b
 - Recommended family equipment: 12-quart stovetop stockpot with a fitted lid, steamer insert removed if present. Keep the full recipe quantities unchanged despite the larger pot. A wide 8-quart pot is also suitable when available; use a 6-quart pot for a proportional smaller batch, or divide the full batch between suitable pots. Leave ample headroom for the expanding dumplings and simmering stew.
 - Cutting board, chef's knife, wooden spoon, whisk, measuring cups and spoons, mixing bowl, tablespoon or small scoop, ladle and instant-read thermometer.
 - Optional NuWave Duet: use lid-off Sear only if supported by your installed model, for the butter and vegetable stage. Cancel Sear, then transfer the softened vegetables to a stovetop pot and follow the remaining steps there. The full recipe is designed for an open, controlled stovetop simmer followed by covered steaming. Do not pressure-cook thickened stew or dumplings; do not lock the pressure lid for steaming. Follow the installed appliance manual.
-
-## Dumpling Variations
-
-Choose one before shopping. The stew ingredients are identical for all three. The ingredient checklist and shopping-list copy above describe the homemade baseline; substitute only the six entries labeled homemade dumplings if choosing an alternate.
-
-### Homemade (recommended)
-
-Use the six homemade-dumpling ingredients and steps 5–6 above. Spoon approximately 16 portions into the stew. Keep the lid on during the covered cooking period.
-
-### Agility: Bisquick
-
-- 2 cups Bisquick Original Pancake & Baking Mix
-- 2/3 cup milk
-
-Omit the six homemade-dumpling entries while retaining all stew ingredients. At step 5, combine the mix and milk until just moistened. Drop small spoonfuls into simmering stew, cook uncovered 10 minutes, then cover and simmer another 10 minutes; check the center for fully cooked, non-gummy dough and extend cooking as needed. Maintain a gentle simmer. Follow package directions if they differ.
-
-### Emergency ration: Refrigerated biscuits
-
-- 1 can (about 16 oz) refrigerated plain biscuit dough
-
-Omit the six homemade-dumpling entries while retaining all stew ingredients. At step 5, cut each chilled biscuit into quarters and flatten the pieces so they cook evenly; add gradually to gently bubbling stew so they do not stick together. Simmer gently until pieces are fully cooked, beginning checks at 15 minutes and allowing more time if needed. Cut open the thickest piece to verify no raw or gummy center. Follow the biscuit package's dumpling instructions if provided.
 
 ## Overseer's Notes
 
