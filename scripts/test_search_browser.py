@@ -32,6 +32,19 @@ with sync_playwright() as pw:
     for slug, photos in [("vault-sunburst-shrimp-piccata", 0), ("marry-me-chicken-pre-war-love-story", 1)]:
         page.goto("http://127.0.0.1:8765/recipes/" + slug + "/")
         expect(page.locator(".recipe-hero img.recipe-photo")).to_have_count(photos)
+    # Authentic New Year's Day photography; no family votes inferred.
+    for slug in ["blue-ridge-caravan-bbq-ribs", "lucky-dwellers-new-years-peas"]:
+        page.goto("http://127.0.0.1:8765/recipes/" + slug + "/")
+        hero = page.locator(".recipe-hero img.recipe-photo")
+        expect(hero).to_have_count(1)
+        expect(hero).to_have_attribute("src", "/img/recipes/" + slug + ".webp")
+        assert hero.evaluate("img => img.complete && img.naturalWidth > 0") or hero.evaluate("img => img.decode().then(() => img.naturalWidth > 0)")
+        pairing = page.locator('#recipe-body img[src="/img/recipes/new-years-day-caravan-feast.webp"]')
+        expect(pairing).to_have_count(1)
+        assert pairing.evaluate("img => img.decode().then(() => img.naturalWidth > 0)")
+        row = next(r for r in rows if r["permalink"].rstrip("/").endswith("/" + slug))
+        assert row["image"] == "/img/recipes/" + slug + ".webp"
+        assert row["rads"]["model"] == "unscored"
     # Multi-method recipe: select before ingredients; water and instructions agree.
     recipe_url = "http://127.0.0.1:8765/recipes/pelaez-family-arroz-con-salchichas/"
     page.set_viewport_size({"width": 390, "height": 844})

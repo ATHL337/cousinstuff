@@ -1,15 +1,17 @@
 ---
 date: "2026-12-27"
-lastmod: "2026-12-27"
-image: "/img/recipes/default.png"
+lastmod: "2027-01-01"
+image: "/img/recipes/lucky-dwellers-new-years-peas.webp"
+photoVerified: true
+socialPhoto: true
 images:
-  - "/img/og/recipes/default.png"
+  - "/img/recipes/lucky-dwellers-new-years-peas.webp"
 draft: false
 title: "Lucky Dweller's New Year's Peas"
 slug: "lucky-dwellers-new-years-peas"
 subtitle: "Southern black-eyed peas with smoked ham"
 description: "Pressure-cooked black-eyed peas with smoked ham, onion, celery, green pepper and a splash of cider vinegar."
-summary: "A mild, smoky Southern New Year's side inspired by the tradition of black-eyed peas for good fortune. Family cook-test pending."
+summary: "A mild, smoky Southern New Year's side inspired by the tradition of black-eyed peas for good fortune. Family-prepared on New Year's Day; RADS evaluation pending."
 collection: "Seasonal Wasteland Traditions"
 category: "Sides & Snacks"
 tags:
@@ -76,13 +78,19 @@ Check the gasket, pressure indicator and vent for cleanliness; use the pressure 
 - **Agility:** Use four 15-oz cans drained black-eyed peas and 2 cups broth; simmer with the cooked aromatics and ham for 20 minutes instead of pressure cooking.
 - **Luck:** Serve with [Campfire Cornbread Rations](/recipes/campfire-cornbread-rations/) and collards as symbols of prosperity.
 
+## Pairings
+
+Our January 1, 2027 New Year's Day plate served these black-eyed peas with sliced green onions alongside [Blue Ridge Caravan BBQ Ribs](/recipes/blue-ridge-caravan-bbq-ribs/), green beans and a cornbread muffin.
+
+![New Year's Day plate with black-eyed peas, glazed ribs, green beans and a cornbread muffin](/img/recipes/new-years-day-caravan-feast.webp)
+
 ## Storage + Reheating
 
 Divide leftovers into shallow containers and refrigerate within 2 hours (1 hour above 90°F). Store at 40°F or below for 3–4 days, or freeze in portions for up to 3 months for best quality. Thaw in the refrigerator and reheat to 165°F. Stir in broth as needed to restore consistency. Store cornbread separately.
 
 ## Provenance & Cook-Test
 
-Original CousinStuff formulation inspired by the Southern New Year's tradition and pressure-cooker cookbook exploration. Planned family cook-test: January 1, 2027. Validate pea tenderness, broth consistency, smoky flavor and family acceptance. No verified photograph, nutrition calculation, family feedback or RADS evaluation yet.
+Original CousinStuff formulation inspired by the Southern New Year's tradition and pressure-cooker cookbook exploration. Prepared and photographed for the family on January 1, 2027. The verified hero shows the actual plated peas garnished with sliced green onions. Exact cooking times, tenderness, broth consistency and family acceptance have not yet been confirmed. No nutrition calculation or RADS evaluation yet.
 
 ### References
 
